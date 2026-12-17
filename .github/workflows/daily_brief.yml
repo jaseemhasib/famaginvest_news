@@ -5,6 +5,7 @@ on:
     # GitHub Actions schedules use UTC:
     # 13:00 UTC = 6:00 AM MST (America/Edmonton standard time, UTC-7)
     # (Use "0 12 * * *" for 6:00 AM MDT / CST when observing UTC-6)
+    # Comment out line below to make runs manual
     - cron: "0 13 * * *"
   workflow_dispatch: {}
 
