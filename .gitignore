@@ -1,0 +1,14 @@
+# Python virtual environments & bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment & local logs
+.env
+.env.*
+!.env.example
+scraper.log
+
+# macOS / Editor metadata
+.DS_Store

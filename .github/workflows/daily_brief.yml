@@ -1,0 +1,113 @@
+name: Daily Advisor News Brief
+
+on:
+  schedule:
+    # GitHub Actions schedules use UTC:
+    # 13:00 UTC = 6:00 AM MST (America/Edmonton standard time, UTC-7)
+    # (Use "0 12 * * *" for 6:00 AM MDT / CST when observing UTC-6)
+    - cron: "0 13 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-advisor-news-brief
+  cancel-in-progress: false
+
+jobs:
+  scrape-and-publish:
+    runs-on: ubuntu-latest
+    env:
+      TZ: America/Edmonton
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run daily FA-Mag & InvestmentNews scraper and email brief
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST || 'smtp.gmail.com' }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT || '465' }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          REPORT_EMAIL: ${{ secrets.REPORT_EMAIL }}
+          EMAIL_SKIP_EMPTY: ${{ vars.EMAIL_SKIP_EMPTY || '0' }}
+        run: python3 scraper.py
+
+      - name: Write digest to GitHub Actions Job Summary
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os
+          from pathlib import Path
+          from scraper import is_within_72_hours
+
+          today = datetime.date.today().isoformat()
+          state_file = Path("seen_articles.json")
+          if not state_file.exists():
+              raise SystemExit(0)
+          state = json.loads(state_file.read_text())
+          todays = [
+              a for a in state.values()
+              if a.get("first_seen") == today and is_within_72_hours(a.get("published"), today)
+          ]
+          todays.sort(key=lambda a: (-len(a.get("tags", [])), -a.get("score", 0)))
+
+          lines = [
+              f"## Advisor News Brief — {today}",
+              f"**Fresh articles found today (past 72h):** {len(todays)}",
+              "",
+          ]
+          if not todays:
+              lines.append("_No new articles within the past 72 hours since the previous run._")
+          else:
+              lines.append("| Fit | Site | Title | Tags | Published |")
+              lines.append("|---|---|---|---|---|")
+              for a in todays:
+                  fit = "⭐ Strong" if len(a.get("tags", [])) >= 2 else "Standard"
+                  tags = ", ".join(a.get("tags", [])) or "—"
+                  title = (a.get("title") or "Untitled").replace("|", "\\|")
+                  url = a.get("url", "")
+                  pub = a.get("published") or "—"
+                  lines.append(f"| {fit} | {a.get('site', '')} | [{title}]({url}) | {tags} | {pub} |")
+
+          summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary_path:
+              with open(summary_path, "a", encoding="utf-8") as fh:
+                  fh.write("\n".join(lines) + "\n")
+          PY
+
+      - name: Upload HTML report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: advisor-news-brief-${{ github.run_number }}
+          path: |
+            reports/latest.html
+            reports/report_*.html
+          retention-days: 30
+
+      - name: Commit updated dedupe state and HTML reports
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seen_articles.json reports/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            RUN_DATE=$(date +%F)
+            git commit -m "chore(brief): daily advisor news report ${RUN_DATE} [skip ci]"
+            git pull --rebase origin main
+            git push origin main
+          fi
