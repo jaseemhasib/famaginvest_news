@@ -1,2 +1,6 @@
 requests>=2.31.0
 beautifulsoup4>=4.12.0
+httpx>=0.27.0
+holidays>=0.60
+anthropic>=0.40.0
+openai>=1.0.0

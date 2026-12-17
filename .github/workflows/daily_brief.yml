@@ -35,7 +35,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run daily FA-Mag & InvestmentNews scraper and email brief
+      - name: Run daily Advisor News + VC Funding Radar and email brief
         env:
           SMTP_HOST: ${{ secrets.SMTP_HOST || 'smtp.gmail.com' }}
           SMTP_PORT: ${{ secrets.SMTP_PORT || '465' }}
@@ -43,6 +43,9 @@ jobs:
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           REPORT_EMAIL: ${{ secrets.REPORT_EMAIL }}
           EMAIL_SKIP_EMPTY: ${{ vars.EMAIL_SKIP_EMPTY || '0' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 scraper.py
 
       - name: Write digest to GitHub Actions Job Summary
@@ -54,33 +57,54 @@ jobs:
           from scraper import is_within_72_hours
 
           today = datetime.date.today().isoformat()
-          state_file = Path("seen_articles.json")
-          if not state_file.exists():
-              raise SystemExit(0)
-          state = json.loads(state_file.read_text())
-          todays = [
-              a for a in state.values()
-              if a.get("first_seen") == today and is_within_72_hours(a.get("published"), today)
-          ]
-          todays.sort(key=lambda a: (-len(a.get("tags", [])), -a.get("score", 0)))
+          lines = [f"## Advisor News & VC Funding Brief — {today}", ""]
 
-          lines = [
-              f"## Advisor News Brief — {today}",
-              f"**Fresh articles found today (past 72h):** {len(todays)}",
-              "",
-          ]
-          if not todays:
-              lines.append("_No new articles within the past 72 hours since the previous run._")
-          else:
-              lines.append("| Fit | Site | Title | Tags | Published |")
-              lines.append("|---|---|---|---|---|")
-              for a in todays:
-                  fit = "⭐ Strong" if len(a.get("tags", [])) >= 2 else "Standard"
-                  tags = ", ".join(a.get("tags", [])) or "—"
-                  title = (a.get("title") or "Untitled").replace("|", "\\|")
-                  url = a.get("url", "")
-                  pub = a.get("published") or "—"
-                  lines.append(f"| {fit} | {a.get('site', '')} | [{title}]({url}) | {tags} | {pub} |")
+          state_file = Path("seen_articles.json")
+          if state_file.exists():
+              state = json.loads(state_file.read_text())
+              todays = [
+                  a for a in state.values()
+                  if a.get("first_seen") == today and is_within_72_hours(a.get("published"), today)
+              ]
+              todays.sort(key=lambda a: (-len(a.get("tags", [])), -a.get("score", 0)))
+              lines.append(f"### Part 1: Advisor News ({len(todays)} fresh in past 72h)")
+              if not todays:
+                  lines.append("_No new advisor articles within the past 72 hours since the previous run._")
+              else:
+                  lines.append("| Fit | Site | Title | Tags | Published |")
+                  lines.append("|---|---|---|---|---|")
+                  for a in todays:
+                      fit = "⭐ Strong" if len(a.get("tags", [])) >= 2 else "Standard"
+                      tags = ", ".join(a.get("tags", [])) or "—"
+                      title = (a.get("title") or "Untitled").replace("|", "\\|")
+                      url = a.get("url", "")
+                      pub = a.get("published") or "—"
+                      lines.append(f"| {fit} | {a.get('site', '')} | [{title}]({url}) | {tags} | {pub} |")
+              lines.append("")
+
+          vc_file = Path("reports") / f"vc_summary_{today}.json"
+          if vc_file.exists():
+              vc = json.loads(vc_file.read_text())
+              for code, label in (("us", "US Funded Startups"), ("ca", "Canada Funded Startups")):
+                  cdata = (vc.get("countries") or {}).get(code) or {}
+                  cos = cdata.get("companies") or []
+                  lines.append(f"### Part 2 ({code.upper()}): {label} ({len(cos)} new)")
+                  if not cos:
+                      lines.append("_No new deduplicated funding rounds in this window._")
+                  else:
+                      lines.append("| Fit | Company | Round | Amount | Location | Industry |")
+                      lines.append("|---|---|---|---|---|---|")
+                      for c in cos:
+                          name = (c.get("name") or "Startup").replace("|", "\\|")
+                          url = c.get("source_url") or c.get("website_url") or ""
+                          rnd = c.get("funding_round") or c.get("_stage") or "Seed"
+                          amt = c.get("funding_amount") or "—"
+                          loc = ", ".join(x for x in (c.get("city"), c.get("state_province")) if x) or "—"
+                          ind = c.get("industry") or "Tech"
+                          score = c.get("_score", 0)
+                          link = f"[{name}]({url})" if url else name
+                          lines.append(f"| {score}/100 | {link} | {rnd} | {amt} | {loc} | {ind} |")
+                  lines.append("")
 
           summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
           if summary_path:
@@ -88,27 +112,28 @@ jobs:
                   fh.write("\n".join(lines) + "\n")
           PY
 
-      - name: Upload HTML report artifact
+      - name: Upload HTML report and VC lead CSVs artifact
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: advisor-news-brief-${{ github.run_number }}
+          name: advisor-vc-brief-${{ github.run_number }}
           path: |
             reports/latest.html
             reports/report_*.html
+            reports/funding_leads_*.csv
           retention-days: 30
 
-      - name: Commit updated dedupe state and HTML reports
+      - name: Commit updated dedupe state and reports
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add seen_articles.json reports/
+          git add seen_articles.json vc_data/ reports/
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
             RUN_DATE=$(date +%F)
-            git commit -m "chore(brief): daily advisor news report ${RUN_DATE} [skip ci]"
-            git pull --rebase origin main
+            git commit -m "chore(brief): daily advisor + vc news report ${RUN_DATE} [skip ci]"
+            git pull --rebase --autostash origin main
             git push origin main
           fi

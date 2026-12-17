@@ -1,0 +1,480 @@
+{
+  "https://vcnewsdaily.com/coinflow/venture-capital-funding/lfznynppkt": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Coinflow",
+      "country": "US",
+      "city": "Chicago",
+      "state_province": "IL",
+      "industry": "Fintech",
+      "what_they_do": "Coinflow is a global payments infrastructure company that connects payment networks around the world. The article does not describe its products in further detail.",
+      "funding_round": "Other",
+      "funding_amount": "$42M",
+      "announced_date": "2026-12-16",
+      "lead_investors": [
+        "HSG"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/superdial/venture-capital-funding/pjxchvzfzl": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "SuperDial",
+      "country": "US",
+      "city": "San Francisco",
+      "state_province": "CA",
+      "industry": "Healthcare",
+      "what_they_do": "SuperDial is an AI platform for healthcare revenue cycle teams. The article does not describe its product in further detail.",
+      "funding_round": "Series B",
+      "funding_amount": "$38.5M",
+      "announced_date": "2026-12-16",
+      "lead_investors": [
+        "N47",
+        "SignalFire"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/acclaim/venture-capital-funding/nghbvtstdr": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Acclaim",
+      "country": "US",
+      "city": "Austin",
+      "state_province": "TX",
+      "industry": "Fintech",
+      "what_they_do": "Acclaim is building an operating system for insurance payments. It supports 21 programs for Tier 1 insurance carriers across North America and Europe and has delivered payouts to 113 countries in 57 currencies.",
+      "funding_round": "Seed",
+      "funding_amount": "$7.4M",
+      "announced_date": "2026-12-16",
+      "lead_investors": [
+        "645 Ventures",
+        "Anthemis",
+        "Active Capital"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/ramp/venture-capital-funding/kqjnckdpww": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Ramp",
+      "country": "US",
+      "city": "New York",
+      "state_province": "NY",
+      "industry": "Fintech",
+      "what_they_do": "Ramp operates a financial platform and AI products that serve businesses. The funding is intended to expand those products and bring its services to more companies globally.",
+      "funding_round": "Other",
+      "funding_amount": "$3B",
+      "announced_date": "2026-12-16",
+      "lead_investors": [
+        "Coatue Management",
+        "Thrive Capital",
+        "Founders Fund"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/tera-ai/venture-capital-funding/dvrmwtywtr": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Tera AI",
+      "country": "US",
+      "city": "San Francisco",
+      "state_province": "CA",
+      "industry": "AI",
+      "what_they_do": "Tera builds a spatial foundation model that lets ships, planes, drones, and vehicles navigate on land, in the air, and over or under water using the cameras and computers they already carry. It aims to bring autonomy to machines operating where there is little or no infrastructure.",
+      "funding_round": "Series A",
+      "funding_amount": "$24M",
+      "announced_date": "2026-12-16",
+      "lead_investors": [
+        "Tamarack",
+        "King River"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/terrion/venture-capital-funding/wqkyysdrtg": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Terrion",
+      "country": "US",
+      "city": "Rockville",
+      "state_province": "MD",
+      "industry": "Industrial",
+      "what_they_do": "Terrion makes synthetic graphite and graphene from American coal. Its product line includes Carbonyx.",
+      "funding_round": "Seed",
+      "funding_amount": "$13.25M",
+      "announced_date": "2026-12-16",
+      "lead_investors": [],
+      "people": [
+        {
+          "name": "Kam Ghaffarian",
+          "role": "Founding Investor and Executive Chairman"
+        }
+      ],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/folio-photonics/venture-capital-funding/khtqmnqlqp": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Folio Photonics",
+      "country": "US",
+      "city": "Solon",
+      "state_province": "OH",
+      "industry": "Tech",
+      "what_they_do": "Folio Photonics is rebuilding data storage for the AI era. The article does not describe the product in more detail.",
+      "funding_round": "Series A",
+      "funding_amount": "$16M",
+      "announced_date": "2026-12-16",
+      "lead_investors": [
+        "The O.H.I.O. Fund",
+        "JobsOhio Ventures",
+        "JumpStart Ventures"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/cyera/venture-capital-funding/brgyvzqqlz": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Cyera",
+      "country": "US",
+      "city": "New York",
+      "state_province": "NY",
+      "industry": "Tech",
+      "what_they_do": "Cyera is a data security company that gives businesses deep context on their data. The article does not describe further product details.",
+      "funding_round": "",
+      "funding_amount": "$1B",
+      "announced_date": "2026-12-16",
+      "lead_investors": [
+        "Cyberstarts"
+      ],
+      "people": [
+        {
+          "name": "Tom Schmit",
+          "role": "President"
+        }
+      ],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/1au-technologies/venture-capital-funding/tbhknbhvcf": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "1AU Technologies",
+      "country": "US",
+      "city": "Austin",
+      "state_province": "TX",
+      "industry": "Other",
+      "what_they_do": "1AU Technologies emerged from stealth holding multiple U.S. government prime contracts. The article does not describe its product or service.",
+      "funding_round": "Other",
+      "funding_amount": "$325M",
+      "announced_date": "2026-12-16",
+      "lead_investors": [
+        "B Capital",
+        "Roelof Botha",
+        "Bessemer Venture Partners"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/launchpoint/venture-capital-funding/fdmlmxzyhb": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Launchpoint",
+      "country": "US",
+      "city": "New York",
+      "state_province": "NY",
+      "industry": "AI",
+      "what_they_do": "Launchpoint is an AI-powered platform that helps brands execute and scale creator marketing campaigns.",
+      "funding_round": "Series A",
+      "funding_amount": "$45M",
+      "announced_date": "2026-12-16",
+      "lead_investors": [
+        "Goodwater Capital",
+        "GV (Google Ventures)",
+        "Lerer Hippeau"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/rapidflare/venture-capital-funding/qhhdfyshvt": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Rapidflare",
+      "country": "US",
+      "city": "San Jose",
+      "state_province": "CA",
+      "industry": "Tech",
+      "what_they_do": "Rapidflare is a product intelligence platform for the electronics industry that turns manufacturers' own documentation into verified, source-traced product knowledge. AI agents and engineers, buyers and sellers use it to find, compare, and support electronics products, such as choosing parts for a design or finding replacements for end-of-life components.",
+      "funding_round": "Seed",
+      "funding_amount": "$5.7M",
+      "announced_date": "2026-12-16",
+      "lead_investors": [
+        "Mucker Capital"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/starlight/venture-capital-funding/fdcjcfzbbd": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Starlight",
+      "country": "US",
+      "city": "New York",
+      "state_province": "NY",
+      "industry": "Fintech",
+      "what_they_do": "Starlight is a financial technology company building the infrastructure layer for financial resilience. The article does not describe its specific products or services.",
+      "funding_round": "Seed",
+      "funding_amount": "$5.3M",
+      "announced_date": "2026-12-16",
+      "lead_investors": [
+        "Castle Creek Launchpad",
+        "Capital One Ventures",
+        "Commerce Ventures"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Other",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "Ribbit Capital",
+      "country": "US",
+      "city": "Palo Alto",
+      "state_province": "CA",
+      "industry": "Financial Services",
+      "what_they_do": "Ribbit Capital is a Silicon Valley venture firm that invests in fintech companies and, increasingly, in AI, defense tech, robotics, and energy startups. This article covers its new fund filings, not a startup funding round.",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "2026-12-16",
+      "lead_investors": [],
+      "people": [
+        {
+          "name": "Micky Malka",
+          "role": "Founder"
+        }
+      ],
+      "company_website": ""
+    }
+  },
+  "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Other",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "Mettle Capital",
+      "country": "OTHER",
+      "city": "Bengaluru",
+      "state_province": "",
+      "industry": "Financial Services",
+      "what_they_do": "Mettle Capital is a Bengaluru-based venture capital firm that invests in Indian founders, typically writing initial checks of $5 million to $30 million from seed to Series B. The article describes a $335 million debut fund, not a funding round for a startup.",
+      "funding_round": "",
+      "funding_amount": "$335M",
+      "announced_date": "2026-12-15",
+      "lead_investors": [],
+      "people": [
+        {
+          "name": "Ashish Agrawal",
+          "role": "Co-founder"
+        },
+        {
+          "name": "Ishaan Mittal",
+          "role": "Co-founder"
+        },
+        {
+          "name": "Tejeshwi Sharma",
+          "role": "Co-founder"
+        }
+      ],
+      "company_website": ""
+    }
+  },
+  "https://betakit.com/diagram-leads-3-5-million-investment-in-policybook-to-help-insurance-distributors-wrangle-data/": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "PolicyBook",
+      "country": "CA",
+      "city": "Montr\u00e9al",
+      "state_province": "QC",
+      "industry": "Fintech",
+      "what_they_do": "PolicyBook offers a software-as-a-service platform that connects insurance distributors to insurance carriers. It helps distributors collect policy, product, and client data from multiple sources in one place.",
+      "funding_round": "Seed",
+      "funding_amount": "$3.5M",
+      "announced_date": "2026-12-17",
+      "lead_investors": [
+        "Diagram Ventures"
+      ],
+      "people": [
+        {
+          "name": "Leen Meyer",
+          "role": "CEO"
+        },
+        {
+          "name": "Pierre-Luc Paquin",
+          "role": "CTO"
+        }
+      ],
+      "company_website": ""
+    }
+  },
+  "https://betakit.com/arca-secures-84-million-usd-carbon-removal-deal-for-its-first-quebec-project/": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "Arca Climate Technologies",
+      "country": "CA",
+      "city": "Vancouver",
+      "state_province": "BC",
+      "industry": "Energy",
+      "what_they_do": "Arca is developing a reactor that uses microwave and thermal heating to remove atmospheric CO\u2082 from alkaline mining waste and lock it into rock for 10,000 years. It sells the resulting carbon removal credits and recovers critical metals.",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "2026-12-17",
+      "lead_investors": [],
+      "people": [
+        {
+          "name": "Paul Needham",
+          "role": "CEO"
+        },
+        {
+          "name": "Judy Savitskaya",
+          "role": "Head of deployment strategy, Frontier"
+        }
+      ],
+      "company_website": ""
+    }
+  },
+  "https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "TerraFerno",
+      "country": "CA",
+      "city": "Calgary",
+      "state_province": "AB",
+      "industry": "Energy",
+      "what_they_do": "TerraFerno makes completions technologies, the downhole tools installed in geothermal wells after drilling so they can begin operating. Its tools are designed for temperatures often exceeding 500\u00b0C.",
+      "funding_round": "Seed",
+      "funding_amount": "$15.5M",
+      "announced_date": "2026-12-15",
+      "lead_investors": [
+        "Underground Ventures",
+        "Alfa8"
+      ],
+      "people": [
+        {
+          "name": "Iain Hollan",
+          "role": "CEO"
+        },
+        {
+          "name": "Sarah Black",
+          "role": "Investment Director, Alfa8 (joining board)"
+        },
+        {
+          "name": "Thomas Giehm",
+          "role": "Underground Ventures (joining board)"
+        }
+      ],
+      "company_website": ""
+    }
+  },
+  "https://techcouver.com/2026/12/17/arca-lands-carbon-removal-deal-shopify-stripe/": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "Arca",
+      "country": "CA",
+      "city": "Vancouver",
+      "state_province": "BC",
+      "industry": "Other",
+      "what_they_do": "Arca removes carbon dioxide from the atmosphere. The article describes a US$84 million carbon removal purchase agreement with buyers including Shopify, Stripe and Anthropic, not an equity funding round.",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "2026-12-17",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://mobilesyrup.com/2026/12/17/pm-mark-carney-fine-telesat-ceo/": {
+    "date": "2026-12-17",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Other",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
+  }
+}

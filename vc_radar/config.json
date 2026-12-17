@@ -1,0 +1,137 @@
+{
+  "_comment": "Local Funding Radar config. Prefer environment variables for API keys.",
+  "model": {
+    "provider": "",
+    "auto_discover": true,
+    "version_lag": 3,
+    "gemini": {
+      "search_model": "gemini-2.0-flash-lite",
+      "outreach_model": "gemini-2.0-flash-lite",
+      "extraction_model": "gemini-2.0-flash-lite"
+    },
+    "openai": {
+      "search_model": "gpt-4o-mini",
+      "outreach_model": "gpt-4o-mini",
+      "extraction_model": "gpt-4o-mini"
+    },
+    "claude": {
+      "search_model": "claude-3-5-haiku-latest",
+      "outreach_model": "claude-3-5-haiku-latest",
+      "extraction_model": "claude-3-5-haiku-latest"
+    }
+  },
+  "data_source": "scrape",
+  "_lookback_note": "Lookback bounds are BUSINESS days: the gap since the last run is counted in business days, clamped to {min,max}, then converted to calendar days by walking back over weekends and weekday statutory holidays (US/CA calendar). 3 business days on a Monday = 5 calendar days.",
+  "lookback_days": {
+    "us": {
+      "min": 3,
+      "max": 7
+    },
+    "ca": {
+      "min": 5,
+      "max": 7
+    }
+  },
+  "_industry_filter_note": "Industry filter tokens, per country (or a flat list for both). Empty list = NO filtering (Canada runs unfiltered to maximize regional coverage). Broad tokens decoded in scripts/enrich.py INDUSTRY_GROUPS: 'tech' covers Tech+AI+Fintech, 'ai' covers AI, 'consumer' covers Consumer. Exact taxonomy names (e.g. 'Fintech','Healthcare') also work.",
+  "industry_filter": {
+    "us": [
+      "tech",
+      "ai",
+      "consumer"
+    ],
+    "ca": []
+  },
+  "source_sites": [
+    {
+      "name": "Startup Gallery",
+      "url": "https://startups.gallery/news",
+      "domain": "startups.gallery",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "name": "VC News Daily",
+      "url": "https://vcnewsdaily.com/",
+      "domain": "vcnewsdaily.com",
+      "countries": [
+        "us"
+      ]
+    },
+    {
+      "name": "Crunchbase News",
+      "url": "https://news.crunchbase.com/",
+      "domain": "news.crunchbase.com",
+      "countries": [
+        "us",
+        "ca"
+      ]
+    },
+    {
+      "name": "TechCrunch Venture",
+      "url": "https://techcrunch.com/category/venture/feed/",
+      "domain": "techcrunch.com",
+      "type": "rss",
+      "countries": [
+        "us",
+        "ca"
+      ]
+    },
+    {
+      "name": "BetaKit",
+      "url": "https://betakit.com/feed/",
+      "domain": "betakit.com",
+      "type": "rss",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "name": "Techcouver",
+      "url": "https://techcouver.com/feed/",
+      "domain": "techcouver.com",
+      "type": "rss",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "name": "Financial Post Tech",
+      "url": "https://financialpost.com/category/technology/feed",
+      "domain": "financialpost.com",
+      "type": "rss",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "name": "MobileSyrup",
+      "url": "https://mobilesyrup.com/feed/",
+      "domain": "mobilesyrup.com",
+      "type": "rss",
+      "countries": [
+        "ca"
+      ]
+    },
+    {
+      "name": "MaRS Discovery District",
+      "url": "https://www.marsdd.com/feed/",
+      "domain": "marsdd.com",
+      "type": "rss",
+      "countries": [
+        "ca"
+      ]
+    }
+  ],
+  "stages": [
+    "seed",
+    "series_a",
+    "series_b",
+    "series_c"
+  ],
+  "cooldown_days": 30,
+  "_retention_note": "Reports and logs older than retention_days are deleted on every run; the extraction cache uses the same window. The company store keeps everything from db_floor_date (it is the archive). Dedup ledgers keep their own 30-day cooldown.",
+  "retention_days": 90,
+  "_db_floor_note": "Company store (companies_db.json) and the calendar browser keep everything on/after this date; it is the permanent archive, independent of retention_days. Advance it to prune old history.",
+  "db_floor_date": "2026-06-01"
+}
