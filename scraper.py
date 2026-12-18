@@ -57,7 +57,8 @@ HEADERS = {
 TIMEOUT = 20
 FETCH_DELAY = 1.5          # polite pause between article fetches
 TOP_N_PER_SITE = 12        # how many links from the top of each homepage
-SUMMARY_SENTENCES = 4
+SUMMARY_SENTENCES = 2
+SUMMARY_MAX_CHARS = 280
 
 # ---------------------------------------------------------------- relevance
 
@@ -250,11 +251,14 @@ def clean_paragraphs(soup):
     return paras
 
 
-def summarize(paras, max_sentences=SUMMARY_SENTENCES):
-    """Extractive lede summary: first few sentences of the article body."""
+def summarize(paras, max_sentences=SUMMARY_SENTENCES, max_chars=SUMMARY_MAX_CHARS):
+    """Extractive lede summary: concise first couple of sentences of the article body."""
     joined = " ".join(paras[:4])
     sentences = re.split(r"(?<=[.!?])\s+(?=[A-Z“\"])", joined)
-    return " ".join(sentences[:max_sentences]).strip()
+    text = " ".join(sentences[:max_sentences]).strip()
+    if len(text) > max_chars:
+        text = text[:max_chars].rsplit(" ", 1)[0].rstrip(" ,;:") + "..."
+    return text
 
 
 def parse_article(url, fallback_title, site):
