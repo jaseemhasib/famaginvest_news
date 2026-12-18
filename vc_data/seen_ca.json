@@ -1,122 +1,42 @@
 {
-  "groundedai|other|2.0m": {
-    "company_name": "GroundedAI",
-    "normalized_name": "groundedai",
-    "funding_round": "other",
-    "funding_amount": "$2M",
-    "announced_date": "2026-07-16",
-    "first_seen": "2026-07-18"
-  },
-  "solving|pre-seed|1.1m": {
-    "company_name": "Solving.AI",
-    "normalized_name": "solving",
-    "funding_round": "pre-seed",
-    "funding_amount": "$1.1M",
-    "announced_date": "2026-07-14",
-    "first_seen": "2026-07-18"
-  },
-  "chatfeatured|pre-seed|2.0m": {
-    "company_name": "ChatFeatured",
-    "normalized_name": "chatfeatured",
-    "funding_round": "pre-seed",
-    "funding_amount": "$2MUSD",
-    "announced_date": "2026-07-22",
-    "first_seen": "2026-07-23"
-  },
-  "tenor|seed|2.5m": {
-    "company_name": "Tenor",
-    "normalized_name": "tenor",
+  "policybook|seed|3.5m": {
+    "company_name": "PolicyBook",
+    "normalized_name": "policybook",
     "funding_round": "seed",
-    "funding_amount": "$2.5M",
-    "announced_date": "2026-07-27",
-    "first_seen": "2026-07-28"
+    "funding_amount": "$3.5M",
+    "announced_date": "2026-12-17",
+    "first_seen": "2026-12-18"
   },
-  "elle-md|pre-seed|1.1m": {
-    "company_name": "Elle MD Technologies",
-    "normalized_name": "elle md",
-    "funding_round": "pre-seed",
-    "funding_amount": "$1.1M",
-    "announced_date": "2026-07-23",
-    "first_seen": "2026-07-28"
-  },
-  "free-agent|pre-seed|1.7m": {
-    "company_name": "Free Agent",
-    "normalized_name": "free agent",
-    "funding_round": "pre-seed",
-    "funding_amount": "$1.7MUSD",
-    "announced_date": "2026-07-21",
-    "first_seen": "2026-07-28"
-  },
-  "toronto-region-immigrant-employment-council-triec|seed|unknown": {
-    "company_name": "Toronto Region Immigrant Employment Council (TRIEC)",
-    "normalized_name": "toronto region immigrant employment council triec",
+  "terraferno|seed|15.5m": {
+    "company_name": "TerraFerno",
+    "normalized_name": "terraferno",
     "funding_round": "seed",
-    "funding_amount": "",
-    "announced_date": "2026-07-29",
-    "first_seen": "2026-07-30"
+    "funding_amount": "$15.5M",
+    "announced_date": "2026-12-15",
+    "first_seen": "2026-12-18"
   },
-  "terminal|series-a|20.0m": {
-    "company_name": "Terminal",
-    "normalized_name": "terminal",
+  "inlets|pre-seed|0.8m": {
+    "company_name": "Inlets.ai",
+    "normalized_name": "inlets",
+    "funding_round": "pre-seed",
+    "funding_amount": "$0.8M",
+    "announced_date": "2026-12-15",
+    "first_seen": "2026-12-18"
+  },
+  "energy-management-platform-edgecom|series-a|8.0m": {
+    "company_name": "Energy management platform Edgecom",
+    "normalized_name": "energy management platform edgecom",
     "funding_round": "series a",
-    "funding_amount": "$20MUSD",
-    "announced_date": "2026-07-29",
-    "first_seen": "2026-07-30"
+    "funding_amount": "$8M",
+    "announced_date": "2026-12-11",
+    "first_seen": "2026-12-18"
   },
-  "greentank|unlabeled-early|20.0m": {
-    "company_name": "Greentank Technologies",
-    "normalized_name": "greentank",
-    "funding_round": "unlabeled early",
-    "funding_amount": "$20MUSD",
-    "announced_date": "2026-07-30",
-    "first_seen": "2026-08-04"
-  },
-  "volta-energy-solutions-canada|unlabeled-early|70.0m": {
-    "company_name": "Volta Energy Solutions Canada",
-    "normalized_name": "volta energy solutions canada",
-    "funding_round": "unlabeled early",
-    "funding_amount": "$70M",
-    "announced_date": "2026-07-30",
-    "first_seen": "2026-08-04"
-  },
-  "multiverse-computing|unlabeled-early|570.0m": {
-    "company_name": "Multiverse Computing",
-    "normalized_name": "multiverse computing",
-    "funding_round": "unlabeled early",
-    "funding_amount": "$570M",
-    "announced_date": "2026-08-04",
-    "first_seen": "2026-08-04"
-  },
-  "hanon-systems|unlabeled-early|10.0m": {
-    "company_name": "Hanon Systems",
-    "normalized_name": "hanon systems",
-    "funding_round": "unlabeled early",
-    "funding_amount": "$10M",
-    "announced_date": "2026-08-06",
-    "first_seen": "2026-08-09"
-  },
-  "tetragen-robotics|seed|1.8m": {
-    "company_name": "TetraGen Robotics",
-    "normalized_name": "tetragen robotics",
-    "funding_round": "seed",
-    "funding_amount": "$1.8M",
-    "announced_date": "2026-08-10",
-    "first_seen": "2026-08-12"
-  },
-  "phyco|unlabeled-early|0.0m": {
-    "company_name": "PhyCo Technologies",
-    "normalized_name": "phyco",
-    "funding_round": "unlabeled early",
-    "funding_amount": "$25K",
-    "announced_date": "2026-08-12",
-    "first_seen": "2026-08-12"
-  },
-  "fisent|series-a|4.3m": {
-    "company_name": "Fisent Technologies",
-    "normalized_name": "fisent",
-    "funding_round": "series a",
-    "funding_amount": "$4.3MUSD",
-    "announced_date": "2026-08-11",
-    "first_seen": "2026-08-12"
+  "physical-unicorn-mecka|series-c|126.0m": {
+    "company_name": "Physical AI unicorn Mecka",
+    "normalized_name": "physical unicorn mecka",
+    "funding_round": "series c",
+    "funding_amount": "$126M",
+    "announced_date": "2026-12-09",
+    "first_seen": "2026-12-18"
   }
 }

@@ -1,690 +1,194 @@
 {
-  "oak|seed|60.0m": {
-    "company_name": "Oak",
-    "normalized_name": "oak",
+  "manifest|seed|60.0m": {
+    "company_name": "Manifest",
+    "normalized_name": "manifest",
     "funding_round": "seed",
     "funding_amount": "$60M",
-    "announced_date": "2026-07-15",
-    "first_seen": "2026-07-18"
+    "announced_date": "2026-12-15",
+    "first_seen": "2026-12-18"
   },
-  "beacon-security|seed|13.0m": {
-    "company_name": "Beacon Security",
-    "normalized_name": "beacon security",
+  "acclaim|seed|7.4m": {
+    "company_name": "Acclaim",
+    "normalized_name": "acclaim",
     "funding_round": "seed",
-    "funding_amount": "$13M",
-    "announced_date": "2026-07-16",
-    "first_seen": "2026-07-18"
+    "funding_amount": "$7.4M",
+    "announced_date": "2026-12-16",
+    "first_seen": "2026-12-18"
   },
-  "guthrie|seed|4.0m": {
-    "company_name": "Guthrie AI",
-    "normalized_name": "guthrie",
-    "funding_round": "seed",
-    "funding_amount": "$4M",
-    "announced_date": "2026-07-15",
-    "first_seen": "2026-07-18"
-  },
-  "linker-finance|seed|5.0m": {
-    "company_name": "Linker Finance",
-    "normalized_name": "linker finance",
-    "funding_round": "seed",
-    "funding_amount": "$5M",
-    "announced_date": "2026-07-14",
-    "first_seen": "2026-07-18"
-  },
-  "hadrius|seed-and-series-a|27.0m": {
-    "company_name": "Hadrius",
-    "normalized_name": "hadrius",
-    "funding_round": "seed and series a",
-    "funding_amount": "$27M",
-    "announced_date": "2026-07-14",
-    "first_seen": "2026-07-18"
-  },
-  "rime|series-a|24.0m": {
-    "company_name": "Rime",
-    "normalized_name": "rime",
-    "funding_round": "series a",
-    "funding_amount": "$24M",
-    "announced_date": "2026-07-15",
-    "first_seen": "2026-07-18"
-  },
-  "lily|series-b|60.0m": {
-    "company_name": "Lily",
-    "normalized_name": "lily",
-    "funding_round": "series b",
-    "funding_amount": "$60M",
-    "announced_date": "2026-07-14",
-    "first_seen": "2026-07-18"
-  },
-  "infinity|series-a|15.0m": {
-    "company_name": "Infinity",
-    "normalized_name": "infinity",
-    "funding_round": "series a",
-    "funding_amount": "$15M",
-    "announced_date": "2026-07-20",
-    "first_seen": "2026-07-20"
-  },
-  "thira|seed|21.0m": {
-    "company_name": "Thira",
-    "normalized_name": "thira",
-    "funding_round": "seed",
-    "funding_amount": "$21M",
-    "announced_date": "2026-07-20",
-    "first_seen": "2026-07-21"
-  },
-  "natural|series-a|30.0m": {
-    "company_name": "Natural",
-    "normalized_name": "natural",
-    "funding_round": "series a",
-    "funding_amount": "$30M",
-    "announced_date": "2026-07-20",
-    "first_seen": "2026-07-21"
-  },
-  "cuspai|series-b|450.0m": {
-    "company_name": "CuspAI",
-    "normalized_name": "cuspai",
-    "funding_round": "series b",
-    "funding_amount": "$450M",
-    "announced_date": "2026-07-21",
-    "first_seen": "2026-07-21"
-  },
-  "infinity|seed|15.0m": {
-    "company_name": "Infinity",
-    "normalized_name": "infinity",
-    "funding_round": "seed",
-    "funding_amount": "$15M",
-    "announced_date": "2026-07-22",
-    "first_seen": "2026-07-23"
-  },
-  "imagi|seed|4.5m": {
-    "company_name": "Imagi",
-    "normalized_name": "imagi",
-    "funding_round": "seed",
-    "funding_amount": "$4.5M",
-    "announced_date": "2026-07-23",
-    "first_seen": "2026-07-23"
-  },
-  "cascade|seed|3.5m": {
-    "company_name": "Cascade",
-    "normalized_name": "cascade",
-    "funding_round": "seed",
-    "funding_amount": "$3.5M",
-    "announced_date": "2026-07-22",
-    "first_seen": "2026-07-23"
-  },
-  "passionfroot|series-a|15.0m": {
-    "company_name": "Passionfroot",
-    "normalized_name": "passionfroot",
-    "funding_round": "series a",
-    "funding_amount": "$15M",
-    "announced_date": "2026-07-22",
-    "first_seen": "2026-07-23"
-  },
-  "humanoid|series-a|152.0m": {
-    "company_name": "Humanoid",
-    "normalized_name": "humanoid",
-    "funding_round": "series a",
-    "funding_amount": "$152M",
-    "announced_date": "2026-07-21",
-    "first_seen": "2026-07-23"
-  },
-  "etched|series-c|300.0m": {
-    "company_name": "Etched",
-    "normalized_name": "etched",
-    "funding_round": "series c",
-    "funding_amount": "$300M",
-    "announced_date": "2026-07-23",
-    "first_seen": "2026-07-23"
-  },
-  "whale|series-c|40.0m": {
-    "company_name": "Whale",
-    "normalized_name": "whale",
-    "funding_round": "series c",
-    "funding_amount": "$40M",
-    "announced_date": "2026-07-22",
-    "first_seen": "2026-07-23"
-  },
-  "strongestlayer|seed|4.1m": {
-    "company_name": "StrongestLayer",
-    "normalized_name": "strongestlayer",
-    "funding_round": "seed",
-    "funding_amount": "$4.1M",
-    "announced_date": "2026-07-23",
-    "first_seen": "2026-07-24"
-  },
-  "andera|series-a|37.0m": {
-    "company_name": "Andera",
-    "normalized_name": "andera",
-    "funding_round": "series a",
-    "funding_amount": "$37M",
-    "announced_date": "2026-07-24",
-    "first_seen": "2026-07-24"
-  },
-  "aegisai|series-a|36.0m": {
-    "company_name": "AegisAI",
-    "normalized_name": "aegisai",
-    "funding_round": "series a",
-    "funding_amount": "$36M",
-    "announced_date": "2026-07-23",
-    "first_seen": "2026-07-24"
-  },
-  "paper|series-a|34.0m": {
-    "company_name": "Paper",
-    "normalized_name": "paper",
-    "funding_round": "series a",
-    "funding_amount": "$34M",
-    "announced_date": "2026-07-23",
-    "first_seen": "2026-07-24"
-  },
-  "augustus|series-b|180.0m": {
-    "company_name": "Augustus",
-    "normalized_name": "augustus",
-    "funding_round": "series b",
-    "funding_amount": "$180M",
-    "announced_date": "2026-07-23",
-    "first_seen": "2026-07-24"
-  },
-  "cast-insights|pre-seed|4.5m": {
-    "company_name": "Cast Insights",
-    "normalized_name": "cast insights",
-    "funding_round": "pre-seed",
-    "funding_amount": "$4.5M",
-    "announced_date": "2026-07-24",
-    "first_seen": "2026-07-25"
-  },
-  "meshy|series-b|400.0m": {
-    "company_name": "Meshy",
-    "normalized_name": "meshy",
-    "funding_round": "series b",
-    "funding_amount": "$400M",
-    "announced_date": "2026-07-23",
-    "first_seen": "2026-07-28"
-  },
-  "flex|series-b|70.0m": {
-    "company_name": "Flex",
-    "normalized_name": "flex",
-    "funding_round": "series b",
-    "funding_amount": "$70M",
-    "announced_date": "2026-07-22",
-    "first_seen": "2026-07-28"
-  },
-  "fish-audio|seed|52.0m": {
-    "company_name": "Fish Audio",
-    "normalized_name": "fish audio",
-    "funding_round": "seed",
-    "funding_amount": "$52M",
-    "announced_date": "2026-07-28",
-    "first_seen": "2026-07-29"
-  },
-  "pilot-protocol|seed|4.5m": {
-    "company_name": "Pilot Protocol",
-    "normalized_name": "pilot protocol",
-    "funding_round": "seed",
-    "funding_amount": "$4.5M",
-    "announced_date": "2026-07-28",
-    "first_seen": "2026-07-29"
-  },
-  "sent|series-a|12.0m": {
-    "company_name": "Sent",
-    "normalized_name": "sent",
-    "funding_round": "series a",
-    "funding_amount": "$12M",
-    "announced_date": "2026-07-28",
-    "first_seen": "2026-07-29"
-  },
-  "freehand|series-b|75.0m": {
-    "company_name": "Freehand",
-    "normalized_name": "freehand",
-    "funding_round": "series b",
-    "funding_amount": "$75M",
-    "announced_date": "2026-07-29",
-    "first_seen": "2026-07-29"
-  },
-  "dimension|seed|1.6m": {
-    "company_name": "Dimension",
-    "normalized_name": "dimension",
-    "funding_round": "seed",
-    "funding_amount": "$1.65M",
-    "announced_date": "2026-07-29",
-    "first_seen": "2026-07-30"
-  },
-  "polar|seed|5.7m": {
-    "company_name": "Polar",
-    "normalized_name": "polar",
+  "rapidflare|seed|5.7m": {
+    "company_name": "Rapidflare",
+    "normalized_name": "rapidflare",
     "funding_round": "seed",
     "funding_amount": "$5.7M",
-    "announced_date": "2026-07-29",
-    "first_seen": "2026-07-30"
+    "announced_date": "2026-12-16",
+    "first_seen": "2026-12-18"
   },
-  "freight-hero|seed|5.0m": {
-    "company_name": "Freight Hero",
-    "normalized_name": "freight hero",
+  "starlight|seed|5.3m": {
+    "company_name": "Starlight",
+    "normalized_name": "starlight",
     "funding_round": "seed",
-    "funding_amount": "$5M",
-    "announced_date": "2026-07-29",
-    "first_seen": "2026-07-30"
+    "funding_amount": "$5.3M",
+    "announced_date": "2026-12-16",
+    "first_seen": "2026-12-18"
   },
-  "henry|series-a|16.5m": {
-    "company_name": "Henry AI",
-    "normalized_name": "henry",
-    "funding_round": "series a",
-    "funding_amount": "$16.5M",
-    "announced_date": "2026-07-29",
-    "first_seen": "2026-07-30"
-  },
-  "town|series-a|55.0m": {
-    "company_name": "Town",
-    "normalized_name": "town",
-    "funding_round": "series a",
-    "funding_amount": "$55M",
-    "announced_date": "2026-06-03",
-    "first_seen": "2026-07-30"
-  },
-  "chipagents|series-a|134.0m": {
-    "company_name": "ChipAgents",
-    "normalized_name": "chipagents",
-    "funding_round": "series a",
-    "funding_amount": "$134M",
-    "announced_date": "2026-07-30",
-    "first_seen": "2026-07-30"
-  },
-  "glow|series-a|180.0m": {
-    "company_name": "Glow",
-    "normalized_name": "glow",
-    "funding_round": "series a",
-    "funding_amount": "$180M",
-    "announced_date": "2026-07-29",
-    "first_seen": "2026-07-30"
-  },
-  "centralize|series-a|15.0m": {
-    "company_name": "Centralize",
-    "normalized_name": "centralize",
-    "funding_round": "series a",
-    "funding_amount": "$15M",
-    "announced_date": "2026-07-29",
-    "first_seen": "2026-07-30"
-  },
-  "onyx-security|series-b|113.0m": {
-    "company_name": "Onyx Security",
-    "normalized_name": "onyx security",
-    "funding_round": "series b",
-    "funding_amount": "$113M",
-    "announced_date": "2026-07-29",
-    "first_seen": "2026-07-30"
-  },
-  "copysight|seed|3.0m": {
-    "company_name": "CopySight",
-    "normalized_name": "copysight",
+  "reliever|seed|3.0m": {
+    "company_name": "Reliever",
+    "normalized_name": "reliever",
     "funding_round": "seed",
     "funding_amount": "$3M",
-    "announced_date": "2026-07-30",
-    "first_seen": "2026-07-31"
+    "announced_date": "2026-12-14",
+    "first_seen": "2026-12-18"
   },
-  "ellis|seed|10.0m": {
-    "company_name": "Ellis AI",
-    "normalized_name": "ellis",
+  "stag|seed|10.2m": {
+    "company_name": "Stag",
+    "normalized_name": "stag",
     "funding_round": "seed",
-    "funding_amount": "$10M",
-    "announced_date": "2026-07-31",
-    "first_seen": "2026-07-31"
+    "funding_amount": "$10.2M",
+    "announced_date": "2026-12-14",
+    "first_seen": "2026-12-18"
   },
-  "discern-security|series-a|13.0m": {
-    "company_name": "Discern Security",
-    "normalized_name": "discern security",
+  "tera|series-a|24.0m": {
+    "company_name": "Tera AI",
+    "normalized_name": "tera",
     "funding_round": "series a",
-    "funding_amount": "$13M",
-    "announced_date": "2026-07-30",
-    "first_seen": "2026-07-31"
+    "funding_amount": "$24M",
+    "announced_date": "2026-12-16",
+    "first_seen": "2026-12-18"
   },
-  "smallest|series-a|13.0m": {
-    "company_name": "Smallest.ai",
-    "normalized_name": "smallest",
+  "folio-photonics|series-a|16.0m": {
+    "company_name": "Folio Photonics",
+    "normalized_name": "folio photonics",
     "funding_round": "series a",
-    "funding_amount": "$13M",
-    "announced_date": "2026-07-31",
-    "first_seen": "2026-07-31"
+    "funding_amount": "$16M",
+    "announced_date": "2026-12-16",
+    "first_seen": "2026-12-18"
   },
-  "simile|series-b|200.0m": {
-    "company_name": "Simile",
-    "normalized_name": "simile",
+  "launchpoint|series-a|45.0m": {
+    "company_name": "Launchpoint",
+    "normalized_name": "launchpoint",
+    "funding_round": "series a",
+    "funding_amount": "$45M",
+    "announced_date": "2026-12-16",
+    "first_seen": "2026-12-18"
+  },
+  "irregular|series-b|200.0m": {
+    "company_name": "Irregular",
+    "normalized_name": "irregular",
     "funding_round": "series b",
     "funding_amount": "$200M",
-    "announced_date": "2026-07-30",
-    "first_seen": "2026-07-31"
+    "announced_date": "2026-12-15",
+    "first_seen": "2026-12-18"
   },
-  "databahn|series-b|40.0m": {
-    "company_name": "DataBahn",
-    "normalized_name": "databahn",
+  "runlayer|series-b|90.0m": {
+    "company_name": "Runlayer",
+    "normalized_name": "runlayer",
     "funding_round": "series b",
-    "funding_amount": "$40M",
-    "announced_date": "2026-07-30",
-    "first_seen": "2026-07-31"
+    "funding_amount": "$90M",
+    "announced_date": "2026-12-10",
+    "first_seen": "2026-12-18"
   },
-  "groundcover|series-c|100.0m": {
-    "company_name": "groundcover",
-    "normalized_name": "groundcover",
-    "funding_round": "series c",
+  "conduct|series-b|100.0m": {
+    "company_name": "Conduct",
+    "normalized_name": "conduct",
+    "funding_round": "series b",
     "funding_amount": "$100M",
-    "announced_date": "2026-07-29",
-    "first_seen": "2026-07-31"
+    "announced_date": "2026-12-10",
+    "first_seen": "2026-12-18"
   },
-  "provable-markets|series-b|unknown": {
-    "company_name": "Provable Markets",
-    "normalized_name": "provable markets",
-    "funding_round": "series b",
-    "funding_amount": "",
-    "announced_date": "2026-07-31",
-    "first_seen": "2026-08-01"
-  },
-  "june|pre-seed|20.0m": {
-    "company_name": "June",
-    "normalized_name": "june",
-    "funding_round": "pre-seed",
-    "funding_amount": "$20M",
-    "announced_date": "2026-08-03",
-    "first_seen": "2026-08-03"
-  },
-  "p-1|series-a|unknown": {
-    "company_name": "P-1 AI",
-    "normalized_name": "p 1",
-    "funding_round": "series a",
-    "funding_amount": "",
-    "announced_date": "2026-08-03",
-    "first_seen": "2026-08-04"
-  },
-  "humigent|series-a|unknown": {
-    "company_name": "Humigent",
-    "normalized_name": "humigent",
-    "funding_round": "series a",
-    "funding_amount": "",
-    "announced_date": "2026-08-03",
-    "first_seen": "2026-08-04"
-  },
-  "orbital-sentry|pre-seed|unknown": {
-    "company_name": "Orbital Sentry",
-    "normalized_name": "orbital sentry",
-    "funding_round": "pre-seed",
-    "funding_amount": "",
-    "announced_date": "2026-08-05",
-    "first_seen": "2026-08-05"
-  },
-  "advocate|seed|18.0m": {
-    "company_name": "Advocate Technologies",
-    "normalized_name": "advocate",
-    "funding_round": "seed",
-    "funding_amount": "$18M",
-    "announced_date": "2026-08-04",
-    "first_seen": "2026-08-05"
-  },
-  "bidbus|series-a|15.0m": {
-    "company_name": "Bidbus",
-    "normalized_name": "bidbus",
-    "funding_round": "series a",
-    "funding_amount": "$15M",
-    "announced_date": "2026-08-04",
-    "first_seen": "2026-08-05"
-  },
-  "delightree|unlabeled-early|25.0m": {
-    "company_name": "Delightree",
-    "normalized_name": "delightree",
+  "coinflow|unlabeled-early|42.0m": {
+    "company_name": "Coinflow",
+    "normalized_name": "coinflow",
     "funding_round": "unlabeled early",
-    "funding_amount": "$25M",
-    "announced_date": "2026-08-04",
-    "first_seen": "2026-08-05"
+    "funding_amount": "$42M",
+    "announced_date": "2026-12-16",
+    "first_seen": "2026-12-18"
   },
-  "investifi|unlabeled-early|20.0m": {
-    "company_name": "InvestiFi",
-    "normalized_name": "investifi",
+  "aurascape|series-b|55.0m": {
+    "company_name": "Aurascape",
+    "normalized_name": "aurascape",
+    "funding_round": "series b",
+    "funding_amount": "$55M",
+    "announced_date": "2026-12-15",
+    "first_seen": "2026-12-18"
+  },
+  "monarch-quantum|unlabeled-early|40.0m": {
+    "company_name": "Monarch Quantum",
+    "normalized_name": "monarch quantum",
     "funding_round": "unlabeled early",
-    "funding_amount": "$20M",
-    "announced_date": "2026-07-31",
-    "first_seen": "2026-08-05"
+    "funding_amount": "$40M",
+    "announced_date": "2026-12-15",
+    "first_seen": "2026-12-18"
   },
-  "convex|series-b|57.0m": {
-    "company_name": "Convex",
-    "normalized_name": "convex",
-    "funding_round": "series b",
-    "funding_amount": "$57M",
-    "announced_date": "2026-08-04",
-    "first_seen": "2026-08-05"
-  },
-  "ambrook|series-b|30.0m": {
-    "company_name": "Ambrook",
-    "normalized_name": "ambrook",
-    "funding_round": "series b",
-    "funding_amount": "$30M",
-    "announced_date": "2026-08-04",
-    "first_seen": "2026-08-05"
-  },
-  "magicschool|unlabeled-early|63.0m": {
-    "company_name": "MagicSchool AI",
-    "normalized_name": "magicschool",
+  "zoomlogi|unlabeled-early|28.0m": {
+    "company_name": "Zoomlogi",
+    "normalized_name": "zoomlogi",
     "funding_round": "unlabeled early",
-    "funding_amount": "$63M",
-    "announced_date": "2026-08-05",
-    "first_seen": "2026-08-05"
+    "funding_amount": "$28M",
+    "announced_date": "2026-12-15",
+    "first_seen": "2026-12-18"
   },
-  "windborne-systems|series-b|37.0m": {
-    "company_name": "WindBorne Systems",
-    "normalized_name": "windborne systems",
-    "funding_round": "series b",
-    "funding_amount": "$37M",
-    "announced_date": "2026-08-05",
-    "first_seen": "2026-08-05"
+  "goodfire|series-c|200.0m": {
+    "company_name": "Goodfire",
+    "normalized_name": "goodfire",
+    "funding_round": "series c",
+    "funding_amount": "$200M",
+    "announced_date": "2026-12-15",
+    "first_seen": "2026-12-18"
   },
-  "happyrobot|series-c|150.0m": {
-    "company_name": "HappyRobot",
-    "normalized_name": "happyrobot",
+  "ramp|unlabeled-early|3000.0m": {
+    "company_name": "Ramp",
+    "normalized_name": "ramp",
+    "funding_round": "unlabeled early",
+    "funding_amount": "$3B",
+    "announced_date": "2026-12-16",
+    "first_seen": "2026-12-18"
+  },
+  "cyera|unlabeled-early|1000.0m": {
+    "company_name": "Cyera",
+    "normalized_name": "cyera",
+    "funding_round": "unlabeled early",
+    "funding_amount": "$1B",
+    "announced_date": "2026-12-16",
+    "first_seen": "2026-12-18"
+  },
+  "doppel|series-d|150.0m": {
+    "company_name": "Doppel",
+    "normalized_name": "doppel",
+    "funding_round": "series d",
+    "funding_amount": "$150M",
+    "announced_date": "2026-12-15",
+    "first_seen": "2026-12-18"
+  },
+  "auterion|series-c|150.0m": {
+    "company_name": "Auterion",
+    "normalized_name": "auterion",
     "funding_round": "series c",
     "funding_amount": "$150M",
-    "announced_date": "2026-08-04",
-    "first_seen": "2026-08-05"
+    "announced_date": "2026-12-14",
+    "first_seen": "2026-12-18"
   },
-  "zenity|series-c|125.0m": {
-    "company_name": "Zenity",
-    "normalized_name": "zenity",
+  "netbox|series-c|85.0m": {
+    "company_name": "NetBox Labs",
+    "normalized_name": "netbox",
     "funding_round": "series c",
-    "funding_amount": "$125M",
-    "announced_date": "2026-08-05",
-    "first_seen": "2026-08-05"
-  },
-  "eliyan|series-c|145.0m": {
-    "company_name": "Eliyan Corporation",
-    "normalized_name": "eliyan",
-    "funding_round": "series c",
-    "funding_amount": "$145M",
-    "announced_date": "2026-08-04",
-    "first_seen": "2026-08-05"
-  },
-  "pex|unlabeled-early|160.0m": {
-    "company_name": "PEX",
-    "normalized_name": "pex",
-    "funding_round": "unlabeled early",
-    "funding_amount": "$160M",
-    "announced_date": "2026-08-04",
-    "first_seen": "2026-08-05"
-  },
-  "cais|series-d|170.0m": {
-    "company_name": "CAIS",
-    "normalized_name": "cais",
-    "funding_round": "series d",
-    "funding_amount": "$170M",
-    "announced_date": "2026-08-03",
-    "first_seen": "2026-08-05"
-  },
-  "threatlocker|series-f|190.0m": {
-    "company_name": "ThreatLocker",
-    "normalized_name": "threatlocker",
-    "funding_round": "series f",
-    "funding_amount": "$190M",
-    "announced_date": "2026-07-31",
-    "first_seen": "2026-08-05"
-  },
-  "osmo-studio|seed|5.0m": {
-    "company_name": "Osmo Studio",
-    "normalized_name": "osmo studio",
-    "funding_round": "seed",
-    "funding_amount": "$5M",
-    "announced_date": "2026-08-05",
-    "first_seen": "2026-08-06"
-  },
-  "xsight|unlabeled-early|300.0m": {
-    "company_name": "Xsight Labs",
-    "normalized_name": "xsight",
-    "funding_round": "unlabeled early",
-    "funding_amount": "$300M+",
-    "announced_date": "2026-08-04",
-    "first_seen": "2026-08-06"
-  },
-  "malachyte|seed|10.0m": {
-    "company_name": "Malachyte",
-    "normalized_name": "malachyte",
-    "funding_round": "seed",
-    "funding_amount": "$10M",
-    "announced_date": "2026-08-06",
-    "first_seen": "2026-08-09"
-  },
-  "na-ve|series-a|28.5m": {
-    "company_name": "Na\u00efve",
-    "normalized_name": "na ve",
-    "funding_round": "series a",
-    "funding_amount": "$28.5M",
-    "announced_date": "2026-08-06",
-    "first_seen": "2026-08-09"
-  },
-  "ordway|unlabeled-early|20.0m": {
-    "company_name": "Ordway",
-    "normalized_name": "ordway",
-    "funding_round": "unlabeled early",
-    "funding_amount": "$20M",
-    "announced_date": "2026-08-06",
-    "first_seen": "2026-08-09"
-  },
-  "washwise|pre-seed|1.2m": {
-    "company_name": "WashWise",
-    "normalized_name": "washwise",
-    "funding_round": "pre-seed",
-    "funding_amount": "$1.2M",
-    "announced_date": "2026-08-10",
-    "first_seen": "2026-08-12"
-  },
-  "discovered-materials|seed|9.0m": {
-    "company_name": "Discovered Materials",
-    "normalized_name": "discovered materials",
-    "funding_round": "seed",
-    "funding_amount": "$9M",
-    "announced_date": "2026-08-10",
-    "first_seen": "2026-08-12"
-  },
-  "proxy-foods|seed|6.0m": {
-    "company_name": "Proxy Foods AI",
-    "normalized_name": "proxy foods",
-    "funding_round": "seed",
-    "funding_amount": "$6M",
-    "announced_date": "2026-08-10",
-    "first_seen": "2026-08-12"
-  },
-  "silicon-data|series-a|30.5m": {
-    "company_name": "Silicon Data",
-    "normalized_name": "silicon data",
-    "funding_round": "series a",
-    "funding_amount": "$30.5M",
-    "announced_date": "2026-08-12",
-    "first_seen": "2026-08-12"
-  },
-  "mindgard|series-a|30.0m": {
-    "company_name": "Mindgard",
-    "normalized_name": "mindgard",
-    "funding_round": "series a",
-    "funding_amount": "$30M",
-    "announced_date": "2026-08-12",
-    "first_seen": "2026-08-12"
-  },
-  "rwx|series-a|12.0m": {
-    "company_name": "RWX",
-    "normalized_name": "rwx",
-    "funding_round": "series a",
-    "funding_amount": "$12M",
-    "announced_date": "2026-08-11",
-    "first_seen": "2026-08-12"
-  },
-  "vibeiq|unlabeled-early|22.5m": {
-    "company_name": "VibeIQ",
-    "normalized_name": "vibeiq",
-    "funding_round": "unlabeled early",
-    "funding_amount": "$22.5M",
-    "announced_date": "2026-08-11",
-    "first_seen": "2026-08-12"
-  },
-  "blacksmith|series-b|45.0m": {
-    "company_name": "Blacksmith",
-    "normalized_name": "blacksmith",
-    "funding_round": "series b",
-    "funding_amount": "$45M",
-    "announced_date": "2026-08-12",
-    "first_seen": "2026-08-12"
-  },
-  "skan|unlabeled-early|63.0m": {
-    "company_name": "Skan AI",
-    "normalized_name": "skan",
-    "funding_round": "unlabeled early",
-    "funding_amount": "$63M",
-    "announced_date": "2026-08-12",
-    "first_seen": "2026-08-12"
-  },
-  "point2|series-b|136.0m": {
-    "company_name": "Point2 Technology",
-    "normalized_name": "point2",
-    "funding_round": "series b",
-    "funding_amount": "$136M",
-    "announced_date": "2026-08-10",
-    "first_seen": "2026-08-12"
-  },
-  "clearjet|series-b|25.0m": {
-    "company_name": "ClearJet",
-    "normalized_name": "clearjet",
-    "funding_round": "series b",
-    "funding_amount": "$25M",
-    "announced_date": "2026-08-12",
-    "first_seen": "2026-08-12"
-  },
-  "lovable|series-c|400.0m": {
-    "company_name": "Lovable",
-    "normalized_name": "lovable",
-    "funding_round": "series c",
-    "funding_amount": "$400M",
-    "announced_date": "2026-08-12",
-    "first_seen": "2026-08-12"
-  },
-  "coderabbit|series-c|143.0m": {
-    "company_name": "CodeRabbit",
-    "normalized_name": "coderabbit",
-    "funding_round": "series c",
-    "funding_amount": "$143M",
-    "announced_date": "2026-08-12",
-    "first_seen": "2026-08-12"
-  },
-  "lumilens|unlabeled-early|700.0m": {
-    "company_name": "Lumilens",
-    "normalized_name": "lumilens",
-    "funding_round": "unlabeled early",
-    "funding_amount": "$700M",
-    "announced_date": "2026-08-11",
-    "first_seen": "2026-08-12"
-  },
-  "obsidian-security|series-d|85.0m": {
-    "company_name": "Obsidian Security",
-    "normalized_name": "obsidian security",
-    "funding_round": "series d",
     "funding_amount": "$85M",
-    "announced_date": "2026-08-11",
-    "first_seen": "2026-08-12"
+    "announced_date": "2026-12-14",
+    "first_seen": "2026-12-18"
   },
-  "thrive-holdings|unlabeled-early|2000.0m": {
-    "company_name": "Thrive Holdings",
-    "normalized_name": "thrive holdings",
+  "giga-energy|unlabeled-early|465.0m": {
+    "company_name": "Giga Energy",
+    "normalized_name": "giga energy",
     "funding_round": "unlabeled early",
-    "funding_amount": "$2B",
-    "announced_date": "2026-08-12",
-    "first_seen": "2026-08-12"
+    "funding_amount": "$465M",
+    "announced_date": "2026-12-14",
+    "first_seen": "2026-12-18"
+  },
+  "halter|unlabeled-early|255.0m": {
+    "company_name": "Halter",
+    "normalized_name": "halter",
+    "funding_round": "unlabeled early",
+    "funding_amount": "$255M",
+    "announced_date": "2026-12-15",
+    "first_seen": "2026-12-18"
   }
 }

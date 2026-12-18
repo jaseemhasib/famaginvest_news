@@ -1,0 +1,3999 @@
+{
+  "llm_enabled": true,
+  "provider": "claude",
+  "countries": {
+    "us": {
+      "country": "us",
+      "lookback_days": 9,
+      "companies": [
+        {
+          "name": "Conduct",
+          "city": "",
+          "state_province": "",
+          "industry": "AI",
+          "funding_round": "Series B",
+          "funding_amount": "$100M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "JP, Co-Founder",
+            "Philipp, Co-Founder",
+            "Henry, Co-Founder"
+          ],
+          "lead_investors": [
+            "ICONIQ",
+            "Index Ventures",
+            "Creandum"
+          ],
+          "description": "Conduct is an AI platform for enterprise IT that reads a company's existing code, configuration, and business processes. It gives the people requesting a change and the teams building it a shared view of how live core systems work.",
+          "announced_date": "2026-12-10",
+          "source_name": "Startup Gallery",
+          "source_url": "https://conduct.ai/blog/conduct-raises-100-million",
+          "_stage": "Series B",
+          "linkedin_company_search_name": "Conduct",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Conduct",
+          "website_search_name": "Conduct",
+          "website_search_url": "https://conduct.ai",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Conduct\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Conduct%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Conduct\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Conduct%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Conduct\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Conduct%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "JP",
+              "role": "Co-Founder",
+              "source_url": "https://conduct.ai/blog/conduct-raises-100-million",
+              "search_name": "JP Conduct",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=JP+Conduct"
+            },
+            {
+              "name": "Philipp",
+              "role": "Co-Founder",
+              "source_url": "https://conduct.ai/blog/conduct-raises-100-million",
+              "search_name": "Philipp Conduct",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Philipp+Conduct"
+            },
+            {
+              "name": "Henry",
+              "role": "Co-Founder",
+              "source_url": "https://conduct.ai/blog/conduct-raises-100-million",
+              "search_name": "Henry Conduct",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Henry+Conduct"
+            }
+          ],
+          "_default_country": "us",
+          "country": "UNKNOWN",
+          "website_url": "https://conduct.ai",
+          "_enriched": true,
+          "_score": 29,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series B round \u2014 strong timing",
+            "Named exec: JP, Co-Founder",
+            "$100M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": "JP, Co-Founder",
+          "_outreach": null
+        },
+        {
+          "name": "Irregular",
+          "city": "",
+          "state_province": "",
+          "industry": "AI",
+          "funding_round": "Series B",
+          "funding_amount": "$200M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Dan Lahav, Co-Founder & CEO"
+          ],
+          "lead_investors": [
+            "Greenoaks",
+            "Thrive Capital",
+            "Sequoia"
+          ],
+          "description": "Irregular works on frontier AI security, including building infrastructure to contain and control autonomous AI and developing state-of-the-art evaluations to measure and prepare for AI progress. It is also introducing work on differential defensive acceleration.",
+          "announced_date": "2026-12-15",
+          "source_name": "Startup Gallery",
+          "source_url": "https://x.com/dan_lahav/status/2132839306079219977?a=VDizEB9D5UkpS2Qw94k&s=20",
+          "_stage": "Series B",
+          "linkedin_company_search_name": "Irregular",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Irregular",
+          "website_search_name": "Irregular",
+          "website_search_url": "https://irregular.com",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Irregular\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Irregular%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Irregular\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Irregular%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Irregular\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Irregular%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Dan Lahav",
+              "role": "Co-Founder & CEO",
+              "source_url": "https://x.com/dan_lahav/status/2132839306079219977?a=VDizEB9D5UkpS2Qw94k&s=20",
+              "search_name": "Dan Lahav Irregular",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Dan+Lahav+Irregular"
+            }
+          ],
+          "_default_country": "us",
+          "country": "UNKNOWN",
+          "website_url": "https://irregular.com",
+          "_enriched": true,
+          "_score": 29,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series B round \u2014 strong timing",
+            "Named exec: Dan Lahav, Co-Founder & CEO",
+            "$200M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": "Dan Lahav, Co-Founder & CEO",
+          "_outreach": null
+        },
+        {
+          "name": "Goodfire",
+          "city": "",
+          "state_province": "",
+          "industry": "AI",
+          "funding_round": "Series C",
+          "funding_amount": "$200M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Eric Ho, Co-founder & CEO"
+          ],
+          "lead_investors": [],
+          "description": "Goodfire is an AI interpretability research company that works to understand how advanced AI systems work. The company says it aims to understand AI before superintelligence is built.",
+          "announced_date": "2026-12-15",
+          "source_name": "Startup Gallery",
+          "source_url": "https://x.com/eric_ho/status/2132885129240686971?a=Ou1Q0FnLHAiZhScLDaM&s=20",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Goodfire",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Goodfire",
+          "website_search_name": "Goodfire",
+          "website_search_url": "https://www.google.com/search?q=Goodfire",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Goodfire\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Goodfire%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Goodfire\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Goodfire%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Goodfire\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Goodfire%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Eric Ho",
+              "role": "Co-founder & CEO",
+              "source_url": "https://x.com/eric_ho/status/2132885129240686971?a=Ou1Q0FnLHAiZhScLDaM&s=20",
+              "search_name": "Eric Ho Goodfire",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Eric+Ho+Goodfire"
+            }
+          ],
+          "_default_country": "us",
+          "country": "UNKNOWN",
+          "_enriched": true,
+          "_score": 27,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series C round \u2014 strong timing",
+            "Named exec: Eric Ho, Co-founder & CEO",
+            "$200M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": "Eric Ho, Co-founder & CEO",
+          "_outreach": null
+        },
+        {
+          "name": "Zoomlogi",
+          "city": "San Francisco",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$28M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Olivier Causse, Co-founder",
+            "Saad Shahzad, Co-founder"
+          ],
+          "lead_investors": [
+            "Flare Capital Partners",
+            "General Catalyst",
+            "Cerberus Ventures"
+          ],
+          "description": "Zoomlogi is an AI operating system for critical shipments, turning fragmented logistics into an autonomous network, starting with healthcare and life sciences. It emerged from stealth with the funding round.",
+          "announced_date": "2026-12-15",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/zoomlogi/venture-capital-funding/fbjwtsqllx",
+          "_stage": "Series B",
+          "linkedin_company_search_name": "Zoomlogi",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Zoomlogi",
+          "website_search_name": "Zoomlogi",
+          "website_search_url": "https://www.google.com/search?q=Zoomlogi",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Zoomlogi\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Zoomlogi%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Zoomlogi\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Zoomlogi%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Zoomlogi\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Zoomlogi%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Olivier Causse",
+              "role": "Co-founder",
+              "source_url": "https://vcnewsdaily.com/zoomlogi/venture-capital-funding/fbjwtsqllx",
+              "search_name": "Olivier Causse Zoomlogi",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Olivier+Causse+Zoomlogi"
+            },
+            {
+              "name": "Saad Shahzad",
+              "role": "Co-founder",
+              "source_url": "https://vcnewsdaily.com/zoomlogi/venture-capital-funding/fbjwtsqllx",
+              "search_name": "Saad Shahzad Zoomlogi",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Saad+Shahzad+Zoomlogi"
+            }
+          ],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 27,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series B round \u2014 strong timing",
+            "Named exec: Olivier Causse, Co-founder"
+          ],
+          "_primary_exec": "Olivier Causse, Co-founder",
+          "_outreach": null
+        },
+        {
+          "name": "Cyera",
+          "city": "New York",
+          "state_province": "NY",
+          "industry": "Tech",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$1B",
+          "new_valuation": "$20B",
+          "employees": null,
+          "executives": [
+            "Tom Schmit, President"
+          ],
+          "lead_investors": [
+            "Cyberstarts"
+          ],
+          "description": "Cyera is a data security company that gives businesses deep context on their data. The article does not describe further product details.",
+          "announced_date": "2026-12-16",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/cyera/venture-capital-funding/brgyvzqqlz",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Cyera",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Cyera",
+          "website_search_name": "Cyera",
+          "website_search_url": "https://www.google.com/search?q=Cyera",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Cyera\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Cyera%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Cyera\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Cyera%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Cyera\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Cyera%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Tom Schmit",
+              "role": "President",
+              "source_url": "https://vcnewsdaily.com/cyera/venture-capital-funding/brgyvzqqlz",
+              "search_name": "Tom Schmit Cyera",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Tom+Schmit+Cyera"
+            }
+          ],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 26,
+          "_signals": [
+            "Series C round \u2014 strong timing",
+            "Named exec: Tom Schmit, President",
+            "$1B+ round \u2014 large budget available"
+          ],
+          "_primary_exec": "Tom Schmit, President",
+          "_outreach": null
+        },
+        {
+          "name": "Ramp",
+          "city": "New York",
+          "state_province": "NY",
+          "industry": "Fintech",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$3B",
+          "new_valuation": "$78B",
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Coatue Management",
+            "Thrive Capital",
+            "Founders Fund"
+          ],
+          "description": "Ramp operates a financial platform and AI products that serve businesses. The funding is intended to expand those products and bring its services to more companies globally.",
+          "announced_date": "2026-12-16",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/ramp/venture-capital-funding/kqjnckdpww",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Ramp",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Ramp",
+          "website_search_name": "Ramp",
+          "website_search_url": "https://www.google.com/search?q=Ramp",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Ramp\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Ramp%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Ramp\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Ramp%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Ramp\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Ramp%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 24,
+          "_signals": [
+            "High-value industry (Fintech)",
+            "Series C round \u2014 strong timing",
+            "$1B+ round \u2014 large budget available"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "Aurascape",
+          "city": "Santa Clara",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Series B",
+          "funding_amount": "$55M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Umesh Padval, Managing Partner, Seligman Ventures; joined Aurascape's Board of Directors"
+          ],
+          "lead_investors": [
+            "Seligman Ventures",
+            "Mayfield"
+          ],
+          "description": "Aurascape provides the Zero Bypass AI Security Platform, which secures the AI applications and agents enterprises use and build. It combines network, endpoint and API controls under one AI-native policy engine so no user or AI agent can evade enterprise AI policy.",
+          "announced_date": "2026-12-15",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/aurascape/venture-capital-funding/zttvszxybj",
+          "_stage": "Series B",
+          "linkedin_company_search_name": "Aurascape",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Aurascape",
+          "website_search_name": "Aurascape",
+          "website_search_url": "https://www.google.com/search?q=Aurascape",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Aurascape\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Aurascape%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Aurascape\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Aurascape%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Aurascape\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Aurascape%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Umesh Padval",
+              "role": "Managing Partner, Seligman Ventures; joined Aurascape's Board of Directors",
+              "source_url": "https://vcnewsdaily.com/aurascape/venture-capital-funding/zttvszxybj",
+              "search_name": "Umesh Padval Aurascape",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Umesh+Padval+Aurascape"
+            }
+          ],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 22,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series B round \u2014 strong timing",
+            "$55M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": "Umesh Padval, Managing Partner, Seligman Ventures; joined Aurascape's Board of Directors"
+        },
+        {
+          "name": "Coinflow",
+          "city": "Chicago",
+          "state_province": "IL",
+          "industry": "Fintech",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$42M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "HSG"
+          ],
+          "description": "Coinflow is a global payments infrastructure company that connects payment networks around the world. The article does not describe its products in further detail.",
+          "announced_date": "2026-12-16",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/coinflow/venture-capital-funding/lfznynppkt",
+          "_stage": "Series B",
+          "linkedin_company_search_name": "Coinflow",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Coinflow",
+          "website_search_name": "Coinflow",
+          "website_search_url": "https://www.google.com/search?q=Coinflow",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Coinflow\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Coinflow%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Coinflow\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Coinflow%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Coinflow\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Coinflow%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 22,
+          "_signals": [
+            "High-value industry (Fintech)",
+            "Series B round \u2014 strong timing"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "Launchpoint",
+          "city": "New York",
+          "state_province": "NY",
+          "industry": "AI",
+          "funding_round": "Series A",
+          "funding_amount": "$45M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Goodwater Capital",
+            "GV (Google Ventures)",
+            "Lerer Hippeau"
+          ],
+          "description": "Launchpoint is an AI-powered platform that helps brands execute and scale creator marketing campaigns.",
+          "announced_date": "2026-12-16",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/launchpoint/venture-capital-funding/fdmlmxzyhb",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Launchpoint",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Launchpoint",
+          "website_search_name": "Launchpoint",
+          "website_search_url": "https://www.google.com/search?q=Launchpoint",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Launchpoint\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Launchpoint%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Launchpoint\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Launchpoint%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Launchpoint\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Launchpoint%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 22,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series A round \u2014 prime timing"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "Tera AI",
+          "city": "San Francisco",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Series A",
+          "funding_amount": "$24M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Tamarack",
+            "King River"
+          ],
+          "description": "Tera builds a spatial foundation model that lets ships, planes, drones, and vehicles navigate on land, in the air, and over or under water using the cameras and computers they already carry. It aims to bring autonomy to machines operating where there is little or no infrastructure.",
+          "announced_date": "2026-12-16",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/tera-ai/venture-capital-funding/dvrmwtywtr",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Tera AI",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Tera+AI",
+          "website_search_name": "Tera AI",
+          "website_search_url": "https://www.google.com/search?q=Tera+AI",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Tera AI\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Tera+AI%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Tera AI\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Tera+AI%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Tera AI\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Tera+AI%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 22,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series A round \u2014 prime timing"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "Acclaim",
+          "city": "Austin",
+          "state_province": "TX",
+          "industry": "Fintech",
+          "funding_round": "Seed",
+          "funding_amount": "$7.4M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "645 Ventures",
+            "Anthemis",
+            "Active Capital"
+          ],
+          "description": "Acclaim is building an operating system for insurance payments. It supports 21 programs for Tier 1 insurance carriers across North America and Europe and has delivered payouts to 113 countries in 57 currencies.",
+          "announced_date": "2026-12-16",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/acclaim/venture-capital-funding/nghbvtstdr",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "Acclaim",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Acclaim",
+          "website_search_name": "Acclaim",
+          "website_search_url": "https://www.google.com/search?q=Acclaim",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Acclaim\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Acclaim%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Acclaim\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Acclaim%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Acclaim\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Acclaim%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 20,
+          "_signals": [
+            "High-value industry (Fintech)",
+            "Seed round \u2014 moderate timing",
+            "Description signals: insurance"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "Auterion",
+          "city": "Arlington",
+          "state_province": "VA",
+          "industry": "AI",
+          "funding_round": "Series C",
+          "funding_amount": "$150M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Valor Equity Partners"
+          ],
+          "description": "Auterion is a defense software company that provides AI-powered drone solutions for the United States, Europe, and allied nations. The article does not describe the product in more detail.",
+          "announced_date": "2026-12-14",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/auterion/venture-capital-funding/chjpxcyrlt",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Auterion",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Auterion",
+          "website_search_name": "Auterion",
+          "website_search_url": "https://www.google.com/search?q=Auterion",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Auterion\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Auterion%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Auterion\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Auterion%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Auterion\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Auterion%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 20,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series C round \u2014 strong timing",
+            "$150M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "Doppel",
+          "city": "San Francisco",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Series D",
+          "funding_amount": "$150M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "9Yards Capital"
+          ],
+          "description": "Doppel is an agentic Social Engineering Defense platform that protects people and brands from AI-powered impersonation, phishing, fraud, and deception. Its products cover digital risk protection, email security, and human risk management, all sharing a common threat graph.",
+          "announced_date": "2026-12-15",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/doppel/venture-capital-funding/xwskqvmljf",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Doppel",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Doppel",
+          "website_search_name": "Doppel",
+          "website_search_url": "https://www.google.com/search?q=Doppel",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Doppel\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Doppel%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Doppel\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Doppel%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Doppel\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Doppel%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Andy Fang",
+              "role": "co-founder",
+              "source_url": "https://vcnewsdaily.com/doppel/venture-capital-funding/xwskqvmljf",
+              "search_name": "Andy Fang Doppel",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Andy+Fang+Doppel"
+            }
+          ],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 20,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series C round \u2014 strong timing",
+            "$150M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "Giga Energy",
+          "city": "Houston",
+          "state_province": "TX",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$465M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "CIV",
+            "Spark",
+            "Lowercarbon Capital"
+          ],
+          "description": "Giga Energy is an AI data center developer that delivers turnkey AI data centers across the United States. The company's stated goal with the new financing is to accelerate that delivery.",
+          "announced_date": "2026-12-14",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/giga-energy/venture-capital-funding/msrcdlmnbj",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Giga Energy",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Giga+Energy",
+          "website_search_name": "Giga Energy",
+          "website_search_url": "https://www.google.com/search?q=Giga+Energy",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Giga Energy\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Giga+Energy%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Giga Energy\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Giga+Energy%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Giga Energy\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Giga+Energy%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 20,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series C round \u2014 strong timing",
+            "$465M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "Halter",
+          "city": "",
+          "state_province": "",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$255M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [],
+          "description": "Makes a tech-enabled tracking collar for cattle. The headline describes the product as AI-powered.",
+          "announced_date": "2026-12-15",
+          "source_name": "Crunchbase News",
+          "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Halter",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Halter",
+          "website_search_name": "Halter",
+          "website_search_url": "https://www.google.com/search?q=Halter",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Halter\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Halter%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Halter\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Halter%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Halter\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Halter%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "UNKNOWN",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 20,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series C round \u2014 strong timing",
+            "$255M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "Runlayer",
+          "city": "",
+          "state_province": "",
+          "industry": "Tech",
+          "funding_round": "Series B",
+          "funding_amount": "$90M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [],
+          "description": "ICONIQ led Runlayer\u2019s $90M Series B, with Satya Nadella and Mustafa Suleyman investing personally. Microsoft sells its own tool for controlling agents.",
+          "announced_date": "2026-12-10",
+          "source_name": "Startup Gallery",
+          "source_url": "https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella",
+          "_stage": "Series B",
+          "linkedin_company_search_name": "Runlayer",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Runlayer",
+          "website_search_name": "Runlayer",
+          "website_search_url": "https://www.google.com/search?q=Runlayer",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Runlayer\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Runlayer%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Runlayer\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Runlayer%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Runlayer\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Runlayer%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Boston Dynamics",
+              "role": "CEO",
+              "source_url": "https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella",
+              "search_name": "Boston Dynamics Runlayer",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Boston+Dynamics+Runlayer"
+            }
+          ],
+          "_default_country": "us",
+          "_score": 20,
+          "_signals": [
+            "Series B round \u2014 strong timing",
+            "$90M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "Folio Photonics",
+          "city": "Solon",
+          "state_province": "OH",
+          "industry": "Tech",
+          "funding_round": "Series A",
+          "funding_amount": "$16M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "The O.H.I.O. Fund",
+            "JobsOhio Ventures",
+            "JumpStart Ventures"
+          ],
+          "description": "Folio Photonics is rebuilding data storage for the AI era. The article does not describe the product in more detail.",
+          "announced_date": "2026-12-16",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/folio-photonics/venture-capital-funding/khtqmnqlqp",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Folio Photonics",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Folio+Photonics",
+          "website_search_name": "Folio Photonics",
+          "website_search_url": "https://www.google.com/search?q=Folio+Photonics",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Folio Photonics\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Folio+Photonics%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Folio Photonics\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Folio+Photonics%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Folio Photonics\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Folio+Photonics%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 18,
+          "_signals": [
+            "Series A round \u2014 prime timing"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "Manifest",
+          "city": "",
+          "state_province": "",
+          "industry": "AI",
+          "funding_round": "Seed",
+          "funding_amount": "$60M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "Laude Ventures"
+          ],
+          "description": "Manifest builds tools for eval-driven development, letting teams encode AI capabilities as measurable, replayable, verifiable tasks. Its first product, Harbor Hub, provides a rollout server, a registry for tasks and datasets, and a system of record for experiments.",
+          "announced_date": "2026-12-15",
+          "source_name": "Startup Gallery",
+          "source_url": "https://www.linkedin.com/pulse/introducing-manifest-manifestsh-cfexc/?trackingId=VcKJ2hH%2Fh%2FdhRlQ0jKd0pA%3D%3D",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "Manifest",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Manifest",
+          "website_search_name": "Manifest",
+          "website_search_url": "https://www.google.com/search?q=Manifest",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Manifest\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Manifest%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Manifest\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Manifest%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Manifest\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Manifest%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "UNKNOWN",
+          "_enriched": true,
+          "_score": 18,
+          "_signals": [
+            "High-value industry (AI)",
+            "Seed round \u2014 moderate timing",
+            "$60M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "Monarch Quantum",
+          "city": "San Diego",
+          "state_province": "CA",
+          "industry": "Tech",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$40M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Quantinuum",
+            "Serendipity Capital",
+            "55 North"
+          ],
+          "description": "Monarch Quantum builds integrated photonics systems, called Quantum Light Engines, for quantum computing, quantum sensing, and quantum networking. It combines photonics components with systems engineering and advanced packaging to produce scalable, deployable quantum hardware.",
+          "announced_date": "2026-12-15",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/monarch-quantum/venture-capital-funding/nwvwndfhbg",
+          "_stage": "Series B",
+          "linkedin_company_search_name": "Monarch Quantum",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Monarch+Quantum",
+          "website_search_name": "Monarch Quantum",
+          "website_search_url": "https://www.google.com/search?q=Monarch+Quantum",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Monarch Quantum\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Monarch+Quantum%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Monarch Quantum\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Monarch+Quantum%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Monarch Quantum\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Monarch+Quantum%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 18,
+          "_signals": [
+            "Series B round \u2014 strong timing"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "NetBox Labs",
+          "city": "New York",
+          "state_province": "NY",
+          "industry": "Tech",
+          "funding_round": "Series C",
+          "funding_amount": "$85M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Lead Edge Capital",
+            "Cisco Investments",
+            "Comcast Ventures"
+          ],
+          "description": "NetBox Labs is the company behind NetBox, an open-source platform used to model and manage networks and datacenters. The article does not describe any additional products.",
+          "announced_date": "2026-12-14",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/netbox-labs/venture-capital-funding/xtgdktjhxx",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "NetBox Labs",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=NetBox+Labs",
+          "website_search_name": "NetBox Labs",
+          "website_search_url": "https://www.google.com/search?q=NetBox+Labs",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"NetBox Labs\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22NetBox+Labs%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"NetBox Labs\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22NetBox+Labs%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"NetBox Labs\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22NetBox+Labs%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 18,
+          "_signals": [
+            "Series C round \u2014 strong timing",
+            "$85M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "Starlight",
+          "city": "New York",
+          "state_province": "NY",
+          "industry": "Fintech",
+          "funding_round": "Seed",
+          "funding_amount": "$5.3M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Castle Creek Launchpad",
+            "Capital One Ventures",
+            "Commerce Ventures"
+          ],
+          "description": "Starlight is a financial technology company building the infrastructure layer for financial resilience. The article does not describe its specific products or services.",
+          "announced_date": "2026-12-16",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/starlight/venture-capital-funding/fdcjcfzbbd",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "Starlight",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Starlight",
+          "website_search_name": "Starlight",
+          "website_search_url": "https://www.google.com/search?q=Starlight",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Starlight\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Starlight%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Starlight\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Starlight%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Starlight\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Starlight%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 16,
+          "_signals": [
+            "High-value industry (Fintech)",
+            "Seed round \u2014 moderate timing"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "Reliever",
+          "city": "Minneapolis",
+          "state_province": "MN",
+          "industry": "Fintech",
+          "funding_round": "Seed",
+          "funding_amount": "$3M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Rally Ventures",
+            "Pure Play Partners"
+          ],
+          "description": "Reliever is the financial back office for youth sports, handling financial operations for youth sports associations. It is generally available to such associations nationwide.",
+          "announced_date": "2026-12-14",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/reliever/venture-capital-funding/qwhjrmmvdf",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "Reliever",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Reliever",
+          "website_search_name": "Reliever",
+          "website_search_url": "https://www.google.com/search?q=Reliever",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Reliever\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Reliever%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Reliever\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Reliever%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Reliever\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Reliever%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 14,
+          "_signals": [
+            "High-value industry (Fintech)",
+            "Seed round \u2014 moderate timing"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "Rapidflare",
+          "city": "San Jose",
+          "state_province": "CA",
+          "industry": "Tech",
+          "funding_round": "Seed",
+          "funding_amount": "$5.7M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Mucker Capital"
+          ],
+          "description": "Rapidflare is a product intelligence platform for the electronics industry that turns manufacturers' own documentation into verified, source-traced product knowledge. AI agents and engineers, buyers and sellers use it to find, compare, and support electronics products, such as choosing parts for a design or finding replacements for end-of-life components.",
+          "announced_date": "2026-12-16",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/rapidflare/venture-capital-funding/qhhdfyshvt",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "Rapidflare",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Rapidflare",
+          "website_search_name": "Rapidflare",
+          "website_search_url": "https://www.google.com/search?q=Rapidflare",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Rapidflare\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Rapidflare%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Rapidflare\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Rapidflare%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Rapidflare\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Rapidflare%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 12,
+          "_signals": [
+            "Seed round \u2014 moderate timing"
+          ],
+          "_primary_exec": null
+        },
+        {
+          "name": "Stag",
+          "city": "Orlando",
+          "state_province": "FL",
+          "industry": "Tech",
+          "funding_round": "Seed",
+          "funding_amount": "$10.2M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Costanoa"
+          ],
+          "description": "Stag is a change simulation platform that lets engineers and AI coding agents predict and prevent unsafe side effects of code changes before they reach production.",
+          "announced_date": "2026-12-14",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/stag/venture-capital-funding/rfjfyqrvns",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "Stag",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Stag",
+          "website_search_name": "Stag",
+          "website_search_url": "https://www.google.com/search?q=Stag",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Stag\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Stag%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Stag\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Stag%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Stag\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Stag%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 12,
+          "_signals": [
+            "Seed round \u2014 moderate timing"
+          ],
+          "_primary_exec": null
+        }
+      ],
+      "top_picks": [
+        {
+          "name": "Irregular",
+          "city": "",
+          "state_province": "",
+          "industry": "AI",
+          "funding_round": "Series B",
+          "funding_amount": "$200M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Dan Lahav, Co-Founder & CEO"
+          ],
+          "lead_investors": [
+            "Greenoaks",
+            "Thrive Capital",
+            "Sequoia"
+          ],
+          "description": "Irregular works on frontier AI security, including building infrastructure to contain and control autonomous AI and developing state-of-the-art evaluations to measure and prepare for AI progress. It is also introducing work on differential defensive acceleration.",
+          "announced_date": "2026-12-15",
+          "source_name": "Startup Gallery",
+          "source_url": "https://x.com/dan_lahav/status/2132839306079219977?a=VDizEB9D5UkpS2Qw94k&s=20",
+          "_stage": "Series B",
+          "linkedin_company_search_name": "Irregular",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Irregular",
+          "website_search_name": "Irregular",
+          "website_search_url": "https://irregular.com",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Irregular\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Irregular%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Irregular\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Irregular%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Irregular\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Irregular%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Dan Lahav",
+              "role": "Co-Founder & CEO",
+              "source_url": "https://x.com/dan_lahav/status/2132839306079219977?a=VDizEB9D5UkpS2Qw94k&s=20",
+              "search_name": "Dan Lahav Irregular",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Dan+Lahav+Irregular"
+            }
+          ],
+          "_default_country": "us",
+          "country": "UNKNOWN",
+          "website_url": "https://irregular.com",
+          "_enriched": true,
+          "_score": 29,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series B round \u2014 strong timing",
+            "Named exec: Dan Lahav, Co-Founder & CEO",
+            "$200M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": "Dan Lahav, Co-Founder & CEO",
+          "_outreach": null
+        },
+        {
+          "name": "Conduct",
+          "city": "",
+          "state_province": "",
+          "industry": "AI",
+          "funding_round": "Series B",
+          "funding_amount": "$100M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "JP, Co-Founder",
+            "Philipp, Co-Founder",
+            "Henry, Co-Founder"
+          ],
+          "lead_investors": [
+            "ICONIQ",
+            "Index Ventures",
+            "Creandum"
+          ],
+          "description": "Conduct is an AI platform for enterprise IT that reads a company's existing code, configuration, and business processes. It gives the people requesting a change and the teams building it a shared view of how live core systems work.",
+          "announced_date": "2026-12-10",
+          "source_name": "Startup Gallery",
+          "source_url": "https://conduct.ai/blog/conduct-raises-100-million",
+          "_stage": "Series B",
+          "linkedin_company_search_name": "Conduct",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Conduct",
+          "website_search_name": "Conduct",
+          "website_search_url": "https://conduct.ai",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Conduct\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Conduct%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Conduct\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Conduct%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Conduct\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Conduct%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "JP",
+              "role": "Co-Founder",
+              "source_url": "https://conduct.ai/blog/conduct-raises-100-million",
+              "search_name": "JP Conduct",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=JP+Conduct"
+            },
+            {
+              "name": "Philipp",
+              "role": "Co-Founder",
+              "source_url": "https://conduct.ai/blog/conduct-raises-100-million",
+              "search_name": "Philipp Conduct",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Philipp+Conduct"
+            },
+            {
+              "name": "Henry",
+              "role": "Co-Founder",
+              "source_url": "https://conduct.ai/blog/conduct-raises-100-million",
+              "search_name": "Henry Conduct",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Henry+Conduct"
+            }
+          ],
+          "_default_country": "us",
+          "country": "UNKNOWN",
+          "website_url": "https://conduct.ai",
+          "_enriched": true,
+          "_score": 29,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series B round \u2014 strong timing",
+            "Named exec: JP, Co-Founder",
+            "$100M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": "JP, Co-Founder",
+          "_outreach": null
+        },
+        {
+          "name": "Zoomlogi",
+          "city": "San Francisco",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$28M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Olivier Causse, Co-founder",
+            "Saad Shahzad, Co-founder"
+          ],
+          "lead_investors": [
+            "Flare Capital Partners",
+            "General Catalyst",
+            "Cerberus Ventures"
+          ],
+          "description": "Zoomlogi is an AI operating system for critical shipments, turning fragmented logistics into an autonomous network, starting with healthcare and life sciences. It emerged from stealth with the funding round.",
+          "announced_date": "2026-12-15",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/zoomlogi/venture-capital-funding/fbjwtsqllx",
+          "_stage": "Series B",
+          "linkedin_company_search_name": "Zoomlogi",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Zoomlogi",
+          "website_search_name": "Zoomlogi",
+          "website_search_url": "https://www.google.com/search?q=Zoomlogi",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Zoomlogi\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Zoomlogi%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Zoomlogi\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Zoomlogi%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Zoomlogi\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Zoomlogi%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Olivier Causse",
+              "role": "Co-founder",
+              "source_url": "https://vcnewsdaily.com/zoomlogi/venture-capital-funding/fbjwtsqllx",
+              "search_name": "Olivier Causse Zoomlogi",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Olivier+Causse+Zoomlogi"
+            },
+            {
+              "name": "Saad Shahzad",
+              "role": "Co-founder",
+              "source_url": "https://vcnewsdaily.com/zoomlogi/venture-capital-funding/fbjwtsqllx",
+              "search_name": "Saad Shahzad Zoomlogi",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Saad+Shahzad+Zoomlogi"
+            }
+          ],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 27,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series B round \u2014 strong timing",
+            "Named exec: Olivier Causse, Co-founder"
+          ],
+          "_primary_exec": "Olivier Causse, Co-founder",
+          "_outreach": null
+        },
+        {
+          "name": "Goodfire",
+          "city": "",
+          "state_province": "",
+          "industry": "AI",
+          "funding_round": "Series C",
+          "funding_amount": "$200M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Eric Ho, Co-founder & CEO"
+          ],
+          "lead_investors": [],
+          "description": "Goodfire is an AI interpretability research company that works to understand how advanced AI systems work. The company says it aims to understand AI before superintelligence is built.",
+          "announced_date": "2026-12-15",
+          "source_name": "Startup Gallery",
+          "source_url": "https://x.com/eric_ho/status/2132885129240686971?a=Ou1Q0FnLHAiZhScLDaM&s=20",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Goodfire",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Goodfire",
+          "website_search_name": "Goodfire",
+          "website_search_url": "https://www.google.com/search?q=Goodfire",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Goodfire\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Goodfire%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Goodfire\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Goodfire%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Goodfire\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Goodfire%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Eric Ho",
+              "role": "Co-founder & CEO",
+              "source_url": "https://x.com/eric_ho/status/2132885129240686971?a=Ou1Q0FnLHAiZhScLDaM&s=20",
+              "search_name": "Eric Ho Goodfire",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Eric+Ho+Goodfire"
+            }
+          ],
+          "_default_country": "us",
+          "country": "UNKNOWN",
+          "_enriched": true,
+          "_score": 27,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series C round \u2014 strong timing",
+            "Named exec: Eric Ho, Co-founder & CEO",
+            "$200M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": "Eric Ho, Co-founder & CEO",
+          "_outreach": null
+        },
+        {
+          "name": "Cyera",
+          "city": "New York",
+          "state_province": "NY",
+          "industry": "Tech",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$1B",
+          "new_valuation": "$20B",
+          "employees": null,
+          "executives": [
+            "Tom Schmit, President"
+          ],
+          "lead_investors": [
+            "Cyberstarts"
+          ],
+          "description": "Cyera is a data security company that gives businesses deep context on their data. The article does not describe further product details.",
+          "announced_date": "2026-12-16",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/cyera/venture-capital-funding/brgyvzqqlz",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Cyera",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Cyera",
+          "website_search_name": "Cyera",
+          "website_search_url": "https://www.google.com/search?q=Cyera",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Cyera\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Cyera%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Cyera\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Cyera%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Cyera\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Cyera%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Tom Schmit",
+              "role": "President",
+              "source_url": "https://vcnewsdaily.com/cyera/venture-capital-funding/brgyvzqqlz",
+              "search_name": "Tom Schmit Cyera",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Tom+Schmit+Cyera"
+            }
+          ],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 26,
+          "_signals": [
+            "Series C round \u2014 strong timing",
+            "Named exec: Tom Schmit, President",
+            "$1B+ round \u2014 large budget available"
+          ],
+          "_primary_exec": "Tom Schmit, President",
+          "_outreach": null
+        }
+      ],
+      "report": {
+        "Seed": [
+          {
+            "name": "Acclaim",
+            "city": "Austin",
+            "state_province": "TX",
+            "industry": "Fintech",
+            "funding_round": "Seed",
+            "funding_amount": "$7.4M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "645 Ventures",
+              "Anthemis",
+              "Active Capital"
+            ],
+            "description": "Acclaim is building an operating system for insurance payments. It supports 21 programs for Tier 1 insurance carriers across North America and Europe and has delivered payouts to 113 countries in 57 currencies.",
+            "announced_date": "2026-12-16",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/acclaim/venture-capital-funding/nghbvtstdr",
+            "_stage": "Seed",
+            "linkedin_company_search_name": "Acclaim",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Acclaim",
+            "website_search_name": "Acclaim",
+            "website_search_url": "https://www.google.com/search?q=Acclaim",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Acclaim\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Acclaim%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Acclaim\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Acclaim%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Acclaim\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Acclaim%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 20,
+            "_signals": [
+              "High-value industry (Fintech)",
+              "Seed round \u2014 moderate timing",
+              "Description signals: insurance"
+            ],
+            "_primary_exec": null
+          },
+          {
+            "name": "Manifest",
+            "city": "",
+            "state_province": "",
+            "industry": "AI",
+            "funding_round": "Seed",
+            "funding_amount": "$60M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Andreessen Horowitz",
+              "Laude Ventures"
+            ],
+            "description": "Manifest builds tools for eval-driven development, letting teams encode AI capabilities as measurable, replayable, verifiable tasks. Its first product, Harbor Hub, provides a rollout server, a registry for tasks and datasets, and a system of record for experiments.",
+            "announced_date": "2026-12-15",
+            "source_name": "Startup Gallery",
+            "source_url": "https://www.linkedin.com/pulse/introducing-manifest-manifestsh-cfexc/?trackingId=VcKJ2hH%2Fh%2FdhRlQ0jKd0pA%3D%3D",
+            "_stage": "Seed",
+            "linkedin_company_search_name": "Manifest",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Manifest",
+            "website_search_name": "Manifest",
+            "website_search_url": "https://www.google.com/search?q=Manifest",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Manifest\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Manifest%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Manifest\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Manifest%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Manifest\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Manifest%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "UNKNOWN",
+            "_enriched": true,
+            "_score": 18,
+            "_signals": [
+              "High-value industry (AI)",
+              "Seed round \u2014 moderate timing",
+              "$60M raise \u2014 substantial budget"
+            ],
+            "_primary_exec": null
+          },
+          {
+            "name": "Starlight",
+            "city": "New York",
+            "state_province": "NY",
+            "industry": "Fintech",
+            "funding_round": "Seed",
+            "funding_amount": "$5.3M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Castle Creek Launchpad",
+              "Capital One Ventures",
+              "Commerce Ventures"
+            ],
+            "description": "Starlight is a financial technology company building the infrastructure layer for financial resilience. The article does not describe its specific products or services.",
+            "announced_date": "2026-12-16",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/starlight/venture-capital-funding/fdcjcfzbbd",
+            "_stage": "Seed",
+            "linkedin_company_search_name": "Starlight",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Starlight",
+            "website_search_name": "Starlight",
+            "website_search_url": "https://www.google.com/search?q=Starlight",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Starlight\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Starlight%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Starlight\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Starlight%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Starlight\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Starlight%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 16,
+            "_signals": [
+              "High-value industry (Fintech)",
+              "Seed round \u2014 moderate timing"
+            ],
+            "_primary_exec": null
+          },
+          {
+            "name": "Reliever",
+            "city": "Minneapolis",
+            "state_province": "MN",
+            "industry": "Fintech",
+            "funding_round": "Seed",
+            "funding_amount": "$3M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Rally Ventures",
+              "Pure Play Partners"
+            ],
+            "description": "Reliever is the financial back office for youth sports, handling financial operations for youth sports associations. It is generally available to such associations nationwide.",
+            "announced_date": "2026-12-14",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/reliever/venture-capital-funding/qwhjrmmvdf",
+            "_stage": "Seed",
+            "linkedin_company_search_name": "Reliever",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Reliever",
+            "website_search_name": "Reliever",
+            "website_search_url": "https://www.google.com/search?q=Reliever",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Reliever\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Reliever%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Reliever\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Reliever%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Reliever\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Reliever%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 14,
+            "_signals": [
+              "High-value industry (Fintech)",
+              "Seed round \u2014 moderate timing"
+            ],
+            "_primary_exec": null
+          },
+          {
+            "name": "Rapidflare",
+            "city": "San Jose",
+            "state_province": "CA",
+            "industry": "Tech",
+            "funding_round": "Seed",
+            "funding_amount": "$5.7M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Mucker Capital"
+            ],
+            "description": "Rapidflare is a product intelligence platform for the electronics industry that turns manufacturers' own documentation into verified, source-traced product knowledge. AI agents and engineers, buyers and sellers use it to find, compare, and support electronics products, such as choosing parts for a design or finding replacements for end-of-life components.",
+            "announced_date": "2026-12-16",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/rapidflare/venture-capital-funding/qhhdfyshvt",
+            "_stage": "Seed",
+            "linkedin_company_search_name": "Rapidflare",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Rapidflare",
+            "website_search_name": "Rapidflare",
+            "website_search_url": "https://www.google.com/search?q=Rapidflare",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Rapidflare\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Rapidflare%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Rapidflare\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Rapidflare%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Rapidflare\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Rapidflare%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 12,
+            "_signals": [
+              "Seed round \u2014 moderate timing"
+            ],
+            "_primary_exec": null
+          },
+          {
+            "name": "Stag",
+            "city": "Orlando",
+            "state_province": "FL",
+            "industry": "Tech",
+            "funding_round": "Seed",
+            "funding_amount": "$10.2M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Costanoa"
+            ],
+            "description": "Stag is a change simulation platform that lets engineers and AI coding agents predict and prevent unsafe side effects of code changes before they reach production.",
+            "announced_date": "2026-12-14",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/stag/venture-capital-funding/rfjfyqrvns",
+            "_stage": "Seed",
+            "linkedin_company_search_name": "Stag",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Stag",
+            "website_search_name": "Stag",
+            "website_search_url": "https://www.google.com/search?q=Stag",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Stag\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Stag%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Stag\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Stag%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Stag\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Stag%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 12,
+            "_signals": [
+              "Seed round \u2014 moderate timing"
+            ],
+            "_primary_exec": null
+          }
+        ],
+        "Series A": [
+          {
+            "name": "Tera AI",
+            "city": "San Francisco",
+            "state_province": "CA",
+            "industry": "AI",
+            "funding_round": "Series A",
+            "funding_amount": "$24M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Tamarack",
+              "King River"
+            ],
+            "description": "Tera builds a spatial foundation model that lets ships, planes, drones, and vehicles navigate on land, in the air, and over or under water using the cameras and computers they already carry. It aims to bring autonomy to machines operating where there is little or no infrastructure.",
+            "announced_date": "2026-12-16",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/tera-ai/venture-capital-funding/dvrmwtywtr",
+            "_stage": "Series A",
+            "linkedin_company_search_name": "Tera AI",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Tera+AI",
+            "website_search_name": "Tera AI",
+            "website_search_url": "https://www.google.com/search?q=Tera+AI",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Tera AI\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Tera+AI%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Tera AI\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Tera+AI%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Tera AI\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Tera+AI%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 22,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series A round \u2014 prime timing"
+            ],
+            "_primary_exec": null
+          },
+          {
+            "name": "Launchpoint",
+            "city": "New York",
+            "state_province": "NY",
+            "industry": "AI",
+            "funding_round": "Series A",
+            "funding_amount": "$45M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Goodwater Capital",
+              "GV (Google Ventures)",
+              "Lerer Hippeau"
+            ],
+            "description": "Launchpoint is an AI-powered platform that helps brands execute and scale creator marketing campaigns.",
+            "announced_date": "2026-12-16",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/launchpoint/venture-capital-funding/fdmlmxzyhb",
+            "_stage": "Series A",
+            "linkedin_company_search_name": "Launchpoint",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Launchpoint",
+            "website_search_name": "Launchpoint",
+            "website_search_url": "https://www.google.com/search?q=Launchpoint",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Launchpoint\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Launchpoint%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Launchpoint\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Launchpoint%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Launchpoint\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Launchpoint%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 22,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series A round \u2014 prime timing"
+            ],
+            "_primary_exec": null
+          },
+          {
+            "name": "Folio Photonics",
+            "city": "Solon",
+            "state_province": "OH",
+            "industry": "Tech",
+            "funding_round": "Series A",
+            "funding_amount": "$16M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "The O.H.I.O. Fund",
+              "JobsOhio Ventures",
+              "JumpStart Ventures"
+            ],
+            "description": "Folio Photonics is rebuilding data storage for the AI era. The article does not describe the product in more detail.",
+            "announced_date": "2026-12-16",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/folio-photonics/venture-capital-funding/khtqmnqlqp",
+            "_stage": "Series A",
+            "linkedin_company_search_name": "Folio Photonics",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Folio+Photonics",
+            "website_search_name": "Folio Photonics",
+            "website_search_url": "https://www.google.com/search?q=Folio+Photonics",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Folio Photonics\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Folio+Photonics%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Folio Photonics\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Folio+Photonics%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Folio Photonics\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Folio+Photonics%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 18,
+            "_signals": [
+              "Series A round \u2014 prime timing"
+            ],
+            "_primary_exec": null
+          }
+        ],
+        "Series B": [
+          {
+            "name": "Irregular",
+            "city": "",
+            "state_province": "",
+            "industry": "AI",
+            "funding_round": "Series B",
+            "funding_amount": "$200M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [
+              "Dan Lahav, Co-Founder & CEO"
+            ],
+            "lead_investors": [
+              "Greenoaks",
+              "Thrive Capital",
+              "Sequoia"
+            ],
+            "description": "Irregular works on frontier AI security, including building infrastructure to contain and control autonomous AI and developing state-of-the-art evaluations to measure and prepare for AI progress. It is also introducing work on differential defensive acceleration.",
+            "announced_date": "2026-12-15",
+            "source_name": "Startup Gallery",
+            "source_url": "https://x.com/dan_lahav/status/2132839306079219977?a=VDizEB9D5UkpS2Qw94k&s=20",
+            "_stage": "Series B",
+            "linkedin_company_search_name": "Irregular",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Irregular",
+            "website_search_name": "Irregular",
+            "website_search_url": "https://irregular.com",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Irregular\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Irregular%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Irregular\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Irregular%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Irregular\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Irregular%22"
+              }
+            ],
+            "target_people": [
+              {
+                "name": "Dan Lahav",
+                "role": "Co-Founder & CEO",
+                "source_url": "https://x.com/dan_lahav/status/2132839306079219977?a=VDizEB9D5UkpS2Qw94k&s=20",
+                "search_name": "Dan Lahav Irregular",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Dan+Lahav+Irregular"
+              }
+            ],
+            "_default_country": "us",
+            "country": "UNKNOWN",
+            "website_url": "https://irregular.com",
+            "_enriched": true,
+            "_score": 29,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series B round \u2014 strong timing",
+              "Named exec: Dan Lahav, Co-Founder & CEO",
+              "$200M raise \u2014 substantial budget"
+            ],
+            "_primary_exec": "Dan Lahav, Co-Founder & CEO",
+            "_outreach": null
+          },
+          {
+            "name": "Conduct",
+            "city": "",
+            "state_province": "",
+            "industry": "AI",
+            "funding_round": "Series B",
+            "funding_amount": "$100M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [
+              "JP, Co-Founder",
+              "Philipp, Co-Founder",
+              "Henry, Co-Founder"
+            ],
+            "lead_investors": [
+              "ICONIQ",
+              "Index Ventures",
+              "Creandum"
+            ],
+            "description": "Conduct is an AI platform for enterprise IT that reads a company's existing code, configuration, and business processes. It gives the people requesting a change and the teams building it a shared view of how live core systems work.",
+            "announced_date": "2026-12-10",
+            "source_name": "Startup Gallery",
+            "source_url": "https://conduct.ai/blog/conduct-raises-100-million",
+            "_stage": "Series B",
+            "linkedin_company_search_name": "Conduct",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Conduct",
+            "website_search_name": "Conduct",
+            "website_search_url": "https://conduct.ai",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Conduct\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Conduct%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Conduct\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Conduct%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Conduct\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Conduct%22"
+              }
+            ],
+            "target_people": [
+              {
+                "name": "JP",
+                "role": "Co-Founder",
+                "source_url": "https://conduct.ai/blog/conduct-raises-100-million",
+                "search_name": "JP Conduct",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=JP+Conduct"
+              },
+              {
+                "name": "Philipp",
+                "role": "Co-Founder",
+                "source_url": "https://conduct.ai/blog/conduct-raises-100-million",
+                "search_name": "Philipp Conduct",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Philipp+Conduct"
+              },
+              {
+                "name": "Henry",
+                "role": "Co-Founder",
+                "source_url": "https://conduct.ai/blog/conduct-raises-100-million",
+                "search_name": "Henry Conduct",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Henry+Conduct"
+              }
+            ],
+            "_default_country": "us",
+            "country": "UNKNOWN",
+            "website_url": "https://conduct.ai",
+            "_enriched": true,
+            "_score": 29,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series B round \u2014 strong timing",
+              "Named exec: JP, Co-Founder",
+              "$100M raise \u2014 substantial budget"
+            ],
+            "_primary_exec": "JP, Co-Founder",
+            "_outreach": null
+          },
+          {
+            "name": "Zoomlogi",
+            "city": "San Francisco",
+            "state_province": "CA",
+            "industry": "AI",
+            "funding_round": "Unlabeled (early)",
+            "funding_amount": "$28M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [
+              "Olivier Causse, Co-founder",
+              "Saad Shahzad, Co-founder"
+            ],
+            "lead_investors": [
+              "Flare Capital Partners",
+              "General Catalyst",
+              "Cerberus Ventures"
+            ],
+            "description": "Zoomlogi is an AI operating system for critical shipments, turning fragmented logistics into an autonomous network, starting with healthcare and life sciences. It emerged from stealth with the funding round.",
+            "announced_date": "2026-12-15",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/zoomlogi/venture-capital-funding/fbjwtsqllx",
+            "_stage": "Series B",
+            "linkedin_company_search_name": "Zoomlogi",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Zoomlogi",
+            "website_search_name": "Zoomlogi",
+            "website_search_url": "https://www.google.com/search?q=Zoomlogi",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Zoomlogi\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Zoomlogi%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Zoomlogi\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Zoomlogi%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Zoomlogi\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Zoomlogi%22"
+              }
+            ],
+            "target_people": [
+              {
+                "name": "Olivier Causse",
+                "role": "Co-founder",
+                "source_url": "https://vcnewsdaily.com/zoomlogi/venture-capital-funding/fbjwtsqllx",
+                "search_name": "Olivier Causse Zoomlogi",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Olivier+Causse+Zoomlogi"
+              },
+              {
+                "name": "Saad Shahzad",
+                "role": "Co-founder",
+                "source_url": "https://vcnewsdaily.com/zoomlogi/venture-capital-funding/fbjwtsqllx",
+                "search_name": "Saad Shahzad Zoomlogi",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Saad+Shahzad+Zoomlogi"
+              }
+            ],
+            "_default_country": "us",
+            "country": "US",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 27,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series B round \u2014 strong timing",
+              "Named exec: Olivier Causse, Co-founder"
+            ],
+            "_primary_exec": "Olivier Causse, Co-founder",
+            "_outreach": null
+          },
+          {
+            "name": "Coinflow",
+            "city": "Chicago",
+            "state_province": "IL",
+            "industry": "Fintech",
+            "funding_round": "Unlabeled (early)",
+            "funding_amount": "$42M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "HSG"
+            ],
+            "description": "Coinflow is a global payments infrastructure company that connects payment networks around the world. The article does not describe its products in further detail.",
+            "announced_date": "2026-12-16",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/coinflow/venture-capital-funding/lfznynppkt",
+            "_stage": "Series B",
+            "linkedin_company_search_name": "Coinflow",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Coinflow",
+            "website_search_name": "Coinflow",
+            "website_search_url": "https://www.google.com/search?q=Coinflow",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Coinflow\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Coinflow%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Coinflow\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Coinflow%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Coinflow\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Coinflow%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 22,
+            "_signals": [
+              "High-value industry (Fintech)",
+              "Series B round \u2014 strong timing"
+            ],
+            "_primary_exec": null
+          },
+          {
+            "name": "Aurascape",
+            "city": "Santa Clara",
+            "state_province": "CA",
+            "industry": "AI",
+            "funding_round": "Series B",
+            "funding_amount": "$55M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [
+              "Umesh Padval, Managing Partner, Seligman Ventures; joined Aurascape's Board of Directors"
+            ],
+            "lead_investors": [
+              "Seligman Ventures",
+              "Mayfield"
+            ],
+            "description": "Aurascape provides the Zero Bypass AI Security Platform, which secures the AI applications and agents enterprises use and build. It combines network, endpoint and API controls under one AI-native policy engine so no user or AI agent can evade enterprise AI policy.",
+            "announced_date": "2026-12-15",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/aurascape/venture-capital-funding/zttvszxybj",
+            "_stage": "Series B",
+            "linkedin_company_search_name": "Aurascape",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Aurascape",
+            "website_search_name": "Aurascape",
+            "website_search_url": "https://www.google.com/search?q=Aurascape",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Aurascape\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Aurascape%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Aurascape\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Aurascape%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Aurascape\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Aurascape%22"
+              }
+            ],
+            "target_people": [
+              {
+                "name": "Umesh Padval",
+                "role": "Managing Partner, Seligman Ventures; joined Aurascape's Board of Directors",
+                "source_url": "https://vcnewsdaily.com/aurascape/venture-capital-funding/zttvszxybj",
+                "search_name": "Umesh Padval Aurascape",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Umesh+Padval+Aurascape"
+              }
+            ],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 22,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series B round \u2014 strong timing",
+              "$55M raise \u2014 substantial budget"
+            ],
+            "_primary_exec": "Umesh Padval, Managing Partner, Seligman Ventures; joined Aurascape's Board of Directors"
+          },
+          {
+            "name": "Runlayer",
+            "city": "",
+            "state_province": "",
+            "industry": "Tech",
+            "funding_round": "Series B",
+            "funding_amount": "$90M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [],
+            "description": "ICONIQ led Runlayer\u2019s $90M Series B, with Satya Nadella and Mustafa Suleyman investing personally. Microsoft sells its own tool for controlling agents.",
+            "announced_date": "2026-12-10",
+            "source_name": "Startup Gallery",
+            "source_url": "https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella",
+            "_stage": "Series B",
+            "linkedin_company_search_name": "Runlayer",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Runlayer",
+            "website_search_name": "Runlayer",
+            "website_search_url": "https://www.google.com/search?q=Runlayer",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Runlayer\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Runlayer%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Runlayer\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Runlayer%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Runlayer\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Runlayer%22"
+              }
+            ],
+            "target_people": [
+              {
+                "name": "Boston Dynamics",
+                "role": "CEO",
+                "source_url": "https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella",
+                "search_name": "Boston Dynamics Runlayer",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Boston+Dynamics+Runlayer"
+              }
+            ],
+            "_default_country": "us",
+            "_score": 20,
+            "_signals": [
+              "Series B round \u2014 strong timing",
+              "$90M raise \u2014 substantial budget"
+            ],
+            "_primary_exec": null
+          },
+          {
+            "name": "Monarch Quantum",
+            "city": "San Diego",
+            "state_province": "CA",
+            "industry": "Tech",
+            "funding_round": "Unlabeled (early)",
+            "funding_amount": "$40M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Quantinuum",
+              "Serendipity Capital",
+              "55 North"
+            ],
+            "description": "Monarch Quantum builds integrated photonics systems, called Quantum Light Engines, for quantum computing, quantum sensing, and quantum networking. It combines photonics components with systems engineering and advanced packaging to produce scalable, deployable quantum hardware.",
+            "announced_date": "2026-12-15",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/monarch-quantum/venture-capital-funding/nwvwndfhbg",
+            "_stage": "Series B",
+            "linkedin_company_search_name": "Monarch Quantum",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Monarch+Quantum",
+            "website_search_name": "Monarch Quantum",
+            "website_search_url": "https://www.google.com/search?q=Monarch+Quantum",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Monarch Quantum\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Monarch+Quantum%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Monarch Quantum\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Monarch+Quantum%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Monarch Quantum\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Monarch+Quantum%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 18,
+            "_signals": [
+              "Series B round \u2014 strong timing"
+            ],
+            "_primary_exec": null
+          }
+        ],
+        "Series C": [
+          {
+            "name": "Goodfire",
+            "city": "",
+            "state_province": "",
+            "industry": "AI",
+            "funding_round": "Series C",
+            "funding_amount": "$200M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [
+              "Eric Ho, Co-founder & CEO"
+            ],
+            "lead_investors": [],
+            "description": "Goodfire is an AI interpretability research company that works to understand how advanced AI systems work. The company says it aims to understand AI before superintelligence is built.",
+            "announced_date": "2026-12-15",
+            "source_name": "Startup Gallery",
+            "source_url": "https://x.com/eric_ho/status/2132885129240686971?a=Ou1Q0FnLHAiZhScLDaM&s=20",
+            "_stage": "Series C",
+            "linkedin_company_search_name": "Goodfire",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Goodfire",
+            "website_search_name": "Goodfire",
+            "website_search_url": "https://www.google.com/search?q=Goodfire",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Goodfire\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Goodfire%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Goodfire\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Goodfire%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Goodfire\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Goodfire%22"
+              }
+            ],
+            "target_people": [
+              {
+                "name": "Eric Ho",
+                "role": "Co-founder & CEO",
+                "source_url": "https://x.com/eric_ho/status/2132885129240686971?a=Ou1Q0FnLHAiZhScLDaM&s=20",
+                "search_name": "Eric Ho Goodfire",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Eric+Ho+Goodfire"
+              }
+            ],
+            "_default_country": "us",
+            "country": "UNKNOWN",
+            "_enriched": true,
+            "_score": 27,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series C round \u2014 strong timing",
+              "Named exec: Eric Ho, Co-founder & CEO",
+              "$200M raise \u2014 substantial budget"
+            ],
+            "_primary_exec": "Eric Ho, Co-founder & CEO",
+            "_outreach": null
+          },
+          {
+            "name": "Cyera",
+            "city": "New York",
+            "state_province": "NY",
+            "industry": "Tech",
+            "funding_round": "Unlabeled (early)",
+            "funding_amount": "$1B",
+            "new_valuation": "$20B",
+            "employees": null,
+            "executives": [
+              "Tom Schmit, President"
+            ],
+            "lead_investors": [
+              "Cyberstarts"
+            ],
+            "description": "Cyera is a data security company that gives businesses deep context on their data. The article does not describe further product details.",
+            "announced_date": "2026-12-16",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/cyera/venture-capital-funding/brgyvzqqlz",
+            "_stage": "Series C",
+            "linkedin_company_search_name": "Cyera",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Cyera",
+            "website_search_name": "Cyera",
+            "website_search_url": "https://www.google.com/search?q=Cyera",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Cyera\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Cyera%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Cyera\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Cyera%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Cyera\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Cyera%22"
+              }
+            ],
+            "target_people": [
+              {
+                "name": "Tom Schmit",
+                "role": "President",
+                "source_url": "https://vcnewsdaily.com/cyera/venture-capital-funding/brgyvzqqlz",
+                "search_name": "Tom Schmit Cyera",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Tom+Schmit+Cyera"
+              }
+            ],
+            "_default_country": "us",
+            "country": "US",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 26,
+            "_signals": [
+              "Series C round \u2014 strong timing",
+              "Named exec: Tom Schmit, President",
+              "$1B+ round \u2014 large budget available"
+            ],
+            "_primary_exec": "Tom Schmit, President",
+            "_outreach": null
+          },
+          {
+            "name": "Ramp",
+            "city": "New York",
+            "state_province": "NY",
+            "industry": "Fintech",
+            "funding_round": "Unlabeled (early)",
+            "funding_amount": "$3B",
+            "new_valuation": "$78B",
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Coatue Management",
+              "Thrive Capital",
+              "Founders Fund"
+            ],
+            "description": "Ramp operates a financial platform and AI products that serve businesses. The funding is intended to expand those products and bring its services to more companies globally.",
+            "announced_date": "2026-12-16",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/ramp/venture-capital-funding/kqjnckdpww",
+            "_stage": "Series C",
+            "linkedin_company_search_name": "Ramp",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Ramp",
+            "website_search_name": "Ramp",
+            "website_search_url": "https://www.google.com/search?q=Ramp",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Ramp\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Ramp%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Ramp\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Ramp%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Ramp\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Ramp%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 24,
+            "_signals": [
+              "High-value industry (Fintech)",
+              "Series C round \u2014 strong timing",
+              "$1B+ round \u2014 large budget available"
+            ],
+            "_primary_exec": null
+          },
+          {
+            "name": "Doppel",
+            "city": "San Francisco",
+            "state_province": "CA",
+            "industry": "AI",
+            "funding_round": "Series D",
+            "funding_amount": "$150M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "9Yards Capital"
+            ],
+            "description": "Doppel is an agentic Social Engineering Defense platform that protects people and brands from AI-powered impersonation, phishing, fraud, and deception. Its products cover digital risk protection, email security, and human risk management, all sharing a common threat graph.",
+            "announced_date": "2026-12-15",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/doppel/venture-capital-funding/xwskqvmljf",
+            "_stage": "Series C",
+            "linkedin_company_search_name": "Doppel",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Doppel",
+            "website_search_name": "Doppel",
+            "website_search_url": "https://www.google.com/search?q=Doppel",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Doppel\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Doppel%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Doppel\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Doppel%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Doppel\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Doppel%22"
+              }
+            ],
+            "target_people": [
+              {
+                "name": "Andy Fang",
+                "role": "co-founder",
+                "source_url": "https://vcnewsdaily.com/doppel/venture-capital-funding/xwskqvmljf",
+                "search_name": "Andy Fang Doppel",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Andy+Fang+Doppel"
+              }
+            ],
+            "_default_country": "us",
+            "country": "US",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 20,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series C round \u2014 strong timing",
+              "$150M raise \u2014 substantial budget"
+            ],
+            "_primary_exec": null
+          },
+          {
+            "name": "Auterion",
+            "city": "Arlington",
+            "state_province": "VA",
+            "industry": "AI",
+            "funding_round": "Series C",
+            "funding_amount": "$150M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Valor Equity Partners"
+            ],
+            "description": "Auterion is a defense software company that provides AI-powered drone solutions for the United States, Europe, and allied nations. The article does not describe the product in more detail.",
+            "announced_date": "2026-12-14",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/auterion/venture-capital-funding/chjpxcyrlt",
+            "_stage": "Series C",
+            "linkedin_company_search_name": "Auterion",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Auterion",
+            "website_search_name": "Auterion",
+            "website_search_url": "https://www.google.com/search?q=Auterion",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Auterion\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Auterion%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Auterion\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Auterion%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Auterion\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Auterion%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 20,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series C round \u2014 strong timing",
+              "$150M raise \u2014 substantial budget"
+            ],
+            "_primary_exec": null
+          },
+          {
+            "name": "Giga Energy",
+            "city": "Houston",
+            "state_province": "TX",
+            "industry": "AI",
+            "funding_round": "Unlabeled (early)",
+            "funding_amount": "$465M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "CIV",
+              "Spark",
+              "Lowercarbon Capital"
+            ],
+            "description": "Giga Energy is an AI data center developer that delivers turnkey AI data centers across the United States. The company's stated goal with the new financing is to accelerate that delivery.",
+            "announced_date": "2026-12-14",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/giga-energy/venture-capital-funding/msrcdlmnbj",
+            "_stage": "Series C",
+            "linkedin_company_search_name": "Giga Energy",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Giga+Energy",
+            "website_search_name": "Giga Energy",
+            "website_search_url": "https://www.google.com/search?q=Giga+Energy",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Giga Energy\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Giga+Energy%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Giga Energy\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Giga+Energy%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Giga Energy\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Giga+Energy%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 20,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series C round \u2014 strong timing",
+              "$465M raise \u2014 substantial budget"
+            ],
+            "_primary_exec": null
+          },
+          {
+            "name": "Halter",
+            "city": "",
+            "state_province": "",
+            "industry": "AI",
+            "funding_round": "Unlabeled (early)",
+            "funding_amount": "$255M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [],
+            "description": "Makes a tech-enabled tracking collar for cattle. The headline describes the product as AI-powered.",
+            "announced_date": "2026-12-15",
+            "source_name": "Crunchbase News",
+            "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+            "_stage": "Series C",
+            "linkedin_company_search_name": "Halter",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Halter",
+            "website_search_name": "Halter",
+            "website_search_url": "https://www.google.com/search?q=Halter",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Halter\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Halter%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Halter\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Halter%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Halter\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Halter%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "UNKNOWN",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 20,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series C round \u2014 strong timing",
+              "$255M raise \u2014 substantial budget"
+            ],
+            "_primary_exec": null
+          },
+          {
+            "name": "NetBox Labs",
+            "city": "New York",
+            "state_province": "NY",
+            "industry": "Tech",
+            "funding_round": "Series C",
+            "funding_amount": "$85M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Lead Edge Capital",
+              "Cisco Investments",
+              "Comcast Ventures"
+            ],
+            "description": "NetBox Labs is the company behind NetBox, an open-source platform used to model and manage networks and datacenters. The article does not describe any additional products.",
+            "announced_date": "2026-12-14",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/netbox-labs/venture-capital-funding/xtgdktjhxx",
+            "_stage": "Series C",
+            "linkedin_company_search_name": "NetBox Labs",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=NetBox+Labs",
+            "website_search_name": "NetBox Labs",
+            "website_search_url": "https://www.google.com/search?q=NetBox+Labs",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"NetBox Labs\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22NetBox+Labs%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"NetBox Labs\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22NetBox+Labs%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"NetBox Labs\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22NetBox+Labs%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 18,
+            "_signals": [
+              "Series C round \u2014 strong timing",
+              "$85M raise \u2014 substantial budget"
+            ],
+            "_primary_exec": null
+          }
+        ]
+      },
+      "csv_path": "/home/runner/work/famaginvest_news/famaginvest_news/reports/funding_leads_us_2026-12-18.csv"
+    },
+    "ca": {
+      "country": "ca",
+      "lookback_days": 9,
+      "companies": [
+        {
+          "name": "PolicyBook",
+          "city": "Montr\u00e9al",
+          "state_province": "QC",
+          "industry": "Fintech",
+          "funding_round": "Seed",
+          "funding_amount": "$3.5M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Leen Meyer, CEO",
+            "Pierre-Luc Paquin, CTO"
+          ],
+          "lead_investors": [
+            "Diagram Ventures"
+          ],
+          "description": "PolicyBook offers a software-as-a-service platform that connects insurance distributors to insurance carriers. It helps distributors collect policy, product, and client data from multiple sources in one place.",
+          "announced_date": "2026-12-17",
+          "source_name": "BetaKit",
+          "source_url": "https://betakit.com/diagram-leads-3-5-million-investment-in-policybook-to-help-insurance-distributors-wrangle-data/",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "PolicyBook",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=PolicyBook",
+          "website_search_name": "PolicyBook",
+          "website_search_url": "https://www.google.com/search?q=PolicyBook",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"PolicyBook\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22PolicyBook%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"PolicyBook\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22PolicyBook%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"PolicyBook\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22PolicyBook%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Leen Meyer",
+              "role": "CEO",
+              "source_url": "https://betakit.com/diagram-leads-3-5-million-investment-in-policybook-to-help-insurance-distributors-wrangle-data/",
+              "search_name": "Leen Meyer PolicyBook",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Leen+Meyer+PolicyBook"
+            },
+            {
+              "name": "Pierre-Luc Paquin",
+              "role": "CTO",
+              "source_url": "https://betakit.com/diagram-leads-3-5-million-investment-in-policybook-to-help-insurance-distributors-wrangle-data/",
+              "search_name": "Pierre-Luc Paquin PolicyBook",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Pierre-Luc+Paquin+PolicyBook"
+            }
+          ],
+          "_default_country": "ca",
+          "country": "CA",
+          "_enriched": true,
+          "_score": 25,
+          "_signals": [
+            "High-value industry (Fintech)",
+            "Seed round \u2014 moderate timing",
+            "Description signals: insurance",
+            "Named exec: Leen Meyer, CEO"
+          ],
+          "_primary_exec": "Leen Meyer, CEO",
+          "_outreach": null
+        },
+        {
+          "name": "Energy management platform Edgecom",
+          "city": "",
+          "state_province": "",
+          "industry": "Tech",
+          "funding_round": "Series A",
+          "funding_amount": "$8M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "BDC, GreenSky Ventures, No Bull Capital"
+          ],
+          "description": "The round was led by BDC, GreenSky Ventures, No Bull Capital and ABB. The post Energy management platform Edgecom raises $8-million Series A round first appeared on BetaKit .",
+          "announced_date": "2026-12-11",
+          "source_name": "BetaKit",
+          "source_url": "https://betakit.com/energy-management-platform-edgecom-raises-8-million-series-a-round/",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Energy management platform Edgecom",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Energy+management+platform+Edgecom",
+          "website_search_name": "Energy management platform Edgecom",
+          "website_search_url": "https://www.google.com/search?q=Energy+management+platform+Edgecom",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Energy management platform Edgecom\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Energy+management+platform+Edgecom%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Energy management platform Edgecom\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Energy+management+platform+Edgecom%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Energy management platform Edgecom\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Energy+management+platform+Edgecom%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "ca",
+          "_score": 18,
+          "_signals": [
+            "Series A round \u2014 prime timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "Physical AI unicorn Mecka",
+          "city": "",
+          "state_province": "",
+          "industry": "Tech",
+          "funding_round": "Series C",
+          "funding_amount": "$126M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "description": "Toronto and NYC-based startup announces $126-million USD fundraise at $1.4-billion USD valuation. The post Physical AI unicorn Mecka raises Series C round, adds research expertise with Taso Labs first appeared on BetaKit .",
+          "announced_date": "2026-12-09",
+          "source_name": "BetaKit",
+          "source_url": "https://betakit.com/physical-ai-unicorn-mecka-raises-series-c-round-adds-research-expertise-with-taso-labs/",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Physical AI unicorn Mecka",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Physical+AI+unicorn+Mecka",
+          "website_search_name": "Physical AI unicorn Mecka",
+          "website_search_url": "https://www.google.com/search?q=Physical+AI+unicorn+Mecka",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Physical AI unicorn Mecka\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Physical+AI+unicorn+Mecka%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Physical AI unicorn Mecka\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Physical+AI+unicorn+Mecka%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Physical AI unicorn Mecka\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Physical+AI+unicorn+Mecka%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "ca",
+          "_score": 18,
+          "_signals": [
+            "Series C round \u2014 strong timing",
+            "$126M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "TerraFerno",
+          "city": "Calgary",
+          "state_province": "AB",
+          "industry": "Energy",
+          "funding_round": "Seed",
+          "funding_amount": "$15.5M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Iain Hollan, CEO",
+            "Sarah Black, Investment Director, Alfa8 (joining board)",
+            "Thomas Giehm, Underground Ventures (joining board)"
+          ],
+          "lead_investors": [
+            "Underground Ventures",
+            "Alfa8"
+          ],
+          "description": "TerraFerno makes completions technologies, the downhole tools installed in geothermal wells after drilling so they can begin operating. Its tools are designed for temperatures often exceeding 500\u00b0C.",
+          "announced_date": "2026-12-15",
+          "source_name": "BetaKit",
+          "source_url": "https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "TerraFerno",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=TerraFerno",
+          "website_search_name": "TerraFerno",
+          "website_search_url": "https://www.google.com/search?q=TerraFerno",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"TerraFerno\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22TerraFerno%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"TerraFerno\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22TerraFerno%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"TerraFerno\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22TerraFerno%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Iain Hollan",
+              "role": "CEO",
+              "source_url": "https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/",
+              "search_name": "Iain Hollan TerraFerno",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Iain+Hollan+TerraFerno"
+            },
+            {
+              "name": "Sarah Black",
+              "role": "Investment Director, Alfa8 (joining board)",
+              "source_url": "https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/",
+              "search_name": "Sarah Black TerraFerno",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Sarah+Black+TerraFerno"
+            },
+            {
+              "name": "Thomas Giehm",
+              "role": "Underground Ventures (joining board)",
+              "source_url": "https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/",
+              "search_name": "Thomas Giehm TerraFerno",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Thomas+Giehm+TerraFerno"
+            }
+          ],
+          "_default_country": "ca",
+          "country": "CA",
+          "_enriched": true,
+          "_score": 16,
+          "_signals": [
+            "Seed round \u2014 moderate timing",
+            "Named exec: Iain Hollan, CEO"
+          ],
+          "_primary_exec": "Iain Hollan, CEO",
+          "_outreach": null
+        },
+        {
+          "name": "Inlets.ai",
+          "city": "Vancouver",
+          "state_province": "BC",
+          "industry": "AI",
+          "funding_round": "Pre-seed",
+          "funding_amount": "$0.8M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Emily Clarke, Chief Executive Officer"
+          ],
+          "lead_investors": [
+            "Jason Schuy"
+          ],
+          "description": "Inlets.ai builds AI search optimization tools for health systems. Its platform shows where organizations and physicians are missing from AI-generated answers (such as ChatGPT and Gemini) and which online sources shape those answers, and its specialized AI agents help teams improve the structured data that describes their clinical and physician expertise.",
+          "announced_date": "2026-12-15",
+          "source_name": "Techcouver",
+          "source_url": "https://techcouver.com/2026/12/15/inlets-ai-expand-healthcare-ai-search-optimization/",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "Inlets.ai",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Inlets.ai",
+          "website_search_name": "Inlets.ai",
+          "website_search_url": "https://www.google.com/search?q=Inlets.ai",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Inlets.ai\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Inlets.ai%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Inlets.ai\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Inlets.ai%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Inlets.ai\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Inlets.ai%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Emily Clarke",
+              "role": "Chief Executive Officer",
+              "source_url": "https://techcouver.com/2026/12/15/inlets-ai-expand-healthcare-ai-search-optimization/",
+              "search_name": "Emily Clarke Inlets.ai",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Emily+Clarke+Inlets.ai"
+            }
+          ],
+          "_default_country": "ca",
+          "country": "CA",
+          "_enriched": true,
+          "_score": 12,
+          "_signals": [
+            "High-value industry (AI)",
+            "Seed round \u2014 moderate timing"
+          ],
+          "_primary_exec": "Emily Clarke, Chief Executive Officer",
+          "_outreach": null
+        }
+      ],
+      "top_picks": [
+        {
+          "name": "PolicyBook",
+          "city": "Montr\u00e9al",
+          "state_province": "QC",
+          "industry": "Fintech",
+          "funding_round": "Seed",
+          "funding_amount": "$3.5M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Leen Meyer, CEO",
+            "Pierre-Luc Paquin, CTO"
+          ],
+          "lead_investors": [
+            "Diagram Ventures"
+          ],
+          "description": "PolicyBook offers a software-as-a-service platform that connects insurance distributors to insurance carriers. It helps distributors collect policy, product, and client data from multiple sources in one place.",
+          "announced_date": "2026-12-17",
+          "source_name": "BetaKit",
+          "source_url": "https://betakit.com/diagram-leads-3-5-million-investment-in-policybook-to-help-insurance-distributors-wrangle-data/",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "PolicyBook",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=PolicyBook",
+          "website_search_name": "PolicyBook",
+          "website_search_url": "https://www.google.com/search?q=PolicyBook",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"PolicyBook\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22PolicyBook%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"PolicyBook\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22PolicyBook%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"PolicyBook\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22PolicyBook%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Leen Meyer",
+              "role": "CEO",
+              "source_url": "https://betakit.com/diagram-leads-3-5-million-investment-in-policybook-to-help-insurance-distributors-wrangle-data/",
+              "search_name": "Leen Meyer PolicyBook",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Leen+Meyer+PolicyBook"
+            },
+            {
+              "name": "Pierre-Luc Paquin",
+              "role": "CTO",
+              "source_url": "https://betakit.com/diagram-leads-3-5-million-investment-in-policybook-to-help-insurance-distributors-wrangle-data/",
+              "search_name": "Pierre-Luc Paquin PolicyBook",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Pierre-Luc+Paquin+PolicyBook"
+            }
+          ],
+          "_default_country": "ca",
+          "country": "CA",
+          "_enriched": true,
+          "_score": 25,
+          "_signals": [
+            "High-value industry (Fintech)",
+            "Seed round \u2014 moderate timing",
+            "Description signals: insurance",
+            "Named exec: Leen Meyer, CEO"
+          ],
+          "_primary_exec": "Leen Meyer, CEO",
+          "_outreach": null
+        },
+        {
+          "name": "Energy management platform Edgecom",
+          "city": "",
+          "state_province": "",
+          "industry": "Tech",
+          "funding_round": "Series A",
+          "funding_amount": "$8M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "BDC, GreenSky Ventures, No Bull Capital"
+          ],
+          "description": "The round was led by BDC, GreenSky Ventures, No Bull Capital and ABB. The post Energy management platform Edgecom raises $8-million Series A round first appeared on BetaKit .",
+          "announced_date": "2026-12-11",
+          "source_name": "BetaKit",
+          "source_url": "https://betakit.com/energy-management-platform-edgecom-raises-8-million-series-a-round/",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Energy management platform Edgecom",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Energy+management+platform+Edgecom",
+          "website_search_name": "Energy management platform Edgecom",
+          "website_search_url": "https://www.google.com/search?q=Energy+management+platform+Edgecom",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Energy management platform Edgecom\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Energy+management+platform+Edgecom%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Energy management platform Edgecom\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Energy+management+platform+Edgecom%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Energy management platform Edgecom\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Energy+management+platform+Edgecom%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "ca",
+          "_score": 18,
+          "_signals": [
+            "Series A round \u2014 prime timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "Physical AI unicorn Mecka",
+          "city": "",
+          "state_province": "",
+          "industry": "Tech",
+          "funding_round": "Series C",
+          "funding_amount": "$126M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "description": "Toronto and NYC-based startup announces $126-million USD fundraise at $1.4-billion USD valuation. The post Physical AI unicorn Mecka raises Series C round, adds research expertise with Taso Labs first appeared on BetaKit .",
+          "announced_date": "2026-12-09",
+          "source_name": "BetaKit",
+          "source_url": "https://betakit.com/physical-ai-unicorn-mecka-raises-series-c-round-adds-research-expertise-with-taso-labs/",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Physical AI unicorn Mecka",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Physical+AI+unicorn+Mecka",
+          "website_search_name": "Physical AI unicorn Mecka",
+          "website_search_url": "https://www.google.com/search?q=Physical+AI+unicorn+Mecka",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Physical AI unicorn Mecka\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Physical+AI+unicorn+Mecka%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Physical AI unicorn Mecka\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Physical+AI+unicorn+Mecka%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Physical AI unicorn Mecka\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Physical+AI+unicorn+Mecka%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "ca",
+          "_score": 18,
+          "_signals": [
+            "Series C round \u2014 strong timing",
+            "$126M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "TerraFerno",
+          "city": "Calgary",
+          "state_province": "AB",
+          "industry": "Energy",
+          "funding_round": "Seed",
+          "funding_amount": "$15.5M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Iain Hollan, CEO",
+            "Sarah Black, Investment Director, Alfa8 (joining board)",
+            "Thomas Giehm, Underground Ventures (joining board)"
+          ],
+          "lead_investors": [
+            "Underground Ventures",
+            "Alfa8"
+          ],
+          "description": "TerraFerno makes completions technologies, the downhole tools installed in geothermal wells after drilling so they can begin operating. Its tools are designed for temperatures often exceeding 500\u00b0C.",
+          "announced_date": "2026-12-15",
+          "source_name": "BetaKit",
+          "source_url": "https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "TerraFerno",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=TerraFerno",
+          "website_search_name": "TerraFerno",
+          "website_search_url": "https://www.google.com/search?q=TerraFerno",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"TerraFerno\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22TerraFerno%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"TerraFerno\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22TerraFerno%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"TerraFerno\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22TerraFerno%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Iain Hollan",
+              "role": "CEO",
+              "source_url": "https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/",
+              "search_name": "Iain Hollan TerraFerno",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Iain+Hollan+TerraFerno"
+            },
+            {
+              "name": "Sarah Black",
+              "role": "Investment Director, Alfa8 (joining board)",
+              "source_url": "https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/",
+              "search_name": "Sarah Black TerraFerno",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Sarah+Black+TerraFerno"
+            },
+            {
+              "name": "Thomas Giehm",
+              "role": "Underground Ventures (joining board)",
+              "source_url": "https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/",
+              "search_name": "Thomas Giehm TerraFerno",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Thomas+Giehm+TerraFerno"
+            }
+          ],
+          "_default_country": "ca",
+          "country": "CA",
+          "_enriched": true,
+          "_score": 16,
+          "_signals": [
+            "Seed round \u2014 moderate timing",
+            "Named exec: Iain Hollan, CEO"
+          ],
+          "_primary_exec": "Iain Hollan, CEO",
+          "_outreach": null
+        },
+        {
+          "name": "Inlets.ai",
+          "city": "Vancouver",
+          "state_province": "BC",
+          "industry": "AI",
+          "funding_round": "Pre-seed",
+          "funding_amount": "$0.8M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Emily Clarke, Chief Executive Officer"
+          ],
+          "lead_investors": [
+            "Jason Schuy"
+          ],
+          "description": "Inlets.ai builds AI search optimization tools for health systems. Its platform shows where organizations and physicians are missing from AI-generated answers (such as ChatGPT and Gemini) and which online sources shape those answers, and its specialized AI agents help teams improve the structured data that describes their clinical and physician expertise.",
+          "announced_date": "2026-12-15",
+          "source_name": "Techcouver",
+          "source_url": "https://techcouver.com/2026/12/15/inlets-ai-expand-healthcare-ai-search-optimization/",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "Inlets.ai",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Inlets.ai",
+          "website_search_name": "Inlets.ai",
+          "website_search_url": "https://www.google.com/search?q=Inlets.ai",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Inlets.ai\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Inlets.ai%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Inlets.ai\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Inlets.ai%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Inlets.ai\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Inlets.ai%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Emily Clarke",
+              "role": "Chief Executive Officer",
+              "source_url": "https://techcouver.com/2026/12/15/inlets-ai-expand-healthcare-ai-search-optimization/",
+              "search_name": "Emily Clarke Inlets.ai",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Emily+Clarke+Inlets.ai"
+            }
+          ],
+          "_default_country": "ca",
+          "country": "CA",
+          "_enriched": true,
+          "_score": 12,
+          "_signals": [
+            "High-value industry (AI)",
+            "Seed round \u2014 moderate timing"
+          ],
+          "_primary_exec": "Emily Clarke, Chief Executive Officer",
+          "_outreach": null
+        }
+      ],
+      "report": {
+        "Seed": [
+          {
+            "name": "PolicyBook",
+            "city": "Montr\u00e9al",
+            "state_province": "QC",
+            "industry": "Fintech",
+            "funding_round": "Seed",
+            "funding_amount": "$3.5M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [
+              "Leen Meyer, CEO",
+              "Pierre-Luc Paquin, CTO"
+            ],
+            "lead_investors": [
+              "Diagram Ventures"
+            ],
+            "description": "PolicyBook offers a software-as-a-service platform that connects insurance distributors to insurance carriers. It helps distributors collect policy, product, and client data from multiple sources in one place.",
+            "announced_date": "2026-12-17",
+            "source_name": "BetaKit",
+            "source_url": "https://betakit.com/diagram-leads-3-5-million-investment-in-policybook-to-help-insurance-distributors-wrangle-data/",
+            "_stage": "Seed",
+            "linkedin_company_search_name": "PolicyBook",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=PolicyBook",
+            "website_search_name": "PolicyBook",
+            "website_search_url": "https://www.google.com/search?q=PolicyBook",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"PolicyBook\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22PolicyBook%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"PolicyBook\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22PolicyBook%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"PolicyBook\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22PolicyBook%22"
+              }
+            ],
+            "target_people": [
+              {
+                "name": "Leen Meyer",
+                "role": "CEO",
+                "source_url": "https://betakit.com/diagram-leads-3-5-million-investment-in-policybook-to-help-insurance-distributors-wrangle-data/",
+                "search_name": "Leen Meyer PolicyBook",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Leen+Meyer+PolicyBook"
+              },
+              {
+                "name": "Pierre-Luc Paquin",
+                "role": "CTO",
+                "source_url": "https://betakit.com/diagram-leads-3-5-million-investment-in-policybook-to-help-insurance-distributors-wrangle-data/",
+                "search_name": "Pierre-Luc Paquin PolicyBook",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Pierre-Luc+Paquin+PolicyBook"
+              }
+            ],
+            "_default_country": "ca",
+            "country": "CA",
+            "_enriched": true,
+            "_score": 25,
+            "_signals": [
+              "High-value industry (Fintech)",
+              "Seed round \u2014 moderate timing",
+              "Description signals: insurance",
+              "Named exec: Leen Meyer, CEO"
+            ],
+            "_primary_exec": "Leen Meyer, CEO",
+            "_outreach": null
+          },
+          {
+            "name": "TerraFerno",
+            "city": "Calgary",
+            "state_province": "AB",
+            "industry": "Energy",
+            "funding_round": "Seed",
+            "funding_amount": "$15.5M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [
+              "Iain Hollan, CEO",
+              "Sarah Black, Investment Director, Alfa8 (joining board)",
+              "Thomas Giehm, Underground Ventures (joining board)"
+            ],
+            "lead_investors": [
+              "Underground Ventures",
+              "Alfa8"
+            ],
+            "description": "TerraFerno makes completions technologies, the downhole tools installed in geothermal wells after drilling so they can begin operating. Its tools are designed for temperatures often exceeding 500\u00b0C.",
+            "announced_date": "2026-12-15",
+            "source_name": "BetaKit",
+            "source_url": "https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/",
+            "_stage": "Seed",
+            "linkedin_company_search_name": "TerraFerno",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=TerraFerno",
+            "website_search_name": "TerraFerno",
+            "website_search_url": "https://www.google.com/search?q=TerraFerno",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"TerraFerno\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22TerraFerno%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"TerraFerno\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22TerraFerno%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"TerraFerno\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22TerraFerno%22"
+              }
+            ],
+            "target_people": [
+              {
+                "name": "Iain Hollan",
+                "role": "CEO",
+                "source_url": "https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/",
+                "search_name": "Iain Hollan TerraFerno",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Iain+Hollan+TerraFerno"
+              },
+              {
+                "name": "Sarah Black",
+                "role": "Investment Director, Alfa8 (joining board)",
+                "source_url": "https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/",
+                "search_name": "Sarah Black TerraFerno",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Sarah+Black+TerraFerno"
+              },
+              {
+                "name": "Thomas Giehm",
+                "role": "Underground Ventures (joining board)",
+                "source_url": "https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/",
+                "search_name": "Thomas Giehm TerraFerno",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Thomas+Giehm+TerraFerno"
+              }
+            ],
+            "_default_country": "ca",
+            "country": "CA",
+            "_enriched": true,
+            "_score": 16,
+            "_signals": [
+              "Seed round \u2014 moderate timing",
+              "Named exec: Iain Hollan, CEO"
+            ],
+            "_primary_exec": "Iain Hollan, CEO",
+            "_outreach": null
+          },
+          {
+            "name": "Inlets.ai",
+            "city": "Vancouver",
+            "state_province": "BC",
+            "industry": "AI",
+            "funding_round": "Pre-seed",
+            "funding_amount": "$0.8M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [
+              "Emily Clarke, Chief Executive Officer"
+            ],
+            "lead_investors": [
+              "Jason Schuy"
+            ],
+            "description": "Inlets.ai builds AI search optimization tools for health systems. Its platform shows where organizations and physicians are missing from AI-generated answers (such as ChatGPT and Gemini) and which online sources shape those answers, and its specialized AI agents help teams improve the structured data that describes their clinical and physician expertise.",
+            "announced_date": "2026-12-15",
+            "source_name": "Techcouver",
+            "source_url": "https://techcouver.com/2026/12/15/inlets-ai-expand-healthcare-ai-search-optimization/",
+            "_stage": "Seed",
+            "linkedin_company_search_name": "Inlets.ai",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Inlets.ai",
+            "website_search_name": "Inlets.ai",
+            "website_search_url": "https://www.google.com/search?q=Inlets.ai",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Inlets.ai\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Inlets.ai%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Inlets.ai\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Inlets.ai%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Inlets.ai\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Inlets.ai%22"
+              }
+            ],
+            "target_people": [
+              {
+                "name": "Emily Clarke",
+                "role": "Chief Executive Officer",
+                "source_url": "https://techcouver.com/2026/12/15/inlets-ai-expand-healthcare-ai-search-optimization/",
+                "search_name": "Emily Clarke Inlets.ai",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Emily+Clarke+Inlets.ai"
+              }
+            ],
+            "_default_country": "ca",
+            "country": "CA",
+            "_enriched": true,
+            "_score": 12,
+            "_signals": [
+              "High-value industry (AI)",
+              "Seed round \u2014 moderate timing"
+            ],
+            "_primary_exec": "Emily Clarke, Chief Executive Officer",
+            "_outreach": null
+          }
+        ],
+        "Series A": [
+          {
+            "name": "Energy management platform Edgecom",
+            "city": "",
+            "state_province": "",
+            "industry": "Tech",
+            "funding_round": "Series A",
+            "funding_amount": "$8M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "BDC, GreenSky Ventures, No Bull Capital"
+            ],
+            "description": "The round was led by BDC, GreenSky Ventures, No Bull Capital and ABB. The post Energy management platform Edgecom raises $8-million Series A round first appeared on BetaKit .",
+            "announced_date": "2026-12-11",
+            "source_name": "BetaKit",
+            "source_url": "https://betakit.com/energy-management-platform-edgecom-raises-8-million-series-a-round/",
+            "_stage": "Series A",
+            "linkedin_company_search_name": "Energy management platform Edgecom",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Energy+management+platform+Edgecom",
+            "website_search_name": "Energy management platform Edgecom",
+            "website_search_url": "https://www.google.com/search?q=Energy+management+platform+Edgecom",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Energy management platform Edgecom\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Energy+management+platform+Edgecom%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Energy management platform Edgecom\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Energy+management+platform+Edgecom%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Energy management platform Edgecom\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Energy+management+platform+Edgecom%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "ca",
+            "_score": 18,
+            "_signals": [
+              "Series A round \u2014 prime timing"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          }
+        ],
+        "Series B": [],
+        "Series C": [
+          {
+            "name": "Physical AI unicorn Mecka",
+            "city": "",
+            "state_province": "",
+            "industry": "Tech",
+            "funding_round": "Series C",
+            "funding_amount": "$126M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Lightspeed Venture Partners"
+            ],
+            "description": "Toronto and NYC-based startup announces $126-million USD fundraise at $1.4-billion USD valuation. The post Physical AI unicorn Mecka raises Series C round, adds research expertise with Taso Labs first appeared on BetaKit .",
+            "announced_date": "2026-12-09",
+            "source_name": "BetaKit",
+            "source_url": "https://betakit.com/physical-ai-unicorn-mecka-raises-series-c-round-adds-research-expertise-with-taso-labs/",
+            "_stage": "Series C",
+            "linkedin_company_search_name": "Physical AI unicorn Mecka",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Physical+AI+unicorn+Mecka",
+            "website_search_name": "Physical AI unicorn Mecka",
+            "website_search_url": "https://www.google.com/search?q=Physical+AI+unicorn+Mecka",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Physical AI unicorn Mecka\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Physical+AI+unicorn+Mecka%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Physical AI unicorn Mecka\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Physical+AI+unicorn+Mecka%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Physical AI unicorn Mecka\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Physical+AI+unicorn+Mecka%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "ca",
+            "_score": 18,
+            "_signals": [
+              "Series C round \u2014 strong timing",
+              "$126M raise \u2014 substantial budget"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          }
+        ]
+      },
+      "csv_path": "/home/runner/work/famaginvest_news/famaginvest_news/reports/funding_leads_ca_2026-12-18.csv"
+    }
+  }
+}

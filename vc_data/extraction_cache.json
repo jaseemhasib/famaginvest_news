@@ -476,5 +476,757 @@
       "people": [],
       "company_website": ""
     }
+  },
+  "https://www.crux.com/blog/what-our-100-million-series-c-means-for-crux-clients": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Crux",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Financial Services",
+      "what_they_do": "Crux is a financial institution for clean and critical infrastructure. It advises, arranges, and invests across the capital stack, using experienced deal teams, AI agents, and a proprietary transaction dataset to speed up and lower the cost of infrastructure financing.",
+      "funding_round": "Series C",
+      "funding_amount": "$100M",
+      "announced_date": "",
+      "lead_investors": [
+        "G2 Venture Partners",
+        "CalSTRS"
+      ],
+      "people": [],
+      "company_website": "https://www.crux.com"
+    }
+  },
+  "https://x.com/eric_ho/status/2132885129240686971?a=Ou1Q0FnLHAiZhScLDaM&s=20": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Goodfire",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "AI",
+      "what_they_do": "Goodfire is an AI interpretability research company that works to understand how advanced AI systems work. The company says it aims to understand AI before superintelligence is built.",
+      "funding_round": "Series C",
+      "funding_amount": "$200M",
+      "announced_date": "2026-12-15",
+      "lead_investors": [],
+      "people": [
+        {
+          "name": "Eric Ho",
+          "role": "Co-founder & CEO"
+        }
+      ],
+      "company_website": ""
+    }
+  },
+  "https://www.linkedin.com/pulse/introducing-manifest-manifestsh-cfexc/?trackingId=VcKJ2hH%2Fh%2FdhRlQ0jKd0pA%3D%3D": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Manifest",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "AI",
+      "what_they_do": "Manifest builds tools for eval-driven development, letting teams encode AI capabilities as measurable, replayable, verifiable tasks. Its first product, Harbor Hub, provides a rollout server, a registry for tasks and datasets, and a system of record for experiments.",
+      "funding_round": "Seed",
+      "funding_amount": "$60M",
+      "announced_date": "2026-12-15",
+      "lead_investors": [
+        "Andreessen Horowitz",
+        "Laude Ventures"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://x.com/dan_lahav/status/2132839306079219977?a=VDizEB9D5UkpS2Qw94k&s=20": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Irregular",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "AI",
+      "what_they_do": "Irregular works on frontier AI security, including building infrastructure to contain and control autonomous AI and developing state-of-the-art evaluations to measure and prepare for AI progress. It is also introducing work on differential defensive acceleration.",
+      "funding_round": "Series B",
+      "funding_amount": "$200M",
+      "announced_date": "2026-12-15",
+      "lead_investors": [
+        "Greenoaks",
+        "Thrive Capital",
+        "Sequoia"
+      ],
+      "people": [
+        {
+          "name": "Dan Lahav",
+          "role": "Co-Founder & CEO"
+        }
+      ],
+      "company_website": "https://irregular.com"
+    }
+  },
+  "https://www.linkedin.com/posts/jordansanders1_this-fall-westmag-built-1-motor-every-45-activity-7538276773642354688-lf9b?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAVW6K4BmlBkZifhsLVjLJJRFyrJJsrdIAc": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Westmag",
+      "country": "US",
+      "city": "South San Francisco",
+      "state_province": "CA",
+      "industry": "Industrial",
+      "what_they_do": "Westmag builds motors for drones and robots, producing them in South San Francisco and shipping to customers. The company says it is building the American motor company for drones and robotics.",
+      "funding_round": "Series A",
+      "funding_amount": "$80M",
+      "announced_date": "",
+      "lead_investors": [
+        "Andreessen Horowitz",
+        "Lightspeed"
+      ],
+      "people": [
+        {
+          "name": "Jordan Sanders",
+          "role": "Co-founder"
+        },
+        {
+          "name": "David Hansen",
+          "role": "Co-founder"
+        }
+      ],
+      "company_website": "https://westmag.com"
+    }
+  },
+  "https://conduct.ai/blog/conduct-raises-100-million": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Conduct",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "AI",
+      "what_they_do": "Conduct is an AI platform for enterprise IT that reads a company's existing code, configuration, and business processes. It gives the people requesting a change and the teams building it a shared view of how live core systems work.",
+      "funding_round": "Series B",
+      "funding_amount": "$100M",
+      "announced_date": "2026-12-10",
+      "lead_investors": [
+        "ICONIQ",
+        "Index Ventures",
+        "Creandum"
+      ],
+      "people": [
+        {
+          "name": "JP",
+          "role": "Co-Founder"
+        },
+        {
+          "name": "Philipp",
+          "role": "Co-Founder"
+        },
+        {
+          "name": "Henry",
+          "role": "Co-Founder"
+        }
+      ],
+      "company_website": "https://conduct.ai"
+    }
+  },
+  "https://vcnewsdaily.com/smirk-health/venture-capital-funding/rmwxfxyhxx": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Smirk Health",
+      "country": "US",
+      "city": "Austin",
+      "state_province": "TX",
+      "industry": "Healthcare",
+      "what_they_do": "Smirk Health is a healthcare technology company building Mobile Health Benefits, which connects modular, individually owned and portable health benefits, preventive care, clinical triage, lab testing, pharmacy, and price transparency through its AI engine, Ailene. It is designed for workers underserved by traditional employer-sponsored benefits, such as part-time, gig, and seasonal workers.",
+      "funding_round": "Seed",
+      "funding_amount": "$12M",
+      "announced_date": "2026-12-15",
+      "lead_investors": [
+        "Stand Together Ventures Lab",
+        "City Light Capital",
+        "Stellar Fund"
+      ],
+      "people": [
+        {
+          "name": "F. Thaddeus Arroyo",
+          "role": "Board Director"
+        }
+      ],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/aurascape/venture-capital-funding/zttvszxybj": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Aurascape",
+      "country": "US",
+      "city": "Santa Clara",
+      "state_province": "CA",
+      "industry": "AI",
+      "what_they_do": "Aurascape provides the Zero Bypass AI Security Platform, which secures the AI applications and agents enterprises use and build. It combines network, endpoint and API controls under one AI-native policy engine so no user or AI agent can evade enterprise AI policy.",
+      "funding_round": "Series B",
+      "funding_amount": "$55M",
+      "announced_date": "2026-12-15",
+      "lead_investors": [
+        "Seligman Ventures",
+        "Mayfield"
+      ],
+      "people": [
+        {
+          "name": "Umesh Padval",
+          "role": "Managing Partner, Seligman Ventures; joined Aurascape's Board of Directors"
+        }
+      ],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/doppel/venture-capital-funding/xwskqvmljf": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Doppel",
+      "country": "US",
+      "city": "San Francisco",
+      "state_province": "CA",
+      "industry": "AI",
+      "what_they_do": "Doppel is an agentic Social Engineering Defense platform that protects people and brands from AI-powered impersonation, phishing, fraud, and deception. Its products cover digital risk protection, email security, and human risk management, all sharing a common threat graph.",
+      "funding_round": "Series D",
+      "funding_amount": "$150M",
+      "announced_date": "2026-12-15",
+      "lead_investors": [
+        "9Yards Capital"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/monarch-quantum/venture-capital-funding/nwvwndfhbg": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Monarch Quantum",
+      "country": "US",
+      "city": "San Diego",
+      "state_province": "CA",
+      "industry": "Tech",
+      "what_they_do": "Monarch Quantum builds integrated photonics systems, called Quantum Light Engines, for quantum computing, quantum sensing, and quantum networking. It combines photonics components with systems engineering and advanced packaging to produce scalable, deployable quantum hardware.",
+      "funding_round": "Other",
+      "funding_amount": "$40M",
+      "announced_date": "2026-12-15",
+      "lead_investors": [
+        "Quantinuum",
+        "Serendipity Capital",
+        "55 North"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/beebop/venture-capital-funding/ccrvcywzhj": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Beebop",
+      "country": "US",
+      "city": "New York",
+      "state_province": "NY",
+      "industry": "Energy",
+      "what_they_do": "Beebop provides orchestration infrastructure that turns distributed energy assets into measurable, tradable, and reliable grid resources. It works with energy suppliers, utilities, traders, and OEMs across Europe and North America.",
+      "funding_round": "Series A",
+      "funding_amount": "$20M",
+      "announced_date": "2026-12-15",
+      "lead_investors": [
+        "Left Lane Capital",
+        "Acclimate Ventures"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/zoomlogi/venture-capital-funding/fbjwtsqllx": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Zoomlogi",
+      "country": "US",
+      "city": "San Francisco",
+      "state_province": "CA",
+      "industry": "AI",
+      "what_they_do": "Zoomlogi is an AI operating system for critical shipments, turning fragmented logistics into an autonomous network, starting with healthcare and life sciences. It emerged from stealth with the funding round.",
+      "funding_round": "Other",
+      "funding_amount": "$28M",
+      "announced_date": "2026-12-15",
+      "lead_investors": [
+        "Flare Capital Partners",
+        "General Catalyst",
+        "Cerberus Ventures"
+      ],
+      "people": [
+        {
+          "name": "Olivier Causse",
+          "role": "Co-founder"
+        },
+        {
+          "name": "Saad Shahzad",
+          "role": "Co-founder"
+        }
+      ],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/niroda-therapeutics/venture-capital-funding/kbklhzhdfg": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Niroda Therapeutics",
+      "country": "US",
+      "city": "New York",
+      "state_province": "NY",
+      "industry": "Biotech",
+      "what_they_do": "Niroda is a clinical-stage pharmaceutical company developing novel non-opioid pain medicines. Its pipeline aims to provide pain relief that does not depend on opioid mechanisms.",
+      "funding_round": "Other",
+      "funding_amount": "$195M",
+      "announced_date": "2026-12-14",
+      "lead_investors": [
+        "Population Health Partners",
+        "F-Prime Capital",
+        "New Enterprise Associates"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/sonomotion/venture-capital-funding/nwdqgklgwp": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "SonoMotion",
+      "country": "US",
+      "city": "San Mateo",
+      "state_province": "CA",
+      "industry": "Healthcare",
+      "what_they_do": "SonoMotion develops noninvasive, anesthesia-free kidney stone treatments. Its FDA-cleared Break Wave and Stone Clear systems fragment kidney stones with low-amplitude shock wave bursts and reposition fragments to help them pass naturally.",
+      "funding_round": "Series D",
+      "funding_amount": "$76M",
+      "announced_date": "2026-12-14",
+      "lead_investors": [
+        "MVM",
+        "Blue Venture Fund",
+        "Sandbox Clinical Ventures"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/karman-industries/venture-capital-funding/hvgnzghgrc": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Karman Industries",
+      "country": "US",
+      "city": "Signal Hill",
+      "state_province": "CA",
+      "industry": "Industrial",
+      "what_they_do": "Karman Industries is a heat pump startup that pivoted from industrial heat to data center cooling. It plans to produce its first commercial units from its Gigawerx-1 factory near Los Angeles in summer 2027.",
+      "funding_round": "Series B",
+      "funding_amount": "$320M",
+      "announced_date": "2026-12-14",
+      "lead_investors": [
+        "Interlagos",
+        "Riot Ventures",
+        "Google"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/georgiamune/venture-capital-funding/mjdvmysrhm": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Georgiamune",
+      "country": "US",
+      "city": "Gaithersburg",
+      "state_province": "MD",
+      "industry": "Biotech",
+      "what_they_do": "Georgiamune is a clinical-stage biotechnology company developing first-in-class therapies that reprogram immune signaling pathways. The therapies are aimed at treating cancer and autoimmune diseases.",
+      "funding_round": "Series B",
+      "funding_amount": "$95M",
+      "announced_date": "2026-12-14",
+      "lead_investors": [
+        "Johnson & Johnson Innovation - JJDC, Inc.",
+        "Mubadala Capital"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/blue-origin/venture-capital-funding/rjqfzzqdvz": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Blue Origin",
+      "country": "US",
+      "city": "Kent",
+      "state_province": "WA",
+      "industry": "Other",
+      "what_they_do": "The article does not describe the company's products or services. It only reports the funding round.",
+      "funding_round": "Series A",
+      "funding_amount": "$10B",
+      "announced_date": "2026-12-14",
+      "lead_investors": [
+        "Coatue",
+        "Jeff Bezos",
+        "Accel"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/current-health/venture-capital-funding/kpqsddpmvs": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Current Health",
+      "country": "US",
+      "city": "Boston",
+      "state_province": "MA",
+      "industry": "Healthcare",
+      "what_they_do": "Current Health makes advanced therapies such as CAR-T, T-cell engagers, and targeted immunotherapies deliverable beyond the hospital, using AI. It is described as an AI healthcare company.",
+      "funding_round": "Other",
+      "funding_amount": "$17M",
+      "announced_date": "2026-12-14",
+      "lead_investors": [
+        "LRVHealth",
+        "FCA Venture Partners",
+        "MMC Ventures"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/auterion/venture-capital-funding/chjpxcyrlt": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Auterion",
+      "country": "US",
+      "city": "Arlington",
+      "state_province": "VA",
+      "industry": "AI",
+      "what_they_do": "Auterion is a defense software company that provides AI-powered drone solutions for the United States, Europe, and allied nations. The article does not describe the product in more detail.",
+      "funding_round": "Series C",
+      "funding_amount": "$150M",
+      "announced_date": "2026-12-14",
+      "lead_investors": [
+        "Valor Equity Partners"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/netbox-labs/venture-capital-funding/xtgdktjhxx": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "NetBox Labs",
+      "country": "US",
+      "city": "New York",
+      "state_province": "NY",
+      "industry": "Tech",
+      "what_they_do": "NetBox Labs is the company behind NetBox, an open-source platform used to model and manage networks and datacenters. The article does not describe any additional products.",
+      "funding_round": "Series C",
+      "funding_amount": "$85M",
+      "announced_date": "2026-12-14",
+      "lead_investors": [
+        "Lead Edge Capital",
+        "Cisco Investments",
+        "Comcast Ventures"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/reliever/venture-capital-funding/qwhjrmmvdf": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Reliever",
+      "country": "US",
+      "city": "Minneapolis",
+      "state_province": "MN",
+      "industry": "Fintech",
+      "what_they_do": "Reliever is the financial back office for youth sports, handling financial operations for youth sports associations. It is generally available to such associations nationwide.",
+      "funding_round": "Seed",
+      "funding_amount": "$3M",
+      "announced_date": "2026-12-14",
+      "lead_investors": [
+        "Rally Ventures",
+        "Pure Play Partners"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/giga-energy/venture-capital-funding/msrcdlmnbj": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Giga Energy",
+      "country": "US",
+      "city": "Houston",
+      "state_province": "TX",
+      "industry": "AI",
+      "what_they_do": "Giga Energy is an AI data center developer that delivers turnkey AI data centers across the United States. The company's stated goal with the new financing is to accelerate that delivery.",
+      "funding_round": "",
+      "funding_amount": "$465M",
+      "announced_date": "2026-12-14",
+      "lead_investors": [
+        "CIV",
+        "Spark",
+        "Lowercarbon Capital"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/stag/venture-capital-funding/rfjfyqrvns": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Stag",
+      "country": "US",
+      "city": "Orlando",
+      "state_province": "FL",
+      "industry": "Tech",
+      "what_they_do": "Stag is a change simulation platform that lets engineers and AI coding agents predict and prevent unsafe side effects of code changes before they reach production.",
+      "funding_round": "Seed",
+      "funding_amount": "$10.2M",
+      "announced_date": "2026-12-14",
+      "lead_investors": [
+        "Costanoa"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Other",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Halter",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "AI",
+      "what_they_do": "Makes a tech-enabled tracking collar for cattle. The headline describes the product as AI-powered.",
+      "funding_round": "",
+      "funding_amount": "$255M",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Other",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Other",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Lenora Health",
+      "country": "US",
+      "city": "New York",
+      "state_province": "NY",
+      "industry": "Healthcare",
+      "what_they_do": "Manages health benefits for employers with roughly 250 to 3,000 workers. The company earns money only when it finds savings in those plans.",
+      "funding_round": "Other",
+      "funding_amount": "$7.5M",
+      "announced_date": "",
+      "lead_investors": [
+        "Edison Partners"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Other",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://betakit.com/feds-give-deep-sky-2-million-for-more-carbon-capture-research-at-quebec-site/": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Other",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://betakit.com/cma-womens-college-hospital-launch-10-million-lab-to-test-ai-tools-in-healthcare/": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "CA",
+      "city": "Toronto",
+      "state_province": "ON",
+      "industry": "Healthcare",
+      "what_they_do": "The Health AI Evaluation Lab (CMA HAEL) independently evaluates AI and digital health tools to generate Canadian evidence on their use cases, impact, and long-term feasibility. It is a partnership between the Canadian Medical Association and Women's College Hospital.",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "2026-12-14",
+      "lead_investors": [],
+      "people": [
+        {
+          "name": "Bolu Ogunyemi",
+          "role": "President, Canadian Medical Association"
+        }
+      ],
+      "company_website": ""
+    }
+  },
+  "https://techcouver.com/2026/12/18/canada-invests-36-6m-in-14-b-c-businesses-to-compete-globally/": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Other",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://techcouver.com/2026/12/15/inlets-ai-expand-healthcare-ai-search-optimization/": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Inlets.ai",
+      "country": "CA",
+      "city": "Vancouver",
+      "state_province": "BC",
+      "industry": "AI",
+      "what_they_do": "Inlets.ai builds AI search optimization tools for health systems. Its platform shows where organizations and physicians are missing from AI-generated answers (such as ChatGPT and Gemini) and which online sources shape those answers, and its specialized AI agents help teams improve the structured data that describes their clinical and physician expertise.",
+      "funding_round": "Pre-seed",
+      "funding_amount": "$0.8M",
+      "announced_date": "2026-12-15",
+      "lead_investors": [
+        "Jason Schuy"
+      ],
+      "people": [
+        {
+          "name": "Emily Clarke",
+          "role": "Chief Executive Officer"
+        }
+      ],
+      "company_website": ""
+    }
+  },
+  "https://techcouver.com/2026/12/15/vancouver-vasocore-wins-inovait-pilot-fund-wearable-ultrasound/": {
+    "date": "2026-12-18",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Other",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
   }
 }

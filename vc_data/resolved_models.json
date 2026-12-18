@@ -1,0 +1,8 @@
+{
+  "claude": {
+    "resolved_at": "2026-12-18",
+    "selected_model": "claude-haiku-5-5",
+    "in_usd_per_1m": 0.1,
+    "out_usd_per_1m": 0.5
+  }
+}
