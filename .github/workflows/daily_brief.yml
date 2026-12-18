@@ -3,10 +3,10 @@ name: Daily Advisor News Brief
 on:
   schedule:
     # GitHub Actions schedules use UTC:
-    # 13:00 UTC = 6:00 AM MST (America/Edmonton standard time, UTC-7)
-    # (Use "0 12 * * *" for 6:00 AM MDT / CST when observing UTC-6)
+    # 12:05 UTC = 6:05 AM CST / MDT (UTC-6). Offsetting by :05 avoids :00 queue delays.
+    # (Use "5 13 * * *" for 6:05 AM MST when observing UTC-7)
     # Comment out line below to make runs manual
-    - cron: "0 13 * * *"
+    - cron: "5 12 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -134,6 +134,6 @@ jobs:
           else
             RUN_DATE=$(date +%F)
             git commit -m "chore(brief): daily advisor + vc news report ${RUN_DATE} [skip ci]"
-            git pull --rebase --autostash origin main
+            git pull --rebase --autostash -X theirs origin main
             git push origin main
           fi
