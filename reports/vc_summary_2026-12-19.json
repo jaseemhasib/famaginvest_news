@@ -1,0 +1,362 @@
+{
+  "llm_enabled": true,
+  "provider": "claude",
+  "countries": {
+    "us": {
+      "country": "us",
+      "lookback_days": 3,
+      "companies": [
+        {
+          "name": "Databricks",
+          "city": "San Francisco",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$4B",
+          "new_valuation": "$236B",
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "TPG",
+            "Clearlake",
+            "J.P. Morgan Asset Management"
+          ],
+          "description": "Databricks is described as a Data and AI company. The article reports that it crossed an $8 billion revenue run-rate, with more than 70% year-over-year growth during its Q3.",
+          "announced_date": "2026-12-18",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/databricks/venture-capital-funding/bwgmgqptzb",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Databricks",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Databricks",
+          "website_search_name": "Databricks",
+          "website_search_url": "https://www.google.com/search?q=Databricks",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Databricks\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Databricks%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Databricks\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Databricks%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Databricks\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Databricks%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 22,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series C round \u2014 strong timing",
+            "$1B+ round \u2014 large budget available"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "Physical Intelligence",
+          "city": "San Francisco",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$1.5B",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Avenir",
+            "Lux Capital"
+          ],
+          "description": "Builds AI 'brains' for real-world robots. The article does not describe the product in further detail.",
+          "announced_date": "2026-12-18",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/physical-intelligence/venture-capital-funding/ssqprspvfv",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Physical Intelligence",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Physical+Intelligence",
+          "website_search_name": "Physical Intelligence",
+          "website_search_url": "https://www.google.com/search?q=Physical+Intelligence",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Physical Intelligence\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Physical+Intelligence%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Physical Intelligence\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Physical+Intelligence%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Physical Intelligence\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Physical+Intelligence%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 22,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series C round \u2014 strong timing",
+            "$1B+ round \u2014 large budget available"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        }
+      ],
+      "top_picks": [
+        {
+          "name": "Databricks",
+          "city": "San Francisco",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$4B",
+          "new_valuation": "$236B",
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "TPG",
+            "Clearlake",
+            "J.P. Morgan Asset Management"
+          ],
+          "description": "Databricks is described as a Data and AI company. The article reports that it crossed an $8 billion revenue run-rate, with more than 70% year-over-year growth during its Q3.",
+          "announced_date": "2026-12-18",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/databricks/venture-capital-funding/bwgmgqptzb",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Databricks",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Databricks",
+          "website_search_name": "Databricks",
+          "website_search_url": "https://www.google.com/search?q=Databricks",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Databricks\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Databricks%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Databricks\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Databricks%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Databricks\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Databricks%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 22,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series C round \u2014 strong timing",
+            "$1B+ round \u2014 large budget available"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "Physical Intelligence",
+          "city": "San Francisco",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$1.5B",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Avenir",
+            "Lux Capital"
+          ],
+          "description": "Builds AI 'brains' for real-world robots. The article does not describe the product in further detail.",
+          "announced_date": "2026-12-18",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/physical-intelligence/venture-capital-funding/ssqprspvfv",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Physical Intelligence",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Physical+Intelligence",
+          "website_search_name": "Physical Intelligence",
+          "website_search_url": "https://www.google.com/search?q=Physical+Intelligence",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Physical Intelligence\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Physical+Intelligence%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Physical Intelligence\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Physical+Intelligence%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Physical Intelligence\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Physical+Intelligence%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 22,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series C round \u2014 strong timing",
+            "$1B+ round \u2014 large budget available"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        }
+      ],
+      "report": {
+        "Seed": [],
+        "Series A": [],
+        "Series B": [],
+        "Series C": [
+          {
+            "name": "Databricks",
+            "city": "San Francisco",
+            "state_province": "CA",
+            "industry": "AI",
+            "funding_round": "Unlabeled (early)",
+            "funding_amount": "$4B",
+            "new_valuation": "$236B",
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "TPG",
+              "Clearlake",
+              "J.P. Morgan Asset Management"
+            ],
+            "description": "Databricks is described as a Data and AI company. The article reports that it crossed an $8 billion revenue run-rate, with more than 70% year-over-year growth during its Q3.",
+            "announced_date": "2026-12-18",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/databricks/venture-capital-funding/bwgmgqptzb",
+            "_stage": "Series C",
+            "linkedin_company_search_name": "Databricks",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Databricks",
+            "website_search_name": "Databricks",
+            "website_search_url": "https://www.google.com/search?q=Databricks",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Databricks\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Databricks%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Databricks\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Databricks%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Databricks\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Databricks%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 22,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series C round \u2014 strong timing",
+              "$1B+ round \u2014 large budget available"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          },
+          {
+            "name": "Physical Intelligence",
+            "city": "San Francisco",
+            "state_province": "CA",
+            "industry": "AI",
+            "funding_round": "Unlabeled (early)",
+            "funding_amount": "$1.5B",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Avenir",
+              "Lux Capital"
+            ],
+            "description": "Builds AI 'brains' for real-world robots. The article does not describe the product in further detail.",
+            "announced_date": "2026-12-18",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/physical-intelligence/venture-capital-funding/ssqprspvfv",
+            "_stage": "Series C",
+            "linkedin_company_search_name": "Physical Intelligence",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Physical+Intelligence",
+            "website_search_name": "Physical Intelligence",
+            "website_search_url": "https://www.google.com/search?q=Physical+Intelligence",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Physical Intelligence\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Physical+Intelligence%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Physical Intelligence\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Physical+Intelligence%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Physical Intelligence\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Physical+Intelligence%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 22,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series C round \u2014 strong timing",
+              "$1B+ round \u2014 large budget available"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          }
+        ]
+      },
+      "csv_path": "/home/runner/work/famaginvest_news/famaginvest_news/reports/funding_leads_us_2026-12-19.csv"
+    },
+    "ca": {
+      "country": "ca",
+      "lookback_days": 5,
+      "companies": [],
+      "top_picks": [],
+      "report": {
+        "Seed": [],
+        "Series A": [],
+        "Series B": [],
+        "Series C": []
+      },
+      "csv_path": null
+    }
+  }
+}

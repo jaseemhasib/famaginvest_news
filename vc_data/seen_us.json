@@ -190,5 +190,21 @@
     "funding_amount": "$255M",
     "announced_date": "2026-12-15",
     "first_seen": "2026-12-18"
+  },
+  "databricks|unlabeled-early|4000.0m": {
+    "company_name": "Databricks",
+    "normalized_name": "databricks",
+    "funding_round": "unlabeled early",
+    "funding_amount": "$4B",
+    "announced_date": "2026-12-18",
+    "first_seen": "2026-12-19"
+  },
+  "physical-intelligence|unlabeled-early|1500.0m": {
+    "company_name": "Physical Intelligence",
+    "normalized_name": "physical intelligence",
+    "funding_round": "unlabeled early",
+    "funding_amount": "$1.5B",
+    "announced_date": "2026-12-18",
+    "first_seen": "2026-12-19"
   }
 }

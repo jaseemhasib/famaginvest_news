@@ -1228,5 +1228,272 @@
       "people": [],
       "company_website": ""
     }
+  },
+  "https://vcnewsdaily.com/westmag/venture-capital-funding/kthpnsgmbm": {
+    "date": "2026-12-19",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Westmag",
+      "country": "US",
+      "city": "South San Francisco",
+      "state_province": "CA",
+      "industry": "Industrial",
+      "what_they_do": "Westmag produces robot actuators and drone motors, and is expanding U.S. manufacturing capacity to meet demand from robotics manufacturers.",
+      "funding_round": "Series A",
+      "funding_amount": "$80M",
+      "announced_date": "2026-12-18",
+      "lead_investors": [
+        "Andreessen Horowitz",
+        "Lightspeed Venture Partners"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/ellipsis-health/venture-capital-funding/gtwmydbfcm": {
+    "date": "2026-12-19",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Ellipsis Health",
+      "country": "US",
+      "city": "San Francisco",
+      "state_province": "CA",
+      "industry": "Healthcare",
+      "what_they_do": "Ellipsis Health makes Sage, an AI care manager that calls and texts patients to keep their care from stalling. Sage works within the electronic health record (EHR) to support clinical workflows.",
+      "funding_round": "Series B",
+      "funding_amount": "$70M",
+      "announced_date": "2026-12-18",
+      "lead_investors": [
+        "CVS Health Ventures",
+        "Salesforce"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/netbox-labs/venture-capital-funding/sblvbqpsvf": {
+    "date": "2026-12-19",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "NetBox Labs",
+      "country": "US",
+      "city": "New York",
+      "state_province": "NY",
+      "industry": "Tech",
+      "what_they_do": "NetBox Labs is the company behind NetBox, an open-source platform used to model and manage networks and datacenters.",
+      "funding_round": "Series C",
+      "funding_amount": "$85M",
+      "announced_date": "2026-12-18",
+      "lead_investors": [
+        "Lead Edge Capital"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/terray-therapeutics/venture-capital-funding/jvzvcdxmmj": {
+    "date": "2026-12-19",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Terray Therapeutics",
+      "country": "US",
+      "city": "Monrovia",
+      "state_province": "CA",
+      "industry": "Biotech",
+      "what_they_do": "Terray Therapeutics operates a discovery platform used to develop new drug candidates. The article says the Series C funding will scale that platform and accelerate drug candidate development.",
+      "funding_round": "Series C",
+      "funding_amount": "$157M",
+      "announced_date": "2026-12-18",
+      "lead_investors": [
+        "Apandion",
+        "Alexandria Venture Investments",
+        "Nvidia"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/shine-technologies/venture-capital-funding/kltrxzcdnx": {
+    "date": "2026-12-19",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Shine Technologies",
+      "country": "US",
+      "city": "Janesville",
+      "state_province": "WI",
+      "industry": "Energy",
+      "what_they_do": "Shine is a nuclear fusion company building the Chrysalis fusion nuclear reactor isotope production facility in Janesville, Wisconsin. The article does not describe the product in further detail.",
+      "funding_round": "Series F",
+      "funding_amount": "$300M",
+      "announced_date": "2026-12-18",
+      "lead_investors": [
+        "Fidelity Management and Research Company",
+        "Deerfield Management",
+        "Baillie Gifford"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/airfield-bio/venture-capital-funding/yzdkqqblqb": {
+    "date": "2026-12-19",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Airfield Bio",
+      "country": "US",
+      "city": "Cambridge",
+      "state_province": "MA",
+      "industry": "Biotech",
+      "what_they_do": "Airfield Bio is a clinical-stage biotechnology company developing next-generation biologic therapies in immunology and inflammation. Its lead candidate, AB-6725, is in clinical development for chronic obstructive pulmonary disease (COPD) and asthma.",
+      "funding_round": "Series A",
+      "funding_amount": "$285M",
+      "announced_date": "2026-12-18",
+      "lead_investors": [
+        "RA Capital Management",
+        "Forbion"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/databricks/venture-capital-funding/bwgmgqptzb": {
+    "date": "2026-12-19",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Databricks",
+      "country": "US",
+      "city": "San Francisco",
+      "state_province": "CA",
+      "industry": "AI",
+      "what_they_do": "Databricks is described as a Data and AI company. The article reports that it crossed an $8 billion revenue run-rate, with more than 70% year-over-year growth during its Q3.",
+      "funding_round": "Other",
+      "funding_amount": "$4B",
+      "announced_date": "2026-12-18",
+      "lead_investors": [
+        "TPG",
+        "Clearlake",
+        "J.P. Morgan Asset Management"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/elucid/venture-capital-funding/ynqhbfsknd": {
+    "date": "2026-12-19",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Elucid",
+      "country": "US",
+      "city": "Boston",
+      "state_province": "MA",
+      "industry": "Healthcare",
+      "what_they_do": "Elucid makes clinically validated, interpretable AI software for cardiovascular imaging, aimed at precision diagnosis and treatment of heart disease. Its platform is designed to improve patient care.",
+      "funding_round": "Series D",
+      "funding_amount": "$80M",
+      "announced_date": "2026-12-18",
+      "lead_investors": [
+        "GE HealthCare",
+        "IAG Capital Partners"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/antares/venture-capital-funding/jlszmxzgfb": {
+    "date": "2026-12-19",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Antares Nuclear",
+      "country": "US",
+      "city": "Los Angeles",
+      "state_province": "CA",
+      "industry": "Energy",
+      "what_they_do": "Antares Nuclear is a nuclear energy company. The article does not describe its specific products or services.",
+      "funding_round": "Series D",
+      "funding_amount": "$465M",
+      "announced_date": "2026-12-18",
+      "lead_investors": [
+        "Paradigm"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/goodfire/venture-capital-funding/kgylhpvffc": {
+    "date": "2026-12-19",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Goodfire",
+      "country": "US",
+      "city": "San Francisco",
+      "state_province": "CA",
+      "industry": "AI",
+      "what_they_do": "Goodfire works on understanding and aligning advanced AI models. The article does not describe a specific product.",
+      "funding_round": "Series C",
+      "funding_amount": "$200M",
+      "announced_date": "2026-12-18",
+      "lead_investors": [
+        "NEA"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/physical-intelligence/venture-capital-funding/ssqprspvfv": {
+    "date": "2026-12-19",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Physical Intelligence",
+      "country": "US",
+      "city": "San Francisco",
+      "state_province": "CA",
+      "industry": "AI",
+      "what_they_do": "Builds AI 'brains' for real-world robots. The article does not describe the product in further detail.",
+      "funding_round": "",
+      "funding_amount": "$1.5B",
+      "announced_date": "2026-12-18",
+      "lead_investors": [
+        "Avenir",
+        "Lux Capital"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/": {
+    "date": "2026-12-19",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Other",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://techcouver.com/2026/12/18/d-wave-lands-us15-million-deal-for-its-first-gate-model-quantum-computer/": {
+    "date": "2026-12-19",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "D-Wave Quantum",
+      "country": "CA",
+      "city": "Burnaby",
+      "state_province": "BC",
+      "industry": "Tech",
+      "what_they_do": "D-Wave builds quantum computers, including annealing machines for optimization problems such as delivery routing and factory scheduling, and gate-model machines it targets at chemistry and materials science. The article covers a US$15 million purchase agreement for a 17-qubit gate-model machine, not an equity funding round.",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
   }
 }

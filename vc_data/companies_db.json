@@ -5809,5 +5809,60 @@
       }
     ],
     "first_seen": "2026-12-18"
+  },
+  {
+    "name": "Databricks",
+    "funding_round": "Unlabeled (early)",
+    "funding_amount": "$4B",
+    "announced_date": "2026-12-18",
+    "industry": "AI",
+    "description": "Databricks is described as a Data and AI company. The article reports that it crossed an $8 billion revenue run-rate, with more than 70% year-over-year growth during its Q3.",
+    "city": "San Francisco",
+    "state_province": "CA",
+    "country": "US",
+    "source_name": "VC News Daily",
+    "source_url": "https://vcnewsdaily.com/databricks/venture-capital-funding/bwgmgqptzb",
+    "website_url": null,
+    "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Databricks",
+    "website_search_url": "https://www.google.com/search?q=Databricks",
+    "employees": null,
+    "lead_investors": [
+      "TPG",
+      "Clearlake",
+      "J.P. Morgan Asset Management"
+    ],
+    "_key": "us|databricks|unlabeled-early|4000.0m",
+    "run_country": "us",
+    "fit_score": 22,
+    "stage": "Series C",
+    "target_people": [],
+    "first_seen": "2026-12-19"
+  },
+  {
+    "name": "Physical Intelligence",
+    "funding_round": "Unlabeled (early)",
+    "funding_amount": "$1.5B",
+    "announced_date": "2026-12-18",
+    "industry": "AI",
+    "description": "Builds AI 'brains' for real-world robots. The article does not describe the product in further detail.",
+    "city": "San Francisco",
+    "state_province": "CA",
+    "country": "US",
+    "source_name": "VC News Daily",
+    "source_url": "https://vcnewsdaily.com/physical-intelligence/venture-capital-funding/ssqprspvfv",
+    "website_url": null,
+    "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Physical+Intelligence",
+    "website_search_url": "https://www.google.com/search?q=Physical+Intelligence",
+    "employees": null,
+    "lead_investors": [
+      "Avenir",
+      "Lux Capital"
+    ],
+    "_key": "us|physical-intelligence|unlabeled-early|1500.0m",
+    "run_country": "us",
+    "fit_score": 22,
+    "stage": "Series C",
+    "target_people": [],
+    "first_seen": "2026-12-19"
   }
 ]
