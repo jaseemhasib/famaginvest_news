@@ -1,0 +1,516 @@
+{
+  "llm_enabled": true,
+  "provider": "claude",
+  "countries": {
+    "us": {
+      "country": "us",
+      "lookback_days": 5,
+      "companies": [
+        {
+          "name": "Polyphron",
+          "city": "Brooklyn",
+          "state_province": "NY",
+          "industry": "AI",
+          "funding_round": "Series A",
+          "funding_amount": "$82M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Oak HC/FT",
+            "Interlagos",
+            "Paradigm"
+          ],
+          "description": "Polyphron trains frontier AI models to manufacture and simulate living tissue. The company describes this as creating the critical verification substrate for biological super-intelligence.",
+          "announced_date": "2026-12-21",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/polyphron/venture-capital-funding/pmzspgnrjj",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Polyphron",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Polyphron",
+          "website_search_name": "Polyphron",
+          "website_search_url": "https://www.google.com/search?q=Polyphron",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Polyphron\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Polyphron%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Polyphron\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Polyphron%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Polyphron\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Polyphron%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 24,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series A round \u2014 prime timing",
+            "$82M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "Tractian",
+          "city": "Atlanta",
+          "state_province": "GA",
+          "industry": "AI",
+          "funding_round": "Series D",
+          "funding_amount": "$1.4B",
+          "new_valuation": "$1.4B",
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Qatar Investment Authority"
+          ],
+          "description": "Tractian is a Physical AI platform for asset-heavy industries, used to protect mission-critical machinery and infrastructure. The article does not describe the product in more detail.",
+          "announced_date": "2026-12-21",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/tractian/venture-capital-funding/jxkgkgwlfq",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Tractian",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Tractian",
+          "website_search_name": "Tractian",
+          "website_search_url": "https://www.google.com/search?q=Tractian",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Tractian\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Tractian%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Tractian\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Tractian%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Tractian\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Tractian%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 22,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series C round \u2014 strong timing",
+            "$1B+ round \u2014 large budget available"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "All Purpose",
+          "city": "San Francisco",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$180M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "NEA"
+          ],
+          "description": "All Purpose is an AI research and deployment company building safe collective intelligence. The article does not describe a specific product.",
+          "announced_date": "2026-12-21",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/all-purpose/venture-capital-funding/pxrtgtzyhd",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "All Purpose",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=All+Purpose",
+          "website_search_name": "All Purpose",
+          "website_search_url": "https://www.google.com/search?q=All+Purpose",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"All Purpose\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22All+Purpose%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"All Purpose\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22All+Purpose%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"All Purpose\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22All+Purpose%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 20,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series C round \u2014 strong timing",
+            "$180M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        }
+      ],
+      "top_picks": [
+        {
+          "name": "Polyphron",
+          "city": "Brooklyn",
+          "state_province": "NY",
+          "industry": "AI",
+          "funding_round": "Series A",
+          "funding_amount": "$82M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Oak HC/FT",
+            "Interlagos",
+            "Paradigm"
+          ],
+          "description": "Polyphron trains frontier AI models to manufacture and simulate living tissue. The company describes this as creating the critical verification substrate for biological super-intelligence.",
+          "announced_date": "2026-12-21",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/polyphron/venture-capital-funding/pmzspgnrjj",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Polyphron",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Polyphron",
+          "website_search_name": "Polyphron",
+          "website_search_url": "https://www.google.com/search?q=Polyphron",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Polyphron\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Polyphron%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Polyphron\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Polyphron%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Polyphron\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Polyphron%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 24,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series A round \u2014 prime timing",
+            "$82M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "Tractian",
+          "city": "Atlanta",
+          "state_province": "GA",
+          "industry": "AI",
+          "funding_round": "Series D",
+          "funding_amount": "$1.4B",
+          "new_valuation": "$1.4B",
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Qatar Investment Authority"
+          ],
+          "description": "Tractian is a Physical AI platform for asset-heavy industries, used to protect mission-critical machinery and infrastructure. The article does not describe the product in more detail.",
+          "announced_date": "2026-12-21",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/tractian/venture-capital-funding/jxkgkgwlfq",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "Tractian",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Tractian",
+          "website_search_name": "Tractian",
+          "website_search_url": "https://www.google.com/search?q=Tractian",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Tractian\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Tractian%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Tractian\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Tractian%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Tractian\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Tractian%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 22,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series C round \u2014 strong timing",
+            "$1B+ round \u2014 large budget available"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "All Purpose",
+          "city": "San Francisco",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$180M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "NEA"
+          ],
+          "description": "All Purpose is an AI research and deployment company building safe collective intelligence. The article does not describe a specific product.",
+          "announced_date": "2026-12-21",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/all-purpose/venture-capital-funding/pxrtgtzyhd",
+          "_stage": "Series C",
+          "linkedin_company_search_name": "All Purpose",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=All+Purpose",
+          "website_search_name": "All Purpose",
+          "website_search_url": "https://www.google.com/search?q=All+Purpose",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"All Purpose\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22All+Purpose%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"All Purpose\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22All+Purpose%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"All Purpose\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22All+Purpose%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 20,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series C round \u2014 strong timing",
+            "$180M raise \u2014 substantial budget"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        }
+      ],
+      "report": {
+        "Seed": [],
+        "Series A": [
+          {
+            "name": "Polyphron",
+            "city": "Brooklyn",
+            "state_province": "NY",
+            "industry": "AI",
+            "funding_round": "Series A",
+            "funding_amount": "$82M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Oak HC/FT",
+              "Interlagos",
+              "Paradigm"
+            ],
+            "description": "Polyphron trains frontier AI models to manufacture and simulate living tissue. The company describes this as creating the critical verification substrate for biological super-intelligence.",
+            "announced_date": "2026-12-21",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/polyphron/venture-capital-funding/pmzspgnrjj",
+            "_stage": "Series A",
+            "linkedin_company_search_name": "Polyphron",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Polyphron",
+            "website_search_name": "Polyphron",
+            "website_search_url": "https://www.google.com/search?q=Polyphron",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Polyphron\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Polyphron%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Polyphron\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Polyphron%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Polyphron\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Polyphron%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 24,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series A round \u2014 prime timing",
+              "$82M raise \u2014 substantial budget"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          }
+        ],
+        "Series B": [],
+        "Series C": [
+          {
+            "name": "Tractian",
+            "city": "Atlanta",
+            "state_province": "GA",
+            "industry": "AI",
+            "funding_round": "Series D",
+            "funding_amount": "$1.4B",
+            "new_valuation": "$1.4B",
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Qatar Investment Authority"
+            ],
+            "description": "Tractian is a Physical AI platform for asset-heavy industries, used to protect mission-critical machinery and infrastructure. The article does not describe the product in more detail.",
+            "announced_date": "2026-12-21",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/tractian/venture-capital-funding/jxkgkgwlfq",
+            "_stage": "Series C",
+            "linkedin_company_search_name": "Tractian",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Tractian",
+            "website_search_name": "Tractian",
+            "website_search_url": "https://www.google.com/search?q=Tractian",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Tractian\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Tractian%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Tractian\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Tractian%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Tractian\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Tractian%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 22,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series C round \u2014 strong timing",
+              "$1B+ round \u2014 large budget available"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          },
+          {
+            "name": "All Purpose",
+            "city": "San Francisco",
+            "state_province": "CA",
+            "industry": "AI",
+            "funding_round": "Unlabeled (early)",
+            "funding_amount": "$180M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "NEA"
+            ],
+            "description": "All Purpose is an AI research and deployment company building safe collective intelligence. The article does not describe a specific product.",
+            "announced_date": "2026-12-21",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/all-purpose/venture-capital-funding/pxrtgtzyhd",
+            "_stage": "Series C",
+            "linkedin_company_search_name": "All Purpose",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=All+Purpose",
+            "website_search_name": "All Purpose",
+            "website_search_url": "https://www.google.com/search?q=All+Purpose",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"All Purpose\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22All+Purpose%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"All Purpose\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22All+Purpose%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"All Purpose\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22All+Purpose%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 20,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series C round \u2014 strong timing",
+              "$180M raise \u2014 substantial budget"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          }
+        ]
+      },
+      "csv_path": "/home/runner/work/famaginvest_news/famaginvest_news/reports/funding_leads_us_2026-12-21.csv"
+    },
+    "ca": {
+      "country": "ca",
+      "lookback_days": 7,
+      "companies": [],
+      "top_picks": [],
+      "report": {
+        "Seed": [],
+        "Series A": [],
+        "Series B": [],
+        "Series C": []
+      },
+      "csv_path": null
+    }
+  }
+}

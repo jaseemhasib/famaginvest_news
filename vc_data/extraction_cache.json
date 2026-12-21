@@ -1495,5 +1495,170 @@
       "people": [],
       "company_website": ""
     }
+  },
+  "https://vcnewsdaily.com/nyra-medical/venture-capital-funding/tkbnfhmdfd": {
+    "date": "2026-12-21",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Nyra Medical",
+      "country": "US",
+      "city": "Atlanta",
+      "state_province": "GA",
+      "industry": "Healthcare",
+      "what_they_do": "Nyra Medical is a clinical-stage medical technology company developing a differentiated approach to treating functional mitral regurgitation. The article does not describe the product in further detail.",
+      "funding_round": "Series B",
+      "funding_amount": "$77M",
+      "announced_date": "2026-12-21",
+      "lead_investors": [
+        "Norwest",
+        "Arboretum Ventures"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/tmrw-sports/venture-capital-funding/rvhyvvqhww": {
+    "date": "2026-12-21",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "TMRW Sports",
+      "country": "US",
+      "city": "Orlando",
+      "state_province": "FL",
+      "industry": "Other",
+      "what_they_do": "TMRW Sports builds modern approaches in sports, media and entertainment. The article does not describe a specific product or service in more detail.",
+      "funding_round": "Series B",
+      "funding_amount": "",
+      "announced_date": "2026-12-21",
+      "lead_investors": [
+        "Bessemer Venture Partners",
+        "Dynasty Equity"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/crux/venture-capital-funding/vmgplxkgyh": {
+    "date": "2026-12-21",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Crux",
+      "country": "US",
+      "city": "New York",
+      "state_province": "NY",
+      "industry": "Other",
+      "what_they_do": "The article does not describe Crux's product or service. It only reports that the company raised a funding round.",
+      "funding_round": "Series C",
+      "funding_amount": "$100M",
+      "announced_date": "2026-12-21",
+      "lead_investors": [
+        "G2 Venture Partners",
+        "California State Teachers Retirement System (CalSTRS)"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/reflexion-medical/venture-capital-funding/fqmcrvxzjj": {
+    "date": "2026-12-21",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "RefleXion Medical",
+      "country": "US",
+      "city": "Hayward",
+      "state_province": "CA",
+      "industry": "Healthcare",
+      "what_they_do": "RefleXion Medical is an external-beam theranostic oncology company. Its SCINTIX autonomous radiotherapy technology is used to treat cancer, and the company is launching a next-generation platform.",
+      "funding_round": "",
+      "funding_amount": "$130M",
+      "announced_date": "2026-12-21",
+      "lead_investors": [
+        "Ally Bridge Group",
+        "The Rise Fund (TPG)",
+        "Pictet Alternative Advisors"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/polyphron/venture-capital-funding/pmzspgnrjj": {
+    "date": "2026-12-21",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Polyphron",
+      "country": "US",
+      "city": "Brooklyn",
+      "state_province": "NY",
+      "industry": "AI",
+      "what_they_do": "Polyphron trains frontier AI models to manufacture and simulate living tissue. The company describes this as creating the critical verification substrate for biological super-intelligence.",
+      "funding_round": "Series A",
+      "funding_amount": "$82M",
+      "announced_date": "2026-12-21",
+      "lead_investors": [
+        "Oak HC/FT",
+        "Interlagos",
+        "Paradigm"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/all-purpose/venture-capital-funding/pxrtgtzyhd": {
+    "date": "2026-12-21",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "All Purpose",
+      "country": "US",
+      "city": "San Francisco",
+      "state_province": "CA",
+      "industry": "AI",
+      "what_they_do": "All Purpose is an AI research and deployment company building safe collective intelligence. The article does not describe a specific product.",
+      "funding_round": "",
+      "funding_amount": "$180M",
+      "announced_date": "2026-12-21",
+      "lead_investors": [
+        "NEA"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/tractian/venture-capital-funding/jxkgkgwlfq": {
+    "date": "2026-12-21",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Tractian",
+      "country": "US",
+      "city": "Atlanta",
+      "state_province": "GA",
+      "industry": "AI",
+      "what_they_do": "Tractian is a Physical AI platform for asset-heavy industries, used to protect mission-critical machinery and infrastructure. The article does not describe the product in more detail.",
+      "funding_round": "Series D",
+      "funding_amount": "",
+      "announced_date": "2026-12-21",
+      "lead_investors": [
+        "Qatar Investment Authority"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/micropure-genomics/venture-capital-funding/dlqycssnjm": {
+    "date": "2026-12-21",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "MicroPure Genomics Inc.",
+      "country": "US",
+      "city": "San Diego",
+      "state_province": "CA",
+      "industry": "Biotech",
+      "what_they_do": "Develops universal, automated sample preparation solutions for genomics. The company is described as a life sciences technology company.",
+      "funding_round": "",
+      "funding_amount": "$1M",
+      "announced_date": "2026-12-21",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
   }
 }

@@ -206,5 +206,29 @@
     "funding_amount": "$1.5B",
     "announced_date": "2026-12-18",
     "first_seen": "2026-12-19"
+  },
+  "polyphron|series-a|82.0m": {
+    "company_name": "Polyphron",
+    "normalized_name": "polyphron",
+    "funding_round": "series a",
+    "funding_amount": "$82M",
+    "announced_date": "2026-12-21",
+    "first_seen": "2026-12-21"
+  },
+  "all-purpose|unlabeled-early|180.0m": {
+    "company_name": "All Purpose",
+    "normalized_name": "all purpose",
+    "funding_round": "unlabeled early",
+    "funding_amount": "$180M",
+    "announced_date": "2026-12-21",
+    "first_seen": "2026-12-21"
+  },
+  "tractian|series-d|1400.0m": {
+    "company_name": "Tractian",
+    "normalized_name": "tractian",
+    "funding_round": "series d",
+    "funding_amount": "$1.4B",
+    "announced_date": "2026-12-21",
+    "first_seen": "2026-12-21"
   }
 }
