@@ -230,5 +230,21 @@
     "funding_amount": "$1.4B",
     "announced_date": "2026-12-21",
     "first_seen": "2026-12-21"
+  },
+  "clixie|seed|1.0m": {
+    "company_name": "Clixie AI",
+    "normalized_name": "clixie",
+    "funding_round": "seed",
+    "funding_amount": "$1M",
+    "announced_date": "2026-12-22",
+    "first_seen": "2026-12-22"
+  },
+  "apkudo|unlabeled-early|105.0m": {
+    "company_name": "Apkudo",
+    "normalized_name": "apkudo",
+    "funding_round": "unlabeled early",
+    "funding_amount": "$105M",
+    "announced_date": "2026-12-22",
+    "first_seen": "2026-12-22"
   }
 }

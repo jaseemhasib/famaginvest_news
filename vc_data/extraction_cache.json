@@ -1660,5 +1660,83 @@
       "people": [],
       "company_website": ""
     }
+  },
+  "https://vcnewsdaily.com/clixie-ai/venture-capital-funding/nhsypgsmhq": {
+    "date": "2026-12-22",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Clixie AI",
+      "country": "US",
+      "city": "Ann Arbor",
+      "state_province": "MI",
+      "industry": "AI",
+      "what_they_do": "Clixie AI is a no-code software platform that combines AI video creation, automated interactive authoring, multilingual localization and analytics. It integrates with learning management systems for corporate training, customer education and academic instruction.",
+      "funding_round": "Seed",
+      "funding_amount": "$1M",
+      "announced_date": "2026-12-22",
+      "lead_investors": [
+        "CitySide Ventures",
+        "Birmingham Angels"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/apkudo/venture-capital-funding/cpbghmsvbq": {
+    "date": "2026-12-22",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Apkudo",
+      "country": "US",
+      "city": "Baltimore",
+      "state_province": "MD",
+      "industry": "Tech",
+      "what_they_do": "Apkudo is a Device Passport platform for the connected device ecosystem. It captures and unifies data from every program, transaction, and touchpoint across the device lifecycle to create a single, trusted record for each asset.",
+      "funding_round": "",
+      "funding_amount": "$105M",
+      "announced_date": "2026-12-22",
+      "lead_investors": [
+        "Mitsubishi UFJ Financial Group (MUFG)",
+        "Grotech Ventures"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://betakit.com/feds-announce-200-million-top-up-to-quantum-champions-program/": {
+    "date": "2026-12-22",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Other",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://mobilesyrup.com/2026/12/21/mobile-shop-early-boxing-week-deals/": {
+    "date": "2026-12-22",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Consumer",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
   }
 }
