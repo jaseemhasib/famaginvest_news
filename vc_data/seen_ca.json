@@ -38,5 +38,13 @@
     "funding_amount": "$126M",
     "announced_date": "2026-12-09",
     "first_seen": "2026-12-18"
+  },
+  "levven-electronics|series-a|6.5m": {
+    "company_name": "Levven Electronics",
+    "normalized_name": "levven electronics",
+    "funding_round": "series a",
+    "funding_amount": "$6.5M",
+    "announced_date": "2026-12-23",
+    "first_seen": "2026-12-23"
   }
 }

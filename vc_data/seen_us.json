@@ -246,5 +246,45 @@
     "funding_amount": "$105M",
     "announced_date": "2026-12-22",
     "first_seen": "2026-12-22"
+  },
+  "facesign|seed|3.7m": {
+    "company_name": "FaceSign",
+    "normalized_name": "facesign",
+    "funding_round": "seed",
+    "funding_amount": "$3.7M",
+    "announced_date": "2026-12-22",
+    "first_seen": "2026-12-23"
+  },
+  "copper|unlabeled-early|20.0m": {
+    "company_name": "Copper",
+    "normalized_name": "copper",
+    "funding_round": "unlabeled early",
+    "funding_amount": "$20M",
+    "announced_date": "2026-12-22",
+    "first_seen": "2026-12-23"
+  },
+  "eagle-wireless|unlabeled-early|25.0m": {
+    "company_name": "Eagle Wireless",
+    "normalized_name": "eagle wireless",
+    "funding_round": "unlabeled early",
+    "funding_amount": "$25M",
+    "announced_date": "2026-12-22",
+    "first_seen": "2026-12-23"
+  },
+  "artly|unlabeled-early|8.8m": {
+    "company_name": "Artly",
+    "normalized_name": "artly",
+    "funding_round": "unlabeled early",
+    "funding_amount": "$8.8M",
+    "announced_date": "2026-12-22",
+    "first_seen": "2026-12-23"
+  },
+  "kira|series-b|35.0m": {
+    "company_name": "Kira",
+    "normalized_name": "kira",
+    "funding_round": "series b",
+    "funding_amount": "$35M",
+    "announced_date": "2026-12-22",
+    "first_seen": "2026-12-23"
   }
 }

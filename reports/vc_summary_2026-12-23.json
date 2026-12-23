@@ -1,0 +1,1003 @@
+{
+  "llm_enabled": true,
+  "provider": "claude",
+  "countries": {
+    "us": {
+      "country": "us",
+      "lookback_days": 5,
+      "companies": [
+        {
+          "name": "Artly",
+          "city": "Seattle",
+          "state_province": "WA",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$8.8M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "AAC Technologies Pte. Ltd.",
+            "Capstone Resources Holding Limited"
+          ],
+          "description": "Artly builds a full-stack physical AI platform that combines proprietary robotics hardware, robot learning, and ready-to-deploy robotic solutions for automation. Its no-code Artly AI technology lets robots learn specialized skills from human demonstration, and its products include the Barista Bot.",
+          "announced_date": "2026-12-22",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/artly/venture-capital-funding/yxxjsjpqgk",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Artly",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Artly",
+          "website_search_name": "Artly",
+          "website_search_url": "https://www.google.com/search?q=Artly",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Artly\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Artly%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Artly\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Artly%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Artly\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Artly%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 20,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series A round \u2014 prime timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "Eagle Wireless",
+          "city": "Cleveland",
+          "state_province": "OH",
+          "industry": "Tech",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$25M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "private funds advised by The O.H.I.O. Fund",
+            "Context Venture Partners"
+          ],
+          "description": "Eagle Wireless designs cellular modules and manufactures connected devices, including telematics systems, routers, and public safety devices, for automotive and IoT customers worldwide. It is also developing its own 5G cellular automotive modules.",
+          "announced_date": "2026-12-22",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/eagle-wireless/venture-capital-funding/jzhytjgdzd",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Eagle Wireless",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Eagle+Wireless",
+          "website_search_name": "Eagle Wireless",
+          "website_search_url": "https://www.google.com/search?q=Eagle+Wireless",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Eagle Wireless\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Eagle+Wireless%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Eagle Wireless\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Eagle+Wireless%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Eagle Wireless\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Eagle+Wireless%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 20,
+          "_signals": [
+            "Series A round \u2014 prime timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "Kira",
+          "city": "New York",
+          "state_province": "NY",
+          "industry": "AI",
+          "funding_round": "Series B",
+          "funding_amount": "$35M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "NEA",
+            "Solari Capital",
+            "Pearson Ventures"
+          ],
+          "description": "Kira is an AI operating system for education that runs curriculum, instruction, assessment, analytics and intervention end to end. Its AI-native tools include an agentic learning management system, student information system, curriculum authoring tools, a question bank and assessment engine, and AI tutors.",
+          "announced_date": "2026-12-22",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/kira-ai/venture-capital-funding/fzfgxzmctq",
+          "_stage": "Series B",
+          "linkedin_company_search_name": "Kira",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Kira",
+          "website_search_name": "Kira",
+          "website_search_url": "https://www.google.com/search?q=Kira",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Kira\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Kira%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Kira\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Kira%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Kira\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Kira%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 20,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series B round \u2014 strong timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "Copper",
+          "city": "New York",
+          "state_province": "NY",
+          "industry": "Fintech",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$20M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [],
+          "description": "Copper builds blockchain-based infrastructure for secure, efficient collateral mobility across capital markets. Its ClearLoop Network connects derivatives market participants, giving real-time visibility into pledged margin and automating margin movements between counterparties 24/7/365.",
+          "announced_date": "2026-12-22",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/copper-blockchain/venture-capital-funding/dxzhsyxglp",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Copper",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Copper",
+          "website_search_name": "Copper",
+          "website_search_url": "https://www.google.com/search?q=Copper",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Copper\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Copper%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Copper\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Copper%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Copper\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Copper%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 16,
+          "_signals": [
+            "High-value industry (Fintech)",
+            "Series A round \u2014 prime timing",
+            "Low-fit signals: blockchain"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "FaceSign",
+          "city": "Los Angeles",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Seed",
+          "funding_amount": "$3.7M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "FGV Capital",
+            "Collide Capital",
+            "Dreamit Ventures"
+          ],
+          "description": "FaceSign provides a human interaction layer that confirms the right person is behind a digital request, using checks ranging from a quick, nearly invisible verification to a live, AI-led video conversation. Businesses use it to confirm identity and willingness, and to detect coercion or scams before accounts are opened, access is recovered, large payments are made, or AI agents act on someone's behalf.",
+          "announced_date": "2026-12-22",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/facesign/venture-capital-funding/krtwnrhlyd",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "FaceSign",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=FaceSign",
+          "website_search_name": "FaceSign",
+          "website_search_url": "https://www.google.com/search?q=FaceSign",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"FaceSign\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22FaceSign%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"FaceSign\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22FaceSign%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"FaceSign\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22FaceSign%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 12,
+          "_signals": [
+            "High-value industry (AI)",
+            "Seed round \u2014 moderate timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        }
+      ],
+      "top_picks": [
+        {
+          "name": "Eagle Wireless",
+          "city": "Cleveland",
+          "state_province": "OH",
+          "industry": "Tech",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$25M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "private funds advised by The O.H.I.O. Fund",
+            "Context Venture Partners"
+          ],
+          "description": "Eagle Wireless designs cellular modules and manufactures connected devices, including telematics systems, routers, and public safety devices, for automotive and IoT customers worldwide. It is also developing its own 5G cellular automotive modules.",
+          "announced_date": "2026-12-22",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/eagle-wireless/venture-capital-funding/jzhytjgdzd",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Eagle Wireless",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Eagle+Wireless",
+          "website_search_name": "Eagle Wireless",
+          "website_search_url": "https://www.google.com/search?q=Eagle+Wireless",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Eagle Wireless\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Eagle+Wireless%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Eagle Wireless\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Eagle+Wireless%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Eagle Wireless\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Eagle+Wireless%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 20,
+          "_signals": [
+            "Series A round \u2014 prime timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "Artly",
+          "city": "Seattle",
+          "state_province": "WA",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$8.8M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "AAC Technologies Pte. Ltd.",
+            "Capstone Resources Holding Limited"
+          ],
+          "description": "Artly builds a full-stack physical AI platform that combines proprietary robotics hardware, robot learning, and ready-to-deploy robotic solutions for automation. Its no-code Artly AI technology lets robots learn specialized skills from human demonstration, and its products include the Barista Bot.",
+          "announced_date": "2026-12-22",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/artly/venture-capital-funding/yxxjsjpqgk",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Artly",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Artly",
+          "website_search_name": "Artly",
+          "website_search_url": "https://www.google.com/search?q=Artly",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Artly\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Artly%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Artly\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Artly%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Artly\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Artly%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 20,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series A round \u2014 prime timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "Kira",
+          "city": "New York",
+          "state_province": "NY",
+          "industry": "AI",
+          "funding_round": "Series B",
+          "funding_amount": "$35M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "NEA",
+            "Solari Capital",
+            "Pearson Ventures"
+          ],
+          "description": "Kira is an AI operating system for education that runs curriculum, instruction, assessment, analytics and intervention end to end. Its AI-native tools include an agentic learning management system, student information system, curriculum authoring tools, a question bank and assessment engine, and AI tutors.",
+          "announced_date": "2026-12-22",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/kira-ai/venture-capital-funding/fzfgxzmctq",
+          "_stage": "Series B",
+          "linkedin_company_search_name": "Kira",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Kira",
+          "website_search_name": "Kira",
+          "website_search_url": "https://www.google.com/search?q=Kira",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Kira\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Kira%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Kira\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Kira%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Kira\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Kira%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 20,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series B round \u2014 strong timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "Copper",
+          "city": "New York",
+          "state_province": "NY",
+          "industry": "Fintech",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$20M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [],
+          "description": "Copper builds blockchain-based infrastructure for secure, efficient collateral mobility across capital markets. Its ClearLoop Network connects derivatives market participants, giving real-time visibility into pledged margin and automating margin movements between counterparties 24/7/365.",
+          "announced_date": "2026-12-22",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/copper-blockchain/venture-capital-funding/dxzhsyxglp",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Copper",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Copper",
+          "website_search_name": "Copper",
+          "website_search_url": "https://www.google.com/search?q=Copper",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Copper\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Copper%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Copper\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Copper%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Copper\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Copper%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 16,
+          "_signals": [
+            "High-value industry (Fintech)",
+            "Series A round \u2014 prime timing",
+            "Low-fit signals: blockchain"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        },
+        {
+          "name": "FaceSign",
+          "city": "Los Angeles",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Seed",
+          "funding_amount": "$3.7M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "FGV Capital",
+            "Collide Capital",
+            "Dreamit Ventures"
+          ],
+          "description": "FaceSign provides a human interaction layer that confirms the right person is behind a digital request, using checks ranging from a quick, nearly invisible verification to a live, AI-led video conversation. Businesses use it to confirm identity and willingness, and to detect coercion or scams before accounts are opened, access is recovered, large payments are made, or AI agents act on someone's behalf.",
+          "announced_date": "2026-12-22",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/facesign/venture-capital-funding/krtwnrhlyd",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "FaceSign",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=FaceSign",
+          "website_search_name": "FaceSign",
+          "website_search_url": "https://www.google.com/search?q=FaceSign",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"FaceSign\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22FaceSign%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"FaceSign\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22FaceSign%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"FaceSign\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22FaceSign%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 12,
+          "_signals": [
+            "High-value industry (AI)",
+            "Seed round \u2014 moderate timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        }
+      ],
+      "report": {
+        "Seed": [
+          {
+            "name": "FaceSign",
+            "city": "Los Angeles",
+            "state_province": "CA",
+            "industry": "AI",
+            "funding_round": "Seed",
+            "funding_amount": "$3.7M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "FGV Capital",
+              "Collide Capital",
+              "Dreamit Ventures"
+            ],
+            "description": "FaceSign provides a human interaction layer that confirms the right person is behind a digital request, using checks ranging from a quick, nearly invisible verification to a live, AI-led video conversation. Businesses use it to confirm identity and willingness, and to detect coercion or scams before accounts are opened, access is recovered, large payments are made, or AI agents act on someone's behalf.",
+            "announced_date": "2026-12-22",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/facesign/venture-capital-funding/krtwnrhlyd",
+            "_stage": "Seed",
+            "linkedin_company_search_name": "FaceSign",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=FaceSign",
+            "website_search_name": "FaceSign",
+            "website_search_url": "https://www.google.com/search?q=FaceSign",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"FaceSign\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22FaceSign%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"FaceSign\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22FaceSign%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"FaceSign\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22FaceSign%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 12,
+            "_signals": [
+              "High-value industry (AI)",
+              "Seed round \u2014 moderate timing"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          }
+        ],
+        "Series A": [
+          {
+            "name": "Eagle Wireless",
+            "city": "Cleveland",
+            "state_province": "OH",
+            "industry": "Tech",
+            "funding_round": "Unlabeled (early)",
+            "funding_amount": "$25M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "private funds advised by The O.H.I.O. Fund",
+              "Context Venture Partners"
+            ],
+            "description": "Eagle Wireless designs cellular modules and manufactures connected devices, including telematics systems, routers, and public safety devices, for automotive and IoT customers worldwide. It is also developing its own 5G cellular automotive modules.",
+            "announced_date": "2026-12-22",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/eagle-wireless/venture-capital-funding/jzhytjgdzd",
+            "_stage": "Series A",
+            "linkedin_company_search_name": "Eagle Wireless",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Eagle+Wireless",
+            "website_search_name": "Eagle Wireless",
+            "website_search_url": "https://www.google.com/search?q=Eagle+Wireless",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Eagle Wireless\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Eagle+Wireless%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Eagle Wireless\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Eagle+Wireless%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Eagle Wireless\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Eagle+Wireless%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 20,
+            "_signals": [
+              "Series A round \u2014 prime timing"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          },
+          {
+            "name": "Artly",
+            "city": "Seattle",
+            "state_province": "WA",
+            "industry": "AI",
+            "funding_round": "Unlabeled (early)",
+            "funding_amount": "$8.8M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "AAC Technologies Pte. Ltd.",
+              "Capstone Resources Holding Limited"
+            ],
+            "description": "Artly builds a full-stack physical AI platform that combines proprietary robotics hardware, robot learning, and ready-to-deploy robotic solutions for automation. Its no-code Artly AI technology lets robots learn specialized skills from human demonstration, and its products include the Barista Bot.",
+            "announced_date": "2026-12-22",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/artly/venture-capital-funding/yxxjsjpqgk",
+            "_stage": "Series A",
+            "linkedin_company_search_name": "Artly",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Artly",
+            "website_search_name": "Artly",
+            "website_search_url": "https://www.google.com/search?q=Artly",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Artly\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Artly%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Artly\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Artly%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Artly\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Artly%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 20,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series A round \u2014 prime timing"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          },
+          {
+            "name": "Copper",
+            "city": "New York",
+            "state_province": "NY",
+            "industry": "Fintech",
+            "funding_round": "Unlabeled (early)",
+            "funding_amount": "$20M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [],
+            "description": "Copper builds blockchain-based infrastructure for secure, efficient collateral mobility across capital markets. Its ClearLoop Network connects derivatives market participants, giving real-time visibility into pledged margin and automating margin movements between counterparties 24/7/365.",
+            "announced_date": "2026-12-22",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/copper-blockchain/venture-capital-funding/dxzhsyxglp",
+            "_stage": "Series A",
+            "linkedin_company_search_name": "Copper",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Copper",
+            "website_search_name": "Copper",
+            "website_search_url": "https://www.google.com/search?q=Copper",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Copper\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Copper%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Copper\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Copper%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Copper\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Copper%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 16,
+            "_signals": [
+              "High-value industry (Fintech)",
+              "Series A round \u2014 prime timing",
+              "Low-fit signals: blockchain"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          }
+        ],
+        "Series B": [
+          {
+            "name": "Kira",
+            "city": "New York",
+            "state_province": "NY",
+            "industry": "AI",
+            "funding_round": "Series B",
+            "funding_amount": "$35M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "NEA",
+              "Solari Capital",
+              "Pearson Ventures"
+            ],
+            "description": "Kira is an AI operating system for education that runs curriculum, instruction, assessment, analytics and intervention end to end. Its AI-native tools include an agentic learning management system, student information system, curriculum authoring tools, a question bank and assessment engine, and AI tutors.",
+            "announced_date": "2026-12-22",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/kira-ai/venture-capital-funding/fzfgxzmctq",
+            "_stage": "Series B",
+            "linkedin_company_search_name": "Kira",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Kira",
+            "website_search_name": "Kira",
+            "website_search_url": "https://www.google.com/search?q=Kira",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Kira\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Kira%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Kira\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Kira%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Kira\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Kira%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 20,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series B round \u2014 strong timing"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          }
+        ],
+        "Series C": []
+      },
+      "csv_path": "/home/runner/work/famaginvest_news/famaginvest_news/reports/funding_leads_us_2026-12-23.csv"
+    },
+    "ca": {
+      "country": "ca",
+      "lookback_days": 7,
+      "companies": [
+        {
+          "name": "Levven Electronics",
+          "city": "Edmonton",
+          "state_province": "AB",
+          "industry": "Tech",
+          "funding_round": "Series A",
+          "funding_amount": "$6.5M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "BDC's Climate Tech and Sustainability Venture Fund",
+            "Groundbreak Ventures"
+          ],
+          "description": "Levven makes Switched Right, a radio-frequency-controlled lighting switch system that replaces traditional residential lighting switch wiring and is controlled by an app. The company claims it can eliminate as much as 35 percent of the electrical wiring used in home building.",
+          "announced_date": "2026-12-23",
+          "source_name": "BetaKit",
+          "source_url": "https://betakit.com/edmonton-housing-tech-company-raises-6-5-million-series-a/",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Levven Electronics",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Levven+Electronics",
+          "website_search_name": "Levven Electronics",
+          "website_search_url": "https://www.google.com/search?q=Levven+Electronics",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Levven Electronics\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Levven+Electronics%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Levven Electronics\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Levven+Electronics%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Levven Electronics\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Levven+Electronics%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Toronto Legal Purpose Investments",
+              "role": "CEO",
+              "source_url": "https://betakit.com/edmonton-housing-tech-company-raises-6-5-million-series-a/",
+              "search_name": "Toronto Legal Purpose Investments Edmonton housing tech company",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Toronto+Legal+Purpose+Investments+Edmonton+housing+tech+company"
+            }
+          ],
+          "_default_country": "ca",
+          "country": "CA",
+          "_enriched": true,
+          "_score": 18,
+          "_signals": [
+            "Series A round \u2014 prime timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        }
+      ],
+      "top_picks": [
+        {
+          "name": "Levven Electronics",
+          "city": "Edmonton",
+          "state_province": "AB",
+          "industry": "Tech",
+          "funding_round": "Series A",
+          "funding_amount": "$6.5M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "BDC's Climate Tech and Sustainability Venture Fund",
+            "Groundbreak Ventures"
+          ],
+          "description": "Levven makes Switched Right, a radio-frequency-controlled lighting switch system that replaces traditional residential lighting switch wiring and is controlled by an app. The company claims it can eliminate as much as 35 percent of the electrical wiring used in home building.",
+          "announced_date": "2026-12-23",
+          "source_name": "BetaKit",
+          "source_url": "https://betakit.com/edmonton-housing-tech-company-raises-6-5-million-series-a/",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Levven Electronics",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Levven+Electronics",
+          "website_search_name": "Levven Electronics",
+          "website_search_url": "https://www.google.com/search?q=Levven+Electronics",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Levven Electronics\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Levven+Electronics%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Levven Electronics\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Levven+Electronics%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Levven Electronics\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Levven+Electronics%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Toronto Legal Purpose Investments",
+              "role": "CEO",
+              "source_url": "https://betakit.com/edmonton-housing-tech-company-raises-6-5-million-series-a/",
+              "search_name": "Toronto Legal Purpose Investments Edmonton housing tech company",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Toronto+Legal+Purpose+Investments+Edmonton+housing+tech+company"
+            }
+          ],
+          "_default_country": "ca",
+          "country": "CA",
+          "_enriched": true,
+          "_score": 18,
+          "_signals": [
+            "Series A round \u2014 prime timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        }
+      ],
+      "report": {
+        "Seed": [],
+        "Series A": [
+          {
+            "name": "Levven Electronics",
+            "city": "Edmonton",
+            "state_province": "AB",
+            "industry": "Tech",
+            "funding_round": "Series A",
+            "funding_amount": "$6.5M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "BDC's Climate Tech and Sustainability Venture Fund",
+              "Groundbreak Ventures"
+            ],
+            "description": "Levven makes Switched Right, a radio-frequency-controlled lighting switch system that replaces traditional residential lighting switch wiring and is controlled by an app. The company claims it can eliminate as much as 35 percent of the electrical wiring used in home building.",
+            "announced_date": "2026-12-23",
+            "source_name": "BetaKit",
+            "source_url": "https://betakit.com/edmonton-housing-tech-company-raises-6-5-million-series-a/",
+            "_stage": "Series A",
+            "linkedin_company_search_name": "Levven Electronics",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Levven+Electronics",
+            "website_search_name": "Levven Electronics",
+            "website_search_url": "https://www.google.com/search?q=Levven+Electronics",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Levven Electronics\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Levven+Electronics%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Levven Electronics\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Levven+Electronics%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Levven Electronics\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Levven+Electronics%22"
+              }
+            ],
+            "target_people": [
+              {
+                "name": "Toronto Legal Purpose Investments",
+                "role": "CEO",
+                "source_url": "https://betakit.com/edmonton-housing-tech-company-raises-6-5-million-series-a/",
+                "search_name": "Toronto Legal Purpose Investments Edmonton housing tech company",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Toronto+Legal+Purpose+Investments+Edmonton+housing+tech+company"
+              }
+            ],
+            "_default_country": "ca",
+            "country": "CA",
+            "_enriched": true,
+            "_score": 18,
+            "_signals": [
+              "Series A round \u2014 prime timing"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          }
+        ],
+        "Series B": [],
+        "Series C": []
+      },
+      "csv_path": "/home/runner/work/famaginvest_news/famaginvest_news/reports/funding_leads_ca_2026-12-23.csv"
+    }
+  }
+}
