@@ -6165,5 +6165,80 @@
       }
     ],
     "first_seen": "2026-12-23"
+  },
+  {
+    "name": "Earendil",
+    "funding_round": "Seed",
+    "funding_amount": "$25M",
+    "announced_date": "2026-12-21",
+    "industry": "AI",
+    "description": "Earendil makes Pi, an open-source, model-agnostic agent harness, and is releasing Pi Roam, an open-source agentic operating system for building, sharing, and running agentic applications. Its optional Radius service extends Pi with roaming, inference, and eventually storage and compute.",
+    "city": "",
+    "state_province": "",
+    "country": "UNKNOWN",
+    "source_name": "Startup Gallery",
+    "source_url": "https://earendil.com/posts/announcing-roam-and-seed/",
+    "website_url": "https://earendil.com",
+    "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Earendil",
+    "website_search_url": "https://earendil.com",
+    "employees": null,
+    "lead_investors": [
+      "USV (Fred Wilson)",
+      "Accel (Daniel Levine)",
+      "Balderton (Daniel Waterhouse)"
+    ],
+    "_key": "us|earendil|seed|25.0m",
+    "run_country": "us",
+    "fit_score": 16,
+    "stage": "Seed",
+    "target_people": [],
+    "first_seen": "2026-12-24"
+  },
+  {
+    "name": "Plyxl",
+    "funding_round": "Unlabeled (early)",
+    "funding_amount": "$0.5M",
+    "announced_date": "2026-12-23",
+    "industry": "AI",
+    "description": "Plyxl uses AI-powered workflows to analyze a manufacturer's existing data and processes, then designs a customized ERP system covering inventory, production scheduling, purchasing, and invoicing. It builds the software at no upfront cost and charges a monthly subscription.",
+    "city": "",
+    "state_province": "",
+    "country": "UNKNOWN",
+    "source_name": "Techcouver",
+    "source_url": "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/",
+    "website_url": null,
+    "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Plyxl",
+    "website_search_url": "https://www.google.com/search?q=Plyxl",
+    "employees": null,
+    "lead_investors": [
+      "Y Combinator"
+    ],
+    "_key": "ca|plyxl|unlabeled-early|0.5m",
+    "run_country": "ca",
+    "fit_score": 19,
+    "stage": "Seed",
+    "target_people": [
+      {
+        "name": "Nirmay Singh",
+        "role": "Co-founder",
+        "url": "https://www.linkedin.com/search/results/people/?keywords=Nirmay+Singh+Plyxl"
+      },
+      {
+        "name": "Aarush Bhardwaj",
+        "role": "Co-founder",
+        "url": "https://www.linkedin.com/search/results/people/?keywords=Aarush+Bhardwaj+Plyxl"
+      },
+      {
+        "name": "Mitchell Crevier",
+        "role": "Co-founder",
+        "url": "https://www.linkedin.com/search/results/people/?keywords=Mitchell+Crevier+Plyxl"
+      },
+      {
+        "name": "Nirek Shetty",
+        "role": "Co-founder",
+        "url": "https://www.linkedin.com/search/results/people/?keywords=Nirek+Shetty+Plyxl"
+      }
+    ],
+    "first_seen": "2026-12-24"
   }
 ]

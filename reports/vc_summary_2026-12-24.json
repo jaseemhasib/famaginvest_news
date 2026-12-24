@@ -1,0 +1,461 @@
+{
+  "llm_enabled": true,
+  "provider": "claude",
+  "countries": {
+    "us": {
+      "country": "us",
+      "lookback_days": 3,
+      "companies": [
+        {
+          "name": "Earendil",
+          "city": "",
+          "state_province": "",
+          "industry": "AI",
+          "funding_round": "Seed",
+          "funding_amount": "$25M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "USV (Fred Wilson)",
+            "Accel (Daniel Levine)",
+            "Balderton (Daniel Waterhouse)"
+          ],
+          "description": "Earendil makes Pi, an open-source, model-agnostic agent harness, and is releasing Pi Roam, an open-source agentic operating system for building, sharing, and running agentic applications. Its optional Radius service extends Pi with roaming, inference, and eventually storage and compute.",
+          "announced_date": "2026-12-21",
+          "source_name": "Startup Gallery",
+          "source_url": "https://earendil.com/posts/announcing-roam-and-seed/",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "Earendil",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Earendil",
+          "website_search_name": "Earendil",
+          "website_search_url": "https://earendil.com",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Earendil\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Earendil%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Earendil\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Earendil%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Earendil\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Earendil%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "UNKNOWN",
+          "website_url": "https://earendil.com",
+          "_enriched": true,
+          "_score": 16,
+          "_signals": [
+            "High-value industry (AI)",
+            "Seed round \u2014 moderate timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        }
+      ],
+      "top_picks": [
+        {
+          "name": "Earendil",
+          "city": "",
+          "state_province": "",
+          "industry": "AI",
+          "funding_round": "Seed",
+          "funding_amount": "$25M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "USV (Fred Wilson)",
+            "Accel (Daniel Levine)",
+            "Balderton (Daniel Waterhouse)"
+          ],
+          "description": "Earendil makes Pi, an open-source, model-agnostic agent harness, and is releasing Pi Roam, an open-source agentic operating system for building, sharing, and running agentic applications. Its optional Radius service extends Pi with roaming, inference, and eventually storage and compute.",
+          "announced_date": "2026-12-21",
+          "source_name": "Startup Gallery",
+          "source_url": "https://earendil.com/posts/announcing-roam-and-seed/",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "Earendil",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Earendil",
+          "website_search_name": "Earendil",
+          "website_search_url": "https://earendil.com",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Earendil\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Earendil%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Earendil\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Earendil%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Earendil\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Earendil%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "UNKNOWN",
+          "website_url": "https://earendil.com",
+          "_enriched": true,
+          "_score": 16,
+          "_signals": [
+            "High-value industry (AI)",
+            "Seed round \u2014 moderate timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        }
+      ],
+      "report": {
+        "Seed": [
+          {
+            "name": "Earendil",
+            "city": "",
+            "state_province": "",
+            "industry": "AI",
+            "funding_round": "Seed",
+            "funding_amount": "$25M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "USV (Fred Wilson)",
+              "Accel (Daniel Levine)",
+              "Balderton (Daniel Waterhouse)"
+            ],
+            "description": "Earendil makes Pi, an open-source, model-agnostic agent harness, and is releasing Pi Roam, an open-source agentic operating system for building, sharing, and running agentic applications. Its optional Radius service extends Pi with roaming, inference, and eventually storage and compute.",
+            "announced_date": "2026-12-21",
+            "source_name": "Startup Gallery",
+            "source_url": "https://earendil.com/posts/announcing-roam-and-seed/",
+            "_stage": "Seed",
+            "linkedin_company_search_name": "Earendil",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Earendil",
+            "website_search_name": "Earendil",
+            "website_search_url": "https://earendil.com",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Earendil\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Earendil%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Earendil\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Earendil%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Earendil\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Earendil%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "UNKNOWN",
+            "website_url": "https://earendil.com",
+            "_enriched": true,
+            "_score": 16,
+            "_signals": [
+              "High-value industry (AI)",
+              "Seed round \u2014 moderate timing"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          }
+        ],
+        "Series A": [],
+        "Series B": [],
+        "Series C": []
+      },
+      "csv_path": "/home/runner/work/famaginvest_news/famaginvest_news/reports/funding_leads_us_2026-12-24.csv"
+    },
+    "ca": {
+      "country": "ca",
+      "lookback_days": 7,
+      "companies": [
+        {
+          "name": "Plyxl",
+          "city": "",
+          "state_province": "",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$0.5M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Nirmay Singh, Co-founder",
+            "Aarush Bhardwaj, Co-founder",
+            "Mitchell Crevier, Co-founder",
+            "Nirek Shetty, Co-founder"
+          ],
+          "lead_investors": [
+            "Y Combinator"
+          ],
+          "description": "Plyxl uses AI-powered workflows to analyze a manufacturer's existing data and processes, then designs a customized ERP system covering inventory, production scheduling, purchasing, and invoicing. It builds the software at no upfront cost and charges a monthly subscription.",
+          "announced_date": "2026-12-23",
+          "source_name": "Techcouver",
+          "source_url": "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "Plyxl",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Plyxl",
+          "website_search_name": "Plyxl",
+          "website_search_url": "https://www.google.com/search?q=Plyxl",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Plyxl\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Plyxl%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Plyxl\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Plyxl%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Plyxl\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Plyxl%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Nirmay Singh",
+              "role": "Co-founder",
+              "source_url": "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/",
+              "search_name": "Nirmay Singh Plyxl",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Nirmay+Singh+Plyxl"
+            },
+            {
+              "name": "Aarush Bhardwaj",
+              "role": "Co-founder",
+              "source_url": "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/",
+              "search_name": "Aarush Bhardwaj Plyxl",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Aarush+Bhardwaj+Plyxl"
+            },
+            {
+              "name": "Mitchell Crevier",
+              "role": "Co-founder",
+              "source_url": "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/",
+              "search_name": "Mitchell Crevier Plyxl",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Mitchell+Crevier+Plyxl"
+            },
+            {
+              "name": "Nirek Shetty",
+              "role": "Co-founder",
+              "source_url": "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/",
+              "search_name": "Nirek Shetty Plyxl",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Nirek+Shetty+Plyxl"
+            }
+          ],
+          "_default_country": "ca",
+          "country": "UNKNOWN",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 19,
+          "_signals": [
+            "High-value industry (AI)",
+            "Seed round \u2014 moderate timing",
+            "Named exec: Nirmay Singh, Co-founder"
+          ],
+          "_primary_exec": "Nirmay Singh, Co-founder",
+          "_outreach": null
+        }
+      ],
+      "top_picks": [
+        {
+          "name": "Plyxl",
+          "city": "",
+          "state_province": "",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$0.5M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Nirmay Singh, Co-founder",
+            "Aarush Bhardwaj, Co-founder",
+            "Mitchell Crevier, Co-founder",
+            "Nirek Shetty, Co-founder"
+          ],
+          "lead_investors": [
+            "Y Combinator"
+          ],
+          "description": "Plyxl uses AI-powered workflows to analyze a manufacturer's existing data and processes, then designs a customized ERP system covering inventory, production scheduling, purchasing, and invoicing. It builds the software at no upfront cost and charges a monthly subscription.",
+          "announced_date": "2026-12-23",
+          "source_name": "Techcouver",
+          "source_url": "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "Plyxl",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Plyxl",
+          "website_search_name": "Plyxl",
+          "website_search_url": "https://www.google.com/search?q=Plyxl",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Plyxl\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Plyxl%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Plyxl\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Plyxl%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Plyxl\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Plyxl%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Nirmay Singh",
+              "role": "Co-founder",
+              "source_url": "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/",
+              "search_name": "Nirmay Singh Plyxl",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Nirmay+Singh+Plyxl"
+            },
+            {
+              "name": "Aarush Bhardwaj",
+              "role": "Co-founder",
+              "source_url": "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/",
+              "search_name": "Aarush Bhardwaj Plyxl",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Aarush+Bhardwaj+Plyxl"
+            },
+            {
+              "name": "Mitchell Crevier",
+              "role": "Co-founder",
+              "source_url": "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/",
+              "search_name": "Mitchell Crevier Plyxl",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Mitchell+Crevier+Plyxl"
+            },
+            {
+              "name": "Nirek Shetty",
+              "role": "Co-founder",
+              "source_url": "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/",
+              "search_name": "Nirek Shetty Plyxl",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Nirek+Shetty+Plyxl"
+            }
+          ],
+          "_default_country": "ca",
+          "country": "UNKNOWN",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 19,
+          "_signals": [
+            "High-value industry (AI)",
+            "Seed round \u2014 moderate timing",
+            "Named exec: Nirmay Singh, Co-founder"
+          ],
+          "_primary_exec": "Nirmay Singh, Co-founder",
+          "_outreach": null
+        }
+      ],
+      "report": {
+        "Seed": [
+          {
+            "name": "Plyxl",
+            "city": "",
+            "state_province": "",
+            "industry": "AI",
+            "funding_round": "Unlabeled (early)",
+            "funding_amount": "$0.5M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [
+              "Nirmay Singh, Co-founder",
+              "Aarush Bhardwaj, Co-founder",
+              "Mitchell Crevier, Co-founder",
+              "Nirek Shetty, Co-founder"
+            ],
+            "lead_investors": [
+              "Y Combinator"
+            ],
+            "description": "Plyxl uses AI-powered workflows to analyze a manufacturer's existing data and processes, then designs a customized ERP system covering inventory, production scheduling, purchasing, and invoicing. It builds the software at no upfront cost and charges a monthly subscription.",
+            "announced_date": "2026-12-23",
+            "source_name": "Techcouver",
+            "source_url": "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/",
+            "_stage": "Seed",
+            "linkedin_company_search_name": "Plyxl",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Plyxl",
+            "website_search_name": "Plyxl",
+            "website_search_url": "https://www.google.com/search?q=Plyxl",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Plyxl\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Plyxl%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Plyxl\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Plyxl%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Plyxl\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Plyxl%22"
+              }
+            ],
+            "target_people": [
+              {
+                "name": "Nirmay Singh",
+                "role": "Co-founder",
+                "source_url": "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/",
+                "search_name": "Nirmay Singh Plyxl",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Nirmay+Singh+Plyxl"
+              },
+              {
+                "name": "Aarush Bhardwaj",
+                "role": "Co-founder",
+                "source_url": "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/",
+                "search_name": "Aarush Bhardwaj Plyxl",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Aarush+Bhardwaj+Plyxl"
+              },
+              {
+                "name": "Mitchell Crevier",
+                "role": "Co-founder",
+                "source_url": "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/",
+                "search_name": "Mitchell Crevier Plyxl",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Mitchell+Crevier+Plyxl"
+              },
+              {
+                "name": "Nirek Shetty",
+                "role": "Co-founder",
+                "source_url": "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/",
+                "search_name": "Nirek Shetty Plyxl",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Nirek+Shetty+Plyxl"
+              }
+            ],
+            "_default_country": "ca",
+            "country": "UNKNOWN",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 19,
+            "_signals": [
+              "High-value industry (AI)",
+              "Seed round \u2014 moderate timing",
+              "Named exec: Nirmay Singh, Co-founder"
+            ],
+            "_primary_exec": "Nirmay Singh, Co-founder",
+            "_outreach": null
+          }
+        ],
+        "Series A": [],
+        "Series B": [],
+        "Series C": []
+      },
+      "csv_path": "/home/runner/work/famaginvest_news/famaginvest_news/reports/funding_leads_ca_2026-12-24.csv"
+    }
+  }
+}

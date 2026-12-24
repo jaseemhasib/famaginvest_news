@@ -46,5 +46,13 @@
     "funding_amount": "$6.5M",
     "announced_date": "2026-12-23",
     "first_seen": "2026-12-23"
+  },
+  "plyxl|unlabeled-early|0.5m": {
+    "company_name": "Plyxl",
+    "normalized_name": "plyxl",
+    "funding_round": "unlabeled early",
+    "funding_amount": "$0.5M",
+    "announced_date": "2026-12-23",
+    "first_seen": "2026-12-24"
   }
 }

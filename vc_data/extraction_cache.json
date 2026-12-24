@@ -1937,5 +1937,64 @@
       "people": [],
       "company_website": ""
     }
+  },
+  "https://earendil.com/posts/announcing-roam-and-seed/": {
+    "date": "2026-12-24",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Earendil",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "AI",
+      "what_they_do": "Earendil makes Pi, an open-source, model-agnostic agent harness, and is releasing Pi Roam, an open-source agentic operating system for building, sharing, and running agentic applications. Its optional Radius service extends Pi with roaming, inference, and eventually storage and compute.",
+      "funding_round": "Seed",
+      "funding_amount": "$25M",
+      "announced_date": "2026-12-21",
+      "lead_investors": [
+        "USV (Fred Wilson)",
+        "Accel (Daniel Levine)",
+        "Balderton (Daniel Waterhouse)"
+      ],
+      "people": [],
+      "company_website": "https://earendil.com"
+    }
+  },
+  "https://techcouver.com/2026/12/23/18-year-old-burnaby-founder-lands-y-combinator-backing-for-ai-startup/": {
+    "date": "2026-12-24",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Plyxl",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "AI",
+      "what_they_do": "Plyxl uses AI-powered workflows to analyze a manufacturer's existing data and processes, then designs a customized ERP system covering inventory, production scheduling, purchasing, and invoicing. It builds the software at no upfront cost and charges a monthly subscription.",
+      "funding_round": "",
+      "funding_amount": "$0.5M",
+      "announced_date": "2026-12-23",
+      "lead_investors": [
+        "Y Combinator"
+      ],
+      "people": [
+        {
+          "name": "Nirmay Singh",
+          "role": "Co-founder"
+        },
+        {
+          "name": "Aarush Bhardwaj",
+          "role": "Co-founder"
+        },
+        {
+          "name": "Mitchell Crevier",
+          "role": "Co-founder"
+        },
+        {
+          "name": "Nirek Shetty",
+          "role": "Co-founder"
+        }
+      ],
+      "company_website": ""
+    }
   }
 }
