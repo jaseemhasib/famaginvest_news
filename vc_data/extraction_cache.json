@@ -1996,5 +1996,41 @@
       ],
       "company_website": ""
     }
+  },
+  "https://mobilesyrup.com/2026/12/24/bell-boxing-week-deals-3/": {
+    "date": "2026-12-25",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Other",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://mobilesyrup.com/2026/12/24/rogers-boxing-week-deals/": {
+    "date": "2026-12-25",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
   }
 }
