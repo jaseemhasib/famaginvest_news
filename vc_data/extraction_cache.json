@@ -2050,5 +2050,43 @@
       "people": [],
       "company_website": ""
     }
+  },
+  "https://vcnewsdaily.com/aniai/venture-capital-funding/mmmkxjycwd": {
+    "date": "2026-12-28",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Aniai",
+      "country": "US",
+      "city": "New York",
+      "state_province": "NY",
+      "industry": "Industrial",
+      "what_they_do": "Aniai makes robotics and automation for foodservice. Its Alpha Grill automates grilling for U.S. restaurant operators.",
+      "funding_round": "Series A",
+      "funding_amount": "$15M",
+      "announced_date": "2026-12-28",
+      "lead_investors": [
+        "DI Dongil"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://techcouver.com/2026/12/28/pacifican-invests-389-million-bc-businesses/": {
+    "date": "2026-12-28",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Other",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
   }
 }
