@@ -1,0 +1,585 @@
+{
+  "llm_enabled": true,
+  "provider": "claude",
+  "countries": {
+    "us": {
+      "country": "us",
+      "lookback_days": 6,
+      "companies": [
+        {
+          "name": "Ajax",
+          "city": "New York",
+          "state_province": "NY",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$13M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Jack Weinberger, Co-founder",
+            "Alex Weinberger, Co-founder"
+          ],
+          "lead_investors": [
+            "Fika Ventures",
+            "Bloomberg Beta",
+            "MXV Capital"
+          ],
+          "description": "Ajax is an AI timekeeping and firm intelligence platform for law firms. It runs in the background on attorneys' computers, drafts time entries as work happens, selects the matter, writes the narrative, and syncs approved entries to the firm's billing system.",
+          "announced_date": "2026-12-29",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/ajax/venture-capital-funding/yvxpqltgjm",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Ajax",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Ajax",
+          "website_search_name": "Ajax",
+          "website_search_url": "https://www.google.com/search?q=Ajax",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Ajax\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Ajax%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Ajax\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Ajax%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Ajax\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Ajax%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Jack Weinberger",
+              "role": "Co-founder",
+              "source_url": "https://vcnewsdaily.com/ajax/venture-capital-funding/yvxpqltgjm",
+              "search_name": "Jack Weinberger Ajax",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Jack+Weinberger+Ajax"
+            },
+            {
+              "name": "Alex Weinberger",
+              "role": "Co-founder",
+              "source_url": "https://vcnewsdaily.com/ajax/venture-capital-funding/yvxpqltgjm",
+              "search_name": "Alex Weinberger Ajax",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Alex+Weinberger+Ajax"
+            }
+          ],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 27,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series A round \u2014 prime timing",
+            "Named exec: Jack Weinberger, Co-founder"
+          ],
+          "_primary_exec": "Jack Weinberger, Co-founder",
+          "_outreach": null
+        },
+        {
+          "name": "Sourcerer",
+          "city": "San Francisco",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Seed",
+          "funding_amount": "$5.8M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Peter Cetale, Co-founder and CEO"
+          ],
+          "lead_investors": [
+            "a16z speedrun"
+          ],
+          "description": "Sourcerer is building an autonomous supply chain, using AI agents to carry out the work of international trade that teams of people handle today. The company's founder started it after brokering imports himself.",
+          "announced_date": "2026-12-29",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/sourcerer/venture-capital-funding/lfhqlhcblv",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "Sourcerer",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Sourcerer",
+          "website_search_name": "Sourcerer",
+          "website_search_url": "https://www.google.com/search?q=Sourcerer",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Sourcerer\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Sourcerer%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Sourcerer\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Sourcerer%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Sourcerer\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Sourcerer%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Peter Cetale",
+              "role": "Co-founder and CEO",
+              "source_url": "https://vcnewsdaily.com/sourcerer/venture-capital-funding/lfhqlhcblv",
+              "search_name": "Peter Cetale Sourcerer",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Peter+Cetale+Sourcerer"
+            }
+          ],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 21,
+          "_signals": [
+            "High-value industry (AI)",
+            "Seed round \u2014 moderate timing",
+            "Named exec: Peter Cetale, Co-founder and CEO"
+          ],
+          "_primary_exec": "Peter Cetale, Co-founder and CEO",
+          "_outreach": null
+        },
+        {
+          "name": "CenterCheck",
+          "city": "Los Angeles",
+          "state_province": "CA",
+          "industry": "Tech",
+          "funding_round": "Pre-seed",
+          "funding_amount": "$2M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [],
+          "description": "CenterCheck provides store-level consumer spending intelligence, including sales performance, shopper demographics, and transaction behavior across stores, malls, and shopping centers. Landlords, brokers, retailers, lenders, and city governments use it to make leasing and portfolio decisions.",
+          "announced_date": "2026-12-29",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/centercheck/venture-capital-funding/gtfkghjjvc",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "CenterCheck",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=CenterCheck",
+          "website_search_name": "CenterCheck",
+          "website_search_url": "https://www.google.com/search?q=CenterCheck",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"CenterCheck\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22CenterCheck%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"CenterCheck\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22CenterCheck%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"CenterCheck\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22CenterCheck%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 10,
+          "_signals": [
+            "Seed round \u2014 moderate timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        }
+      ],
+      "top_picks": [
+        {
+          "name": "Ajax",
+          "city": "New York",
+          "state_province": "NY",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$13M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Jack Weinberger, Co-founder",
+            "Alex Weinberger, Co-founder"
+          ],
+          "lead_investors": [
+            "Fika Ventures",
+            "Bloomberg Beta",
+            "MXV Capital"
+          ],
+          "description": "Ajax is an AI timekeeping and firm intelligence platform for law firms. It runs in the background on attorneys' computers, drafts time entries as work happens, selects the matter, writes the narrative, and syncs approved entries to the firm's billing system.",
+          "announced_date": "2026-12-29",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/ajax/venture-capital-funding/yvxpqltgjm",
+          "_stage": "Series A",
+          "linkedin_company_search_name": "Ajax",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Ajax",
+          "website_search_name": "Ajax",
+          "website_search_url": "https://www.google.com/search?q=Ajax",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Ajax\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Ajax%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Ajax\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Ajax%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Ajax\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Ajax%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Jack Weinberger",
+              "role": "Co-founder",
+              "source_url": "https://vcnewsdaily.com/ajax/venture-capital-funding/yvxpqltgjm",
+              "search_name": "Jack Weinberger Ajax",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Jack+Weinberger+Ajax"
+            },
+            {
+              "name": "Alex Weinberger",
+              "role": "Co-founder",
+              "source_url": "https://vcnewsdaily.com/ajax/venture-capital-funding/yvxpqltgjm",
+              "search_name": "Alex Weinberger Ajax",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Alex+Weinberger+Ajax"
+            }
+          ],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 27,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series A round \u2014 prime timing",
+            "Named exec: Jack Weinberger, Co-founder"
+          ],
+          "_primary_exec": "Jack Weinberger, Co-founder",
+          "_outreach": null
+        },
+        {
+          "name": "Sourcerer",
+          "city": "San Francisco",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Seed",
+          "funding_amount": "$5.8M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [
+            "Peter Cetale, Co-founder and CEO"
+          ],
+          "lead_investors": [
+            "a16z speedrun"
+          ],
+          "description": "Sourcerer is building an autonomous supply chain, using AI agents to carry out the work of international trade that teams of people handle today. The company's founder started it after brokering imports himself.",
+          "announced_date": "2026-12-29",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/sourcerer/venture-capital-funding/lfhqlhcblv",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "Sourcerer",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Sourcerer",
+          "website_search_name": "Sourcerer",
+          "website_search_url": "https://www.google.com/search?q=Sourcerer",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Sourcerer\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Sourcerer%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Sourcerer\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Sourcerer%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Sourcerer\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Sourcerer%22"
+            }
+          ],
+          "target_people": [
+            {
+              "name": "Peter Cetale",
+              "role": "Co-founder and CEO",
+              "source_url": "https://vcnewsdaily.com/sourcerer/venture-capital-funding/lfhqlhcblv",
+              "search_name": "Peter Cetale Sourcerer",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=Peter+Cetale+Sourcerer"
+            }
+          ],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 21,
+          "_signals": [
+            "High-value industry (AI)",
+            "Seed round \u2014 moderate timing",
+            "Named exec: Peter Cetale, Co-founder and CEO"
+          ],
+          "_primary_exec": "Peter Cetale, Co-founder and CEO",
+          "_outreach": null
+        },
+        {
+          "name": "CenterCheck",
+          "city": "Los Angeles",
+          "state_province": "CA",
+          "industry": "Tech",
+          "funding_round": "Pre-seed",
+          "funding_amount": "$2M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [],
+          "description": "CenterCheck provides store-level consumer spending intelligence, including sales performance, shopper demographics, and transaction behavior across stores, malls, and shopping centers. Landlords, brokers, retailers, lenders, and city governments use it to make leasing and portfolio decisions.",
+          "announced_date": "2026-12-29",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/centercheck/venture-capital-funding/gtfkghjjvc",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "CenterCheck",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=CenterCheck",
+          "website_search_name": "CenterCheck",
+          "website_search_url": "https://www.google.com/search?q=CenterCheck",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"CenterCheck\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22CenterCheck%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"CenterCheck\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22CenterCheck%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"CenterCheck\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22CenterCheck%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 10,
+          "_signals": [
+            "Seed round \u2014 moderate timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        }
+      ],
+      "report": {
+        "Seed": [
+          {
+            "name": "Sourcerer",
+            "city": "San Francisco",
+            "state_province": "CA",
+            "industry": "AI",
+            "funding_round": "Seed",
+            "funding_amount": "$5.8M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [
+              "Peter Cetale, Co-founder and CEO"
+            ],
+            "lead_investors": [
+              "a16z speedrun"
+            ],
+            "description": "Sourcerer is building an autonomous supply chain, using AI agents to carry out the work of international trade that teams of people handle today. The company's founder started it after brokering imports himself.",
+            "announced_date": "2026-12-29",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/sourcerer/venture-capital-funding/lfhqlhcblv",
+            "_stage": "Seed",
+            "linkedin_company_search_name": "Sourcerer",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Sourcerer",
+            "website_search_name": "Sourcerer",
+            "website_search_url": "https://www.google.com/search?q=Sourcerer",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Sourcerer\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Sourcerer%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Sourcerer\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Sourcerer%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Sourcerer\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Sourcerer%22"
+              }
+            ],
+            "target_people": [
+              {
+                "name": "Peter Cetale",
+                "role": "Co-founder and CEO",
+                "source_url": "https://vcnewsdaily.com/sourcerer/venture-capital-funding/lfhqlhcblv",
+                "search_name": "Peter Cetale Sourcerer",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Peter+Cetale+Sourcerer"
+              }
+            ],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 21,
+            "_signals": [
+              "High-value industry (AI)",
+              "Seed round \u2014 moderate timing",
+              "Named exec: Peter Cetale, Co-founder and CEO"
+            ],
+            "_primary_exec": "Peter Cetale, Co-founder and CEO",
+            "_outreach": null
+          },
+          {
+            "name": "CenterCheck",
+            "city": "Los Angeles",
+            "state_province": "CA",
+            "industry": "Tech",
+            "funding_round": "Pre-seed",
+            "funding_amount": "$2M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [],
+            "description": "CenterCheck provides store-level consumer spending intelligence, including sales performance, shopper demographics, and transaction behavior across stores, malls, and shopping centers. Landlords, brokers, retailers, lenders, and city governments use it to make leasing and portfolio decisions.",
+            "announced_date": "2026-12-29",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/centercheck/venture-capital-funding/gtfkghjjvc",
+            "_stage": "Seed",
+            "linkedin_company_search_name": "CenterCheck",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=CenterCheck",
+            "website_search_name": "CenterCheck",
+            "website_search_url": "https://www.google.com/search?q=CenterCheck",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"CenterCheck\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22CenterCheck%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"CenterCheck\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22CenterCheck%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"CenterCheck\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22CenterCheck%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 10,
+            "_signals": [
+              "Seed round \u2014 moderate timing"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          }
+        ],
+        "Series A": [
+          {
+            "name": "Ajax",
+            "city": "New York",
+            "state_province": "NY",
+            "industry": "AI",
+            "funding_round": "Unlabeled (early)",
+            "funding_amount": "$13M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [
+              "Jack Weinberger, Co-founder",
+              "Alex Weinberger, Co-founder"
+            ],
+            "lead_investors": [
+              "Fika Ventures",
+              "Bloomberg Beta",
+              "MXV Capital"
+            ],
+            "description": "Ajax is an AI timekeeping and firm intelligence platform for law firms. It runs in the background on attorneys' computers, drafts time entries as work happens, selects the matter, writes the narrative, and syncs approved entries to the firm's billing system.",
+            "announced_date": "2026-12-29",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/ajax/venture-capital-funding/yvxpqltgjm",
+            "_stage": "Series A",
+            "linkedin_company_search_name": "Ajax",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Ajax",
+            "website_search_name": "Ajax",
+            "website_search_url": "https://www.google.com/search?q=Ajax",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Ajax\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Ajax%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Ajax\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Ajax%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Ajax\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Ajax%22"
+              }
+            ],
+            "target_people": [
+              {
+                "name": "Jack Weinberger",
+                "role": "Co-founder",
+                "source_url": "https://vcnewsdaily.com/ajax/venture-capital-funding/yvxpqltgjm",
+                "search_name": "Jack Weinberger Ajax",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Jack+Weinberger+Ajax"
+              },
+              {
+                "name": "Alex Weinberger",
+                "role": "Co-founder",
+                "source_url": "https://vcnewsdaily.com/ajax/venture-capital-funding/yvxpqltgjm",
+                "search_name": "Alex Weinberger Ajax",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=Alex+Weinberger+Ajax"
+              }
+            ],
+            "_default_country": "us",
+            "country": "US",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 27,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series A round \u2014 prime timing",
+              "Named exec: Jack Weinberger, Co-founder"
+            ],
+            "_primary_exec": "Jack Weinberger, Co-founder",
+            "_outreach": null
+          }
+        ],
+        "Series B": [],
+        "Series C": []
+      },
+      "csv_path": "/home/runner/work/famaginvest_news/famaginvest_news/reports/funding_leads_us_2026-12-30.csv"
+    },
+    "ca": {
+      "country": "ca",
+      "lookback_days": 8,
+      "companies": [],
+      "top_picks": [],
+      "report": {
+        "Seed": [],
+        "Series A": [],
+        "Series B": [],
+        "Series C": []
+      },
+      "csv_path": null
+    }
+  }
+}

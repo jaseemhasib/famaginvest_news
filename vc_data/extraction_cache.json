@@ -2088,5 +2088,156 @@
       "people": [],
       "company_website": ""
     }
+  },
+  "https://vcnewsdaily.com/centercheck/venture-capital-funding/gtfkghjjvc": {
+    "date": "2026-12-30",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "CenterCheck",
+      "country": "US",
+      "city": "Los Angeles",
+      "state_province": "CA",
+      "industry": "Tech",
+      "what_they_do": "CenterCheck provides store-level consumer spending intelligence, including sales performance, shopper demographics, and transaction behavior across stores, malls, and shopping centers. Landlords, brokers, retailers, lenders, and city governments use it to make leasing and portfolio decisions.",
+      "funding_round": "Pre-seed",
+      "funding_amount": "$2M",
+      "announced_date": "2026-12-29",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/strydent-autonomous-technologies/venture-capital-funding/rkdrvsqrsm": {
+    "date": "2026-12-30",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Strydent Autonomous Technologies",
+      "country": "US",
+      "city": "Dayton",
+      "state_province": "MD",
+      "industry": "Industrial",
+      "what_they_do": "Develops autonomous underwater vehicles (AUVs) and autonomous subsea platforms for commercial, industrial, scientific, maritime, and national security use. The company is moving from its Nautilus prototypes to full-scale production of its SPEAR-1 Model 100 AUV.",
+      "funding_round": "Seed",
+      "funding_amount": "$15.3M",
+      "announced_date": "2026-12-29",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/autofac-industries/venture-capital-funding/yhtkbyfwvw": {
+    "date": "2026-12-30",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Autofac Industries",
+      "country": "US",
+      "city": "Kent",
+      "state_province": "WA",
+      "industry": "Industrial",
+      "what_they_do": "Builds automated factories that manufacture fluid lines, including tubing and assemblies that move fuel, coolant, and gas, using proprietary planning software, instant quoting, in-house automated production, and continuous inspection. Its first production facility is in Kent, Washington.",
+      "funding_round": "Pre-seed",
+      "funding_amount": "$4.5M",
+      "announced_date": "2026-12-29",
+      "lead_investors": [
+        "Root Ventures"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/ajax/venture-capital-funding/yvxpqltgjm": {
+    "date": "2026-12-30",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Ajax",
+      "country": "US",
+      "city": "New York",
+      "state_province": "NY",
+      "industry": "AI",
+      "what_they_do": "Ajax is an AI timekeeping and firm intelligence platform for law firms. It runs in the background on attorneys' computers, drafts time entries as work happens, selects the matter, writes the narrative, and syncs approved entries to the firm's billing system.",
+      "funding_round": "",
+      "funding_amount": "$13M",
+      "announced_date": "2026-12-29",
+      "lead_investors": [
+        "Fika Ventures",
+        "Bloomberg Beta",
+        "MXV Capital"
+      ],
+      "people": [
+        {
+          "name": "Jack Weinberger",
+          "role": "Co-founder"
+        },
+        {
+          "name": "Alex Weinberger",
+          "role": "Co-founder"
+        }
+      ],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/sourcerer/venture-capital-funding/lfhqlhcblv": {
+    "date": "2026-12-30",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Sourcerer",
+      "country": "US",
+      "city": "San Francisco",
+      "state_province": "CA",
+      "industry": "AI",
+      "what_they_do": "Sourcerer is building an autonomous supply chain, using AI agents to carry out the work of international trade that teams of people handle today. The company's founder started it after brokering imports himself.",
+      "funding_round": "Seed",
+      "funding_amount": "$5.8M",
+      "announced_date": "2026-12-29",
+      "lead_investors": [
+        "a16z speedrun"
+      ],
+      "people": [
+        {
+          "name": "Peter Cetale",
+          "role": "Co-founder and CEO"
+        }
+      ],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/foundry-robotics/venture-capital-funding/vnrzxzqjbk": {
+    "date": "2026-12-30",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Foundry Robotics",
+      "country": "US",
+      "city": "Emeryville",
+      "state_province": "CA",
+      "industry": "Industrial",
+      "what_they_do": "Builds and operates autonomous factories for assembly, offering manufacturing-as-a-service for defense and commercial industries. The $40M debt will expand its autonomous assembly factory in Emeryville, California, and increase its manufacturing workforce.",
+      "funding_round": "Other",
+      "funding_amount": "$40M",
+      "announced_date": "2026-12-29",
+      "lead_investors": [
+        "Erebor Bank",
+        "Marlinspike Partners"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/": {
+    "date": "2026-12-30",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Other",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
   }
 }

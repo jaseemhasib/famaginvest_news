@@ -6240,5 +6240,100 @@
       }
     ],
     "first_seen": "2026-12-24"
+  },
+  {
+    "name": "Ajax",
+    "funding_round": "Unlabeled (early)",
+    "funding_amount": "$13M",
+    "announced_date": "2026-12-29",
+    "industry": "AI",
+    "description": "Ajax is an AI timekeeping and firm intelligence platform for law firms. It runs in the background on attorneys' computers, drafts time entries as work happens, selects the matter, writes the narrative, and syncs approved entries to the firm's billing system.",
+    "city": "New York",
+    "state_province": "NY",
+    "country": "US",
+    "source_name": "VC News Daily",
+    "source_url": "https://vcnewsdaily.com/ajax/venture-capital-funding/yvxpqltgjm",
+    "website_url": null,
+    "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Ajax",
+    "website_search_url": "https://www.google.com/search?q=Ajax",
+    "employees": null,
+    "lead_investors": [
+      "Fika Ventures",
+      "Bloomberg Beta",
+      "MXV Capital"
+    ],
+    "_key": "us|ajax|unlabeled-early|13.0m",
+    "run_country": "us",
+    "fit_score": 27,
+    "stage": "Series A",
+    "target_people": [
+      {
+        "name": "Jack Weinberger",
+        "role": "Co-founder",
+        "url": "https://www.linkedin.com/search/results/people/?keywords=Jack+Weinberger+Ajax"
+      },
+      {
+        "name": "Alex Weinberger",
+        "role": "Co-founder",
+        "url": "https://www.linkedin.com/search/results/people/?keywords=Alex+Weinberger+Ajax"
+      }
+    ],
+    "first_seen": "2026-12-30"
+  },
+  {
+    "name": "Sourcerer",
+    "funding_round": "Seed",
+    "funding_amount": "$5.8M",
+    "announced_date": "2026-12-29",
+    "industry": "AI",
+    "description": "Sourcerer is building an autonomous supply chain, using AI agents to carry out the work of international trade that teams of people handle today. The company's founder started it after brokering imports himself.",
+    "city": "San Francisco",
+    "state_province": "CA",
+    "country": "US",
+    "source_name": "VC News Daily",
+    "source_url": "https://vcnewsdaily.com/sourcerer/venture-capital-funding/lfhqlhcblv",
+    "website_url": null,
+    "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Sourcerer",
+    "website_search_url": "https://www.google.com/search?q=Sourcerer",
+    "employees": null,
+    "lead_investors": [
+      "a16z speedrun"
+    ],
+    "_key": "us|sourcerer|seed|5.8m",
+    "run_country": "us",
+    "fit_score": 21,
+    "stage": "Seed",
+    "target_people": [
+      {
+        "name": "Peter Cetale",
+        "role": "Co-founder and CEO",
+        "url": "https://www.linkedin.com/search/results/people/?keywords=Peter+Cetale+Sourcerer"
+      }
+    ],
+    "first_seen": "2026-12-30"
+  },
+  {
+    "name": "CenterCheck",
+    "funding_round": "Pre-seed",
+    "funding_amount": "$2M",
+    "announced_date": "2026-12-29",
+    "industry": "Tech",
+    "description": "CenterCheck provides store-level consumer spending intelligence, including sales performance, shopper demographics, and transaction behavior across stores, malls, and shopping centers. Landlords, brokers, retailers, lenders, and city governments use it to make leasing and portfolio decisions.",
+    "city": "Los Angeles",
+    "state_province": "CA",
+    "country": "US",
+    "source_name": "VC News Daily",
+    "source_url": "https://vcnewsdaily.com/centercheck/venture-capital-funding/gtfkghjjvc",
+    "website_url": null,
+    "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=CenterCheck",
+    "website_search_url": "https://www.google.com/search?q=CenterCheck",
+    "employees": null,
+    "lead_investors": [],
+    "_key": "us|centercheck|pre-seed|2.0m",
+    "run_country": "us",
+    "fit_score": 10,
+    "stage": "Seed",
+    "target_people": [],
+    "first_seen": "2026-12-30"
   }
 ]

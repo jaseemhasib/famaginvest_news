@@ -294,5 +294,29 @@
     "funding_amount": "$25M",
     "announced_date": "2026-12-21",
     "first_seen": "2026-12-24"
+  },
+  "centercheck|pre-seed|2.0m": {
+    "company_name": "CenterCheck",
+    "normalized_name": "centercheck",
+    "funding_round": "pre-seed",
+    "funding_amount": "$2M",
+    "announced_date": "2026-12-29",
+    "first_seen": "2026-12-30"
+  },
+  "sourcerer|seed|5.8m": {
+    "company_name": "Sourcerer",
+    "normalized_name": "sourcerer",
+    "funding_round": "seed",
+    "funding_amount": "$5.8M",
+    "announced_date": "2026-12-29",
+    "first_seen": "2026-12-30"
+  },
+  "ajax|unlabeled-early|13.0m": {
+    "company_name": "Ajax",
+    "normalized_name": "ajax",
+    "funding_round": "unlabeled early",
+    "funding_amount": "$13M",
+    "announced_date": "2026-12-29",
+    "first_seen": "2026-12-30"
   }
 }
