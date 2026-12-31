@@ -318,5 +318,13 @@
     "funding_amount": "$13M",
     "announced_date": "2026-12-29",
     "first_seen": "2026-12-30"
+  },
+  "sterling|unlabeled-early|30.0m": {
+    "company_name": "Sterling Labs",
+    "normalized_name": "sterling",
+    "funding_round": "unlabeled early",
+    "funding_amount": "$30M",
+    "announced_date": "2026-12-28",
+    "first_seen": "2026-12-31"
   }
 }

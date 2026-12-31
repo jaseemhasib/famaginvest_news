@@ -1,0 +1,197 @@
+{
+  "llm_enabled": true,
+  "provider": "claude",
+  "countries": {
+    "us": {
+      "country": "us",
+      "lookback_days": 3,
+      "companies": [
+        {
+          "name": "Sterling Labs",
+          "city": "San Francisco",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$30M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Lightspeed",
+            "Ribbit Capital"
+          ],
+          "description": "Sterling builds AI agents that do the work of an investment team, researching public companies and watching the market around the clock. Through a product called pods, it runs a portfolio in a brokerage account held in the customer's own name.",
+          "announced_date": "2026-12-28",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/sterling-labs/venture-capital-funding/slwqsfdspb",
+          "_stage": "Series B",
+          "linkedin_company_search_name": "Sterling Labs",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Sterling+Labs",
+          "website_search_name": "Sterling Labs",
+          "website_search_url": "https://www.google.com/search?q=Sterling+Labs",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Sterling Labs\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Sterling+Labs%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Sterling Labs\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Sterling+Labs%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Sterling Labs\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Sterling+Labs%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 24,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series B round \u2014 strong timing",
+            "Description signals: investment"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        }
+      ],
+      "top_picks": [
+        {
+          "name": "Sterling Labs",
+          "city": "San Francisco",
+          "state_province": "CA",
+          "industry": "AI",
+          "funding_round": "Unlabeled (early)",
+          "funding_amount": "$30M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Lightspeed",
+            "Ribbit Capital"
+          ],
+          "description": "Sterling builds AI agents that do the work of an investment team, researching public companies and watching the market around the clock. Through a product called pods, it runs a portfolio in a brokerage account held in the customer's own name.",
+          "announced_date": "2026-12-28",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/sterling-labs/venture-capital-funding/slwqsfdspb",
+          "_stage": "Series B",
+          "linkedin_company_search_name": "Sterling Labs",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Sterling+Labs",
+          "website_search_name": "Sterling Labs",
+          "website_search_url": "https://www.google.com/search?q=Sterling+Labs",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Sterling Labs\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Sterling+Labs%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Sterling Labs\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Sterling+Labs%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Sterling Labs\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Sterling+Labs%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_round_unlabeled": true,
+          "_enriched": true,
+          "_score": 24,
+          "_signals": [
+            "High-value industry (AI)",
+            "Series B round \u2014 strong timing",
+            "Description signals: investment"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        }
+      ],
+      "report": {
+        "Seed": [],
+        "Series A": [],
+        "Series B": [
+          {
+            "name": "Sterling Labs",
+            "city": "San Francisco",
+            "state_province": "CA",
+            "industry": "AI",
+            "funding_round": "Unlabeled (early)",
+            "funding_amount": "$30M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Lightspeed",
+              "Ribbit Capital"
+            ],
+            "description": "Sterling builds AI agents that do the work of an investment team, researching public companies and watching the market around the clock. Through a product called pods, it runs a portfolio in a brokerage account held in the customer's own name.",
+            "announced_date": "2026-12-28",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/sterling-labs/venture-capital-funding/slwqsfdspb",
+            "_stage": "Series B",
+            "linkedin_company_search_name": "Sterling Labs",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Sterling+Labs",
+            "website_search_name": "Sterling Labs",
+            "website_search_url": "https://www.google.com/search?q=Sterling+Labs",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Sterling Labs\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Sterling+Labs%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Sterling Labs\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Sterling+Labs%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Sterling Labs\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Sterling+Labs%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_round_unlabeled": true,
+            "_enriched": true,
+            "_score": 24,
+            "_signals": [
+              "High-value industry (AI)",
+              "Series B round \u2014 strong timing",
+              "Description signals: investment"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          }
+        ],
+        "Series C": []
+      },
+      "csv_path": "/home/runner/work/famaginvest_news/famaginvest_news/reports/funding_leads_us_2026-12-31.csv"
+    },
+    "ca": {
+      "country": "ca",
+      "lookback_days": 8,
+      "companies": [],
+      "top_picks": [],
+      "report": {
+        "Seed": [],
+        "Series A": [],
+        "Series B": [],
+        "Series C": []
+      },
+      "csv_path": null
+    }
+  }
+}

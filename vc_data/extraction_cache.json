@@ -2239,5 +2239,46 @@
       "people": [],
       "company_website": ""
     }
+  },
+  "https://vcnewsdaily.com/quantivly/venture-capital-funding/gvkqvjkzvn": {
+    "date": "2026-12-31",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Quantivly",
+      "country": "US",
+      "city": "Somerville",
+      "state_province": "MA",
+      "industry": "Healthcare",
+      "what_they_do": "Quantivly is an AI-native radiology operations intelligence company. The article does not describe its product in more detail.",
+      "funding_round": "Series A",
+      "funding_amount": "$7.5M",
+      "announced_date": "2026-12-31",
+      "lead_investors": [
+        "Health Enterprise Partners"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://vcnewsdaily.com/sterling-labs/venture-capital-funding/slwqsfdspb": {
+    "date": "2026-12-31",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Sterling Labs",
+      "country": "US",
+      "city": "San Francisco",
+      "state_province": "CA",
+      "industry": "AI",
+      "what_they_do": "Sterling builds AI agents that do the work of an investment team, researching public companies and watching the market around the clock. Through a product called pods, it runs a portfolio in a brokerage account held in the customer's own name.",
+      "funding_round": "",
+      "funding_amount": "$30M",
+      "announced_date": "2026-12-28",
+      "lead_investors": [
+        "Lightspeed",
+        "Ribbit Capital"
+      ],
+      "people": [],
+      "company_website": ""
+    }
   }
 }
