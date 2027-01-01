@@ -326,5 +326,13 @@
     "funding_amount": "$30M",
     "announced_date": "2026-12-28",
     "first_seen": "2026-12-31"
+  },
+  "neuralwatt|seed|7.0m": {
+    "company_name": "Neuralwatt",
+    "normalized_name": "neuralwatt",
+    "funding_round": "seed",
+    "funding_amount": "$7M",
+    "announced_date": "2026-12-31",
+    "first_seen": "2027-01-01"
   }
 }

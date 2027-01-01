@@ -6362,5 +6362,33 @@
     "stage": "Series B",
     "target_people": [],
     "first_seen": "2026-12-31"
+  },
+  {
+    "name": "Neuralwatt",
+    "funding_round": "Seed",
+    "funding_amount": "$7M",
+    "announced_date": "2026-12-31",
+    "industry": "AI",
+    "description": "Neuralwatt provides energy-optimization software for AI compute and data centers. Its products manage GPU power at the workload level, help operators reclaim stranded capacity, and offer a cloud service where developers pay for open models based on measured energy use.",
+    "city": "Seattle",
+    "state_province": "WA",
+    "country": "US",
+    "source_name": "VC News Daily",
+    "source_url": "https://vcnewsdaily.com/neuralwatt/venture-capital-funding/yjgjcydfvv",
+    "website_url": null,
+    "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Neuralwatt",
+    "website_search_url": "https://www.google.com/search?q=Neuralwatt",
+    "employees": null,
+    "lead_investors": [
+      "Blue Bear Capital",
+      "Powerhouse Ventures",
+      "Remarkable Ventures Climate (RVC)"
+    ],
+    "_key": "us|neuralwatt|seed|7.0m",
+    "run_country": "us",
+    "fit_score": 14,
+    "stage": "Seed",
+    "target_people": [],
+    "first_seen": "2027-01-01"
   }
 ]

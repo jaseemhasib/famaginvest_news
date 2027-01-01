@@ -1,0 +1,194 @@
+{
+  "llm_enabled": true,
+  "provider": "claude",
+  "countries": {
+    "us": {
+      "country": "us",
+      "lookback_days": 3,
+      "companies": [
+        {
+          "name": "Neuralwatt",
+          "city": "Seattle",
+          "state_province": "WA",
+          "industry": "AI",
+          "funding_round": "Seed",
+          "funding_amount": "$7M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Blue Bear Capital",
+            "Powerhouse Ventures",
+            "Remarkable Ventures Climate (RVC)"
+          ],
+          "description": "Neuralwatt provides energy-optimization software for AI compute and data centers. Its products manage GPU power at the workload level, help operators reclaim stranded capacity, and offer a cloud service where developers pay for open models based on measured energy use.",
+          "announced_date": "2026-12-31",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/neuralwatt/venture-capital-funding/yjgjcydfvv",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "Neuralwatt",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Neuralwatt",
+          "website_search_name": "Neuralwatt",
+          "website_search_url": "https://www.google.com/search?q=Neuralwatt",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Neuralwatt\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Neuralwatt%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Neuralwatt\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Neuralwatt%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Neuralwatt\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Neuralwatt%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 14,
+          "_signals": [
+            "High-value industry (AI)",
+            "Seed round \u2014 moderate timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        }
+      ],
+      "top_picks": [
+        {
+          "name": "Neuralwatt",
+          "city": "Seattle",
+          "state_province": "WA",
+          "industry": "AI",
+          "funding_round": "Seed",
+          "funding_amount": "$7M",
+          "new_valuation": null,
+          "employees": null,
+          "executives": [],
+          "lead_investors": [
+            "Blue Bear Capital",
+            "Powerhouse Ventures",
+            "Remarkable Ventures Climate (RVC)"
+          ],
+          "description": "Neuralwatt provides energy-optimization software for AI compute and data centers. Its products manage GPU power at the workload level, help operators reclaim stranded capacity, and offer a cloud service where developers pay for open models based on measured energy use.",
+          "announced_date": "2026-12-31",
+          "source_name": "VC News Daily",
+          "source_url": "https://vcnewsdaily.com/neuralwatt/venture-capital-funding/yjgjcydfvv",
+          "_stage": "Seed",
+          "linkedin_company_search_name": "Neuralwatt",
+          "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Neuralwatt",
+          "website_search_name": "Neuralwatt",
+          "website_search_url": "https://www.google.com/search?q=Neuralwatt",
+          "linkedin_role_searches": [
+            {
+              "label": "Founder",
+              "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Neuralwatt\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Neuralwatt%22"
+            },
+            {
+              "label": "CEO",
+              "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Neuralwatt\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Neuralwatt%22"
+            },
+            {
+              "label": "Product",
+              "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Neuralwatt\"",
+              "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Neuralwatt%22"
+            }
+          ],
+          "target_people": [],
+          "_default_country": "us",
+          "country": "US",
+          "_enriched": true,
+          "_score": 14,
+          "_signals": [
+            "High-value industry (AI)",
+            "Seed round \u2014 moderate timing"
+          ],
+          "_primary_exec": null,
+          "_outreach": null
+        }
+      ],
+      "report": {
+        "Seed": [
+          {
+            "name": "Neuralwatt",
+            "city": "Seattle",
+            "state_province": "WA",
+            "industry": "AI",
+            "funding_round": "Seed",
+            "funding_amount": "$7M",
+            "new_valuation": null,
+            "employees": null,
+            "executives": [],
+            "lead_investors": [
+              "Blue Bear Capital",
+              "Powerhouse Ventures",
+              "Remarkable Ventures Climate (RVC)"
+            ],
+            "description": "Neuralwatt provides energy-optimization software for AI compute and data centers. Its products manage GPU power at the workload level, help operators reclaim stranded capacity, and offer a cloud service where developers pay for open models based on measured energy use.",
+            "announced_date": "2026-12-31",
+            "source_name": "VC News Daily",
+            "source_url": "https://vcnewsdaily.com/neuralwatt/venture-capital-funding/yjgjcydfvv",
+            "_stage": "Seed",
+            "linkedin_company_search_name": "Neuralwatt",
+            "linkedin_company_search_url": "https://www.linkedin.com/search/results/companies/?keywords=Neuralwatt",
+            "website_search_name": "Neuralwatt",
+            "website_search_url": "https://www.google.com/search?q=Neuralwatt",
+            "linkedin_role_searches": [
+              {
+                "label": "Founder",
+                "search_name": "(\"Founder\" OR \"Co-Founder\" OR \"Cofounder\") \"Neuralwatt\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Founder%22+OR+%22Co-Founder%22+OR+%22Cofounder%22%29+%22Neuralwatt%22"
+              },
+              {
+                "label": "CEO",
+                "search_name": "(\"CEO\" OR \"Chief Executive Officer\") \"Neuralwatt\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22CEO%22+OR+%22Chief+Executive+Officer%22%29+%22Neuralwatt%22"
+              },
+              {
+                "label": "Product",
+                "search_name": "(\"Chief Product Officer\" OR \"CPO\") \"Neuralwatt\"",
+                "search_url": "https://www.linkedin.com/search/results/people/?keywords=%28%22Chief+Product+Officer%22+OR+%22CPO%22%29+%22Neuralwatt%22"
+              }
+            ],
+            "target_people": [],
+            "_default_country": "us",
+            "country": "US",
+            "_enriched": true,
+            "_score": 14,
+            "_signals": [
+              "High-value industry (AI)",
+              "Seed round \u2014 moderate timing"
+            ],
+            "_primary_exec": null,
+            "_outreach": null
+          }
+        ],
+        "Series A": [],
+        "Series B": [],
+        "Series C": []
+      },
+      "csv_path": "/home/runner/work/famaginvest_news/famaginvest_news/reports/funding_leads_us_2027-01-01.csv"
+    },
+    "ca": {
+      "country": "ca",
+      "lookback_days": 8,
+      "companies": [],
+      "top_picks": [],
+      "report": {
+        "Seed": [],
+        "Series A": [],
+        "Series B": [],
+        "Series C": []
+      },
+      "csv_path": null
+    }
+  }
+}

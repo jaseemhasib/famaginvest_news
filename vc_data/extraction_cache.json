@@ -2280,5 +2280,45 @@
       "people": [],
       "company_website": ""
     }
+  },
+  "https://vcnewsdaily.com/neuralwatt/venture-capital-funding/yjgjcydfvv": {
+    "date": "2027-01-01",
+    "extraction": {
+      "is_funding_article": true,
+      "company_name": "Neuralwatt",
+      "country": "US",
+      "city": "Seattle",
+      "state_province": "WA",
+      "industry": "AI",
+      "what_they_do": "Neuralwatt provides energy-optimization software for AI compute and data centers. Its products manage GPU power at the workload level, help operators reclaim stranded capacity, and offer a cloud service where developers pay for open models based on measured energy use.",
+      "funding_round": "Seed",
+      "funding_amount": "$7M",
+      "announced_date": "2026-12-31",
+      "lead_investors": [
+        "Blue Bear Capital",
+        "Powerhouse Ventures",
+        "Remarkable Ventures Climate (RVC)"
+      ],
+      "people": [],
+      "company_website": ""
+    }
+  },
+  "https://mobilesyrup.com/2027/01/01/best-phones-of-2026-canadian-edition/": {
+    "date": "2027-01-01",
+    "extraction": {
+      "is_funding_article": false,
+      "company_name": "",
+      "country": "UNKNOWN",
+      "city": "",
+      "state_province": "",
+      "industry": "Other",
+      "what_they_do": "",
+      "funding_round": "",
+      "funding_amount": "",
+      "announced_date": "",
+      "lead_investors": [],
+      "people": [],
+      "company_website": ""
+    }
   }
 }
